@@ -1,0 +1,292 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rio Dubai - Advanced Packing Solutions</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            color: #333;
+        }
+
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .header {
+            background-color: #ffffff;
+            padding: 30px 40px;
+            border-bottom: 2px solid #0056b3;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 22px;
+            color: #0056b3;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-link {
+            font-size: 14px;
+            color: #666;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #0056b3 0%, #007bff 100%);
+            padding: 50px 40px;
+            text-align: left;
+            color: white;
+        }
+
+        .hero h2 {
+            margin: 0 0 15px 0;
+            font-size: 28px;
+            font-weight: 300;
+        }
+
+        .hero p {
+            margin: 0 0 25px 0;
+            font-size: 16px;
+            opacity: 0.9;
+            line-height: 1.5;
+            max-width: 400px;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background-color: #ffffff;
+            color: #0056b3;
+            padding: 12px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            padding: 40px;
+            background-color: #f9fafc;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #e1e4e8;
+            transition: transform 0.2s;
+        }
+
+        .feature-image {
+            width: 100%;
+            height: 180px;
+            background-color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .feature-image img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .feature-content {
+            padding: 20px;
+        }
+
+        .feature-title {
+            font-size: 16px;
+            color: #2c3e50;
+            margin: 0 0 10px 0;
+            font-weight: 600;
+        }
+
+        .feature-desc {
+            font-size: 13px;
+            color: #7f8c8d;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .feature-link {
+            font-size: 12px;
+            color: #0056b3;
+            text-decoration: none;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .footer {
+            background-color: #f8f9fa;
+            padding: 30px;
+            text-align: center;
+            font-size: 12px;
+            color: #999;
+            border-top: 1px solid #eee;
+        }
+
+        .footer a {
+            color: #666;
+            text-decoration: none;
+        }
+
+        /* Mobile Responsive */
+        @media screen and (max-width: 480px) {
+            .features-grid {
+                grid-template-columns: 1fr;
+                padding: 20px;
+            }
+
+            .header {
+                padding: 20px;
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .nav-link {
+                margin: 10px 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<!-- Global Portfolio Navigation -->
+<div id="portfolio-nav" style="background-color: #0a0a0a; color: white; padding: 12px; text-align: center; border-bottom: 1px solid #333; font-family: system-ui, -apple-system, sans-serif; position: sticky; top: 0; z-index: 99999; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+    <a href="../pages/portfolio_email_marketing_landing.html" onclick="if(document.referrer.indexOf('portfolio') !== -1) { history.back(); return false; }" style="color: white; text-decoration: none; font-weight: 500; font-size: 14px; display: inline-flex; align-items: center; gap: 5px; padding: 5px 15px; background: rgba(255, 69, 0, 0.2); border-radius: 20px; border: 1px solid rgba(255, 69, 0, 0.3); transition: all 0.2s;">&larr; Back to Email Portfolio</a>
+    <a href="../index.html" style="color: #888; text-decoration: none; font-size: 14px; margin-left: 15px; padding: 5px 10px;">Home</a>
+</div>
+
+<div class="email-container">
+        <!-- Header -->
+        <div class="header">
+            <a href="https://www.riodubai.com/" style="text-decoration: none;">
+                <h1>RIO DUBAI</h1>
+            </a>
+            <div>
+                <a href="https://www.riodubai.com/products/" class="nav-link">Products</a>
+                <a href="https://www.riodubai.com/contact" class="nav-link">Contact</a>
+            </div>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="hero">
+            <h2>Commercial Refrigeration</h2>
+            <p>Premium cooling solutions for professional kitchens. Reliability, efficiency, and performance you can
+                trust.</p>
+            <a href="https://www.riodubai.com/products/refrigerator-and-freezer/commercial-refrigerator"
+                class="cta-btn">View Catalog</a>
+        </div>
+
+        <!-- Features Grid -->
+        <div class="features-grid">
+
+            <!-- Product 1 -->
+            <div class="feature-card">
+                <div class="feature-image">
+                    <a href="https://www.riodubai.com/products/refrigerator-and-freezer/commercial-refrigerator"
+                        target="_blank"
+                        style="text-decoration: none; display: block; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;">
+                        <img src="../assets/images/rio_fridge_ventilated_refrigerator_1400l.png"
+                            alt="Ventilated refrigerator 1400L 2 doors" style="border: none;">
+                    </a>
+                </div>
+                <div class="feature-content">
+                    <h3 class="feature-title">Ventilated Refrigerator 1400L</h3>
+                    <p class="feature-desc">Dual door capacity for maximum storage and consistent cooling.</p>
+                    <a href="https://www.riodubai.com/products/refrigerator-and-freezer/commercial-refrigerator"
+                        class="feature-link">View Specs &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="feature-card">
+                <div class="feature-image">
+                    <a href="https://www.riodubai.com/products/refrigerator-and-freezer/commercial-refrigerator"
+                        target="_blank"
+                        style="text-decoration: none; display: block; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;">
+                        <img src="../assets/images/rio_fridge_wine_storage_enoclima.png"
+                            alt="Wine Storage Display - Enoclima 370" style="border: none;">
+                    </a>
+                </div>
+                <div class="feature-content">
+                    <h3 class="feature-title">Wine Storage - Enoclima 370</h3>
+                    <p class="feature-desc">Elegant display with precision temperature control for fine wines.</p>
+                    <a href="https://www.riodubai.com/products/refrigerator-and-freezer/commercial-refrigerator"
+                        class="feature-link">View Specs &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="feature-card">
+                <div class="feature-image">
+                    <a href="https://www.riodubai.com/products/refrigerator-and-freezer/commercial-refrigerator"
+                        target="_blank"
+                        style="text-decoration: none; display: block; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;">
+                        <img src="../assets/images/rio_fridge_under_counter_chiller.png" alt="Under counter Chiller"
+                            style="border: none;">
+                    </a>
+                </div>
+                <div class="feature-content">
+                    <h3 class="feature-title">Under Counter Chiller</h3>
+                    <p class="feature-desc">Compact efficiency designed to fit perfectly in your workspace.</p>
+                    <a href="https://www.riodubai.com/products/refrigerator-and-freezer/commercial-refrigerator"
+                        class="feature-link">View Specs &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="feature-card">
+                <div class="feature-image">
+                    <a href="https://www.riodubai.com/products/refrigerator-and-freezer/commercial-refrigerator"
+                        target="_blank"
+                        style="text-decoration: none; display: block; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;">
+                        <img src="../assets/images/rio_fridge_3_door_refrigerated_table.png"
+                            alt="3 Door Refrigerated Table GN 1/1" style="border: none;">
+                    </a>
+                </div>
+                <div class="feature-content">
+                    <h3 class="feature-title">3 Door Refrigerated Table</h3>
+                    <p class="feature-desc">Versatile prep station with integrated high-capacity refrigeration.</p>
+                    <a href="https://www.riodubai.com/products/refrigerator-and-freezer/commercial-refrigerator"
+                        class="feature-link">View Specs &rarr;</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>&copy; 2024 <a href="https://www.riodubai.com/">Rio Dubai</a>. Experts in Packaging Machinery.</p>
+            <p>
+                <a href="#">Unsubscribe</a> | <a href="#">Privacy Policy</a>
+            </p>
+        </div>
+    </div>
+
+</body>
+
+</html>
+
+

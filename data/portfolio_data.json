@@ -1,0 +1,117 @@
+{
+  "profile": {
+    "name": "Iman",
+    "title": "Full Stack Developer & Creative Artist",
+    "bio": ""
+  },
+  "experiences": {
+    "ecommerce": {
+      "shopify": [
+        {
+          "name": "",
+          "url": "",
+          "role": "",
+          "description": "",
+          "technologies": []
+        }
+      ],
+      "magento": [],
+      "woocommerce": []
+    },
+    "b2b": [
+      {
+        "name": "",
+        "client": "",
+        "description": "Non-ecommerce B2B solution",
+        "technologies": []
+      }
+    ]
+  },
+  "creative_works": {
+    "social_media": [
+      {
+        "title": "Balloon Project",
+        "media_type": "Social Media Campaign",
+        "roles": [
+          "Writer",
+          "Copywriter",
+          "Social Media Strategist",
+          "Idea Maker"
+        ],
+        "description": "A creative project challenging the norm of interviewing famous people. The concept focused on interviewing 'random' everyday people, believing everyone has a story to tell.",
+        "assets": [
+          "assets/images/Ballon (1).jpeg",
+          "assets/images/Ballon (2).jpg",
+          "assets/images/Ballon (3).jpg"
+        ]
+      },
+      {
+        "title": "Dr Pahlavan",
+        "media_type": "Character Brand & Content Creation",
+        "roles": [
+          "Social Media Strategist",
+          "Content Writer",
+          "Voice Actor"
+        ],
+        "stats": "57k Followers",
+        "description": "A comedy character brand sponsored by Irancell Telecom. From strategy to voice acting, I built a persona that resonated with thousands.",
+        "assets": [
+          "assets/images/dr (1).PNG",
+          "assets/images/dr (2).PNG",
+          "assets/images/dr (3).PNG",
+          "assets/images/dr (4).PNG",
+          "assets/images/dr (5).PNG",
+          "assets/images/dr (6).PNG",
+          "assets/images/dr (7).PNG"
+        ]
+      },
+      {
+        "title": "Panda Tools",
+        "media_type": "B2B Social Media",
+        "roles": [
+          "Content Creator",
+          "Strategist"
+        ],
+        "description": "Professional content strategy for industrial tools, visualizing power and precision.",
+        "assets": [
+          "assets/images/chicago 2.png",
+          "assets/images/Chicago (3).png",
+          "assets/images/chicago 4.png",
+          "assets/images/chicago 3.mp4"
+        ]
+      },
+      {
+        "title": "Reza Gem Collection",
+        "media_type": "B2B & B2C Jewelry",
+        "roles": [
+          "Social Media Manager",
+          "Content Creator"
+        ],
+        "description": "Showcasing jewelry supplies and finished pieces for both business clients and retail customers through engaging visual content.",
+        "assets": [
+          "assets/images/Reza (1).png",
+          "assets/images/Reza (2).png",
+          "assets/images/Reza (3).png",
+          "assets/images/rezagemcollection (1).png",
+          "assets/images/rezagemcollection (2).png",
+          "assets/images/rezagemcollection (3).png",
+          "assets/images/rezagemcollection (4).png"
+        ]
+      }
+    ]
+  },
+  "upcoming_interviews": [
+    {
+      "company": "racking.ca",
+      "objective": "Showcase visual content creation capabilities (Instagram, Facebook, Video Production)",
+      "landing_page_plan": {
+        "hero_image": "Opening image animation",
+        "content_sections": [
+          "Social Media Content (Posts & Stories)",
+          "Video Production (Script writing to Editing)"
+        ],
+        "assets_source": "./assets"
+      }
+    }
+  ]
+}

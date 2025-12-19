@@ -1,0 +1,79 @@
+{
+    "HTML & CSS": [
+        "HTML5 & CSS3 for Email",
+        "Responsive Mobile Design",
+        "Table-based Layouts",
+        "Media Queries"
+    ],
+    "Programming & Automation": [
+        "Liquid (Shopify)",
+        "JavaScript (Interactive Features)",
+        "JSON for Automation"
+    ],
+    "Email Development": [
+        "Cross-Client Compatibility",
+        "Dark Mode Support",
+        "Plain Text Optimization",
+        "Deliverability & Authentication (SPF, DKIM, DMARC)"
+    ],
+    "Email Service Providers & CRM": [
+        "Klaviyo (Core Expertise)",
+        "Shopify (Core Expertise)",
+        "Salesforce Marketing Cloud & Pardot",
+        "Mailchimp",
+        "HubSpot",
+        "Braze",
+        "SendGrid"
+    ],
+    "Testing & QA": [
+        "Litmus / Email on Acid",
+        "HTML Validation",
+        "Accessibility Testing (WCAG)"
+    ],
+    "Digital Marketing & Ads": [
+        "Meta Ads (Facebook & Instagram)",
+        "Google Ads (AdWords)",
+        "Google Analytics 4 (GA4)",
+        "SemRush",
+        "A/B Testing",
+        "CRO (Conversion Rate Optimization)"
+    ],
+    "Video Editing & Content Creation": [
+        "DaVinci Resolve",
+        "Adobe Creative Cloud",
+        "CapCut",
+        "InShot",
+        "Canva"
+    ],
+    "AI & Development Tools": [
+        "Cursor (AI Code Editor)",
+        "Google AI (Gemini/Lab)",
+        "Shopify API & Advanced Liquid",
+        "Klaviyo (Advanced Flows)",
+        "JSON & Automation"
+    ],
+    "Marketing Strategy": [
+        "A/B Testing",
+        "Segmentation & Personalization",
+        "Automated Workflows",
+        "Lifecycle & Nurture Campaigns",
+        "Account Based Marketing (ABM)",
+        "Copywriting & Subject Line Optimization"
+    ],
+    "Analytics & Data": [
+        "Campaign Performance Analysis",
+        "Conversion Rate Optimization (CRO)",
+        "Google Analytics 4 (GA4) & UTMs",
+        "Data Visualization"
+    ],
+    "Compliance": [
+        "GDPR, CASL, CAN-SPAM",
+        "Privacy & Consent Management"
+    ],
+    "Project Management & Soft Skills": [
+        "Project Management (Asana, Trello)",
+        "SOP Execution",
+        "Communication & Collaboration",
+        "Analytical Problem Solving"
+    ]
+}

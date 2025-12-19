@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Iman Farasat - Marketing & Copywriting Portfolio. Showcasing email campaigns, social media content, SEO performance, and creative copywriting.">
+  <title>Iman Farasat — Marketing & Copywriting Portfolio</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+      color: #e0e0e0;
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.03) 0%, transparent 50%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      max-width: 900px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-size: clamp(3rem, 8vw, 6rem);
+      font-weight: 900;
+      margin-bottom: 20px;
+      background: linear-gradient(135deg, #ffffff 0%, #888888 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      letter-spacing: -2px;
+    }
+
+    .hero .tagline {
+      font-size: clamp(1.2rem, 3vw, 1.8rem);
+      color: #FF4500;
+      margin-bottom: 60px;
+      font-weight: 400;
+      letter-spacing: 1px;
+    }
+
+    .cta-button {
+      display: inline-block;
+      padding: 18px 48px;
+      background: #fff;
+      color: #000;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 10px 30px rgba(255, 69, 0, 0.2);
+    }
+
+    .cta-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 40px rgba(255, 69, 0, 0.4);
+      background: #FF4500;
+      color: #fff;
+    }
+
+    /* Portfolio Grid Section */
+    .portfolio-section {
+      padding: 100px 40px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 80px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 700;
+      margin-bottom: 15px;
+      color: #fff;
+    }
+
+    .section-header p {
+      font-size: 1.2rem;
+      color: #888;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 40px;
+      margin-bottom: 100px;
+    }
+
+    .portfolio-card {
+      background: #0a0a0a;
+      /* Simple dark background */
+      border: 1px solid #FF4500;
+      /* Sharp Orange border */
+      border-radius: 16px;
+      padding: 40px;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Remove the top gradient bar for a simpler look */
+    .portfolio-card::before {
+      display: none;
+    }
+
+    .portfolio-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 40px rgba(255, 69, 0, 0.2);
+      background: #111;
+      border-color: #ff8c00;
+    }
+
+    .card-icon {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      display: block;
+      /* Gradient Text for Icon */
+      background: linear-gradient(135deg, #FF4500, #ff8c00);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .card-title {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #fff;
+    }
+
+    .card-description {
+      font-size: 1rem;
+      color: #999;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .card-meta {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .card-tag {
+      background: rgba(255, 69, 0, 0.1);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      color: #ccc;
+      border: 1px solid rgba(255, 69, 0, 0.1);
+      transition: border-color 0.3s;
+    }
+
+    .portfolio-card:hover .card-tag {
+      border-color: rgba(255, 69, 0, 0.3);
+      color: #fff;
+    }
+
+    /* ... existing styles ... */
+    /* Latest Badge */
+    .latest-badge {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background-color: #FF4500;
+      color: white;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      box-shadow: 0 4px 15px rgba(255, 69, 0, 0.4);
+      z-index: 2;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Iman Farasat</h1>
+      <p class="tagline">Marketing Strategist • Copywriter • Content Creator</p>
+      <a href="#portfolio" class="cta-button">Explore My Work</a>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="portfolio-section">
+
+    <!-- Main Portfolio Hubs -->
+    <div class="section-header">
+      <h2>Portfolio Hubs</h2>
+      <p>Comprehensive showcases of my work across different marketing disciplines</p>
+    </div>
+
+    <div class="portfolio-grid">
+      <a href="pages/portfolio_email_marketing_landing.html" class="portfolio-card">
+        <h3 class="card-title">Email Marketing</h3>
+        <p class="card-description">Complete email campaign portfolio featuring B2B and B2C templates, from industrial
+          equipment to fashion and travel.</p>
+      </a>
+
+      <a href="pages/portfolio_social_media.html" class="portfolio-card">
+        <h3 class="card-title">Social Media Portfolio</h3>
+        <p class="card-description">Strategic campaigns for Penti, ADL, Suwen, and more. Visual storytelling and brand
+          growth.</p>
+      </a>
+
+      <a href="pages/portfolio_fundamentals.html" class="portfolio-card">
+        <h3 class="card-title">Writing Fundamentals</h3>
+        <p class="card-description">The core of my creative process. Featuring The Balloon Project and Dr Pahlavan
+          character building.</p>
+      </a>
+
+      <a href="reports/report_seo_performance.html" class="portfolio-card">
+        <span class="latest-badge">Latest Project</span>
+        <h3 class="card-title">SEO Performance</h3>
+        <p class="card-description">Interactive dashboard showcasing top-performing keywords with search volume and
+          ranking data.</p>
+      </a>
+
+      <a href="showcases/showcase_subject_lines_list.html" class="portfolio-card">
+        <h3 class="card-title">Subject Lines Strategy</h3>
+        <p class="card-description">Deep dive into high-converting email subject lines with performance metrics and open
+          rate analysis.</p>
+      </a>
+
+      <a href="pages/portfolio_copywriting.html" class="portfolio-card">
+        <h3 class="card-title">Copywriting Portfolio</h3>
+        <p class="card-description">Rhythmic, compelling copy bringing products to life. Featuring Industrial Machinery
+          and Specialty Coffee showcases.</p>
+      </a>
+    </div>
+
+    <div style="text-align: center; margin-bottom: 100px; margin-top: -60px;">
+      <a href="pages/skills_and_tools.html" class="cta-button"
+        style="background: transparent; border: 1px solid #FF4500; font-size: 1rem; padding: 12px 30px; color: #fff;">
+        View Full Toolkit →
+      </a>
+    </div>
+
+    <!-- Copywriting Showcases -->
+
+
+    <!-- Landing Pages & Campaigns -->
+    <div class="section-header">
+      <h2>Featured Landing Pages</h2>
+      <p>Specialized landing pages and campaign showcases</p>
+    </div>
+
+    <div class="portfolio-grid">
+      <a href="landing-pages/lp_racking_industrial.html" class="portfolio-card">
+        <span class="card-icon">🏗️</span>
+        <h3 class="card-title">Racking.ca Landing Page</h3>
+        <p class="card-description">Premium dark-themed landing page with masonry gallery, lightbox functionality, and
+          video showcase.</p>
+        <div class="card-meta">
+          <span class="card-tag">Visual Storytelling</span>
+          <span class="card-tag">Lightbox</span>
+        </div>
+      </a>
+
+      <a href="landing-pages/lp_panda_impact_wrench.html" class="portfolio-card">
+        <span class="card-icon">🔧</span>
+        <h3 class="card-title">Panda Tools Product Page</h3>
+        <p class="card-description">Neuromorphic design landing page for PT-1305 Impact Wrench with soft UI and inquiry
+          form.</p>
+        <div class="card-meta">
+          <span class="card-tag">Product Page</span>
+          <span class="card-tag">Neuromorphic</span>
+        </div>
+      </a>
+
+      <a href="landing-pages/lp_bakery_donuts.html" class="portfolio-card">
+        <span class="card-icon">🍩</span>
+        <h3 class="card-title">Velvet & Glaze</h3>
+        <p class="card-description">High-end artisanal donut landing page featuring cinematic parallax effects,
+          gold-leaf aesthetics, and premium product showcases.</p>
+        <div class="card-meta">
+          <span class="card-tag">Luxury Food</span>
+          <span class="card-tag">Parallax</span>
+        </div>
+      </a>
+
+      <a href="landing-pages/lp_godox_studio.html" class="portfolio-card">
+        <span class="card-icon">📸</span>
+        <h3 class="card-title">Godox Studio</h3>
+        <p class="card-description">Professional dark-mode photography equipment landing page with technical specs and
+          gallery grid.</p>
+        <div class="card-meta">
+          <span class="card-tag">E-Commerce</span>
+          <span class="card-tag">Dark UI</span>
+        </div>
+      </a>
+
+      <a href="landing-pages/lp_jbl_headphones.html" class="portfolio-card">
+        <span class="card-icon">🎧</span>
+        <h3 class="card-title">JBL Headphones</h3>
+        <p class="card-description">High-energy neon cyberpunk landing page featuring 3D effects, marquee animations,
+          and vibrant audio visualization.</p>
+        <div class="card-meta">
+          <span class="card-tag">Cyberpunk</span>
+          <span class="card-tag">Product Launch</span>
+        </div>
+      </a>
+
+      <a href="emails/email_fashion_lifestyle_maison.html" class="portfolio-card">
+        <span class="card-icon">👗</span>
+        <h3 class="card-title">Fashion Email Campaign</h3>
+        <p class="card-description">Lifestyle fashion email template with modern aesthetics and product showcases.</p>
+        <div class="card-meta">
+          <span class="card-tag">B2C</span>
+          <span class="card-tag">Fashion</span>
+        </div>
+      </a>
+    </div>
+
+
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Iman Farasat. All rights reserved.</p>
+  </footer>
+
+</body>
+
+</html>

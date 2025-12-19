@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills & Tools | Iman Farasat</title>
+    <style>
+        /* Reset & Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #0a0a0a;
+            color: #e0e0e0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* Typography */
+        h1,
+        h2,
+        h3 {
+            color: #fff;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Global Nav */
+        .global-nav {
+            background-color: rgba(10, 10, 10, 0.95);
+            border-bottom: 1px solid #333;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-back {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #fff;
+            font-weight: 500;
+            font-size: 0.95rem;
+            padding: 8px 16px;
+            background: rgba(255, 69, 0, 0.1);
+            border: 1px solid rgba(255, 69, 0, 0.2);
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-back:hover {
+            background: rgba(255, 69, 0, 0.2);
+            border-color: #FF4500;
+            transform: translateX(-3px);
+        }
+
+        .nav-home {
+            color: #888;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .nav-home:hover {
+            color: #fff;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        /* Header */
+        .page-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .page-header h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #fff 0%, #aaa 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .page-header p {
+            font-size: 1.2rem;
+            color: #888;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Section Styling */
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 40px;
+            border-left: 4px solid #FF4500;
+            padding-left: 15px;
+        }
+
+        /* GitHub Section */
+        .github-section {
+            background: #111;
+            border: 1px solid #333;
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+            transition: border-color 0.3s;
+        }
+
+        .github-section:hover {
+            border-color: #FF4500;
+        }
+
+        .github-info h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .github-info p {
+            color: #999;
+            font-size: 1.1rem;
+        }
+
+        .github-btn {
+            background: #FF4500;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .github-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(255, 69, 0, 0.3);
+        }
+
+        /* Tools Grid */
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 25px;
+            margin-bottom: 80px;
+        }
+
+        .tool-card {
+            background: #151515;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid #222;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 160px;
+        }
+
+        .tool-card:hover {
+            background: #1a1a1a;
+            border-color: #FF4500;
+            transform: translateY(-5px);
+        }
+
+        .tool-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .tool-name {
+            font-weight: 600;
+            color: #ddd;
+        }
+
+        .tool-tag {
+            font-size: 0.8rem;
+            color: #666;
+            margin-top: 5px;
+        }
+
+        /* Skills Grid */
+        .skills-section-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .skill-block {
+            background: #111;
+            padding: 30px;
+            border-radius: 16px;
+            border-top: 3px solid #333;
+        }
+
+        .skill-block:hover {
+            border-top-color: #FF4500;
+        }
+
+        .skill-block h3 {
+            font-size: 1.4rem;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+
+        .skill-list-detail {
+            list-style: none;
+        }
+
+        .skill-list-detail li {
+            margin-bottom: 12px;
+            color: #bbb;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .skill-list-detail li::before {
+            content: "▹";
+            color: #FF4500;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #666;
+            border-top: 1px solid #222;
+            margin-top: 80px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="global-nav">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-back">← Back to Home</a>
+            <a href="https://github.com/imanfarasat" target="_blank" class="nav-home" title="Visit GitHub">GitHub
+                Profile</a>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="page-header">
+            <h1>Toolkit & Skills</h1>
+            <p>The software, platforms, and technologies I use to build and scale.</p>
+        </header>
+
+        <!-- Tools Showcase -->
+        <section>
+            <h2 class="section-title">Essential Tools</h2>
+            <div class="tools-grid">
+
+                <!-- Platform (Top Priority) -->
+                <div class="tool-card">
+                    <div class="tool-icon">🛒</div>
+                    <div class="tool-name">Shopify</div>
+                    <div class="tool-tag">Commerce + Liquid</div>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">📧</div>
+                    <div class="tool-name">Klaviyo</div>
+                    <div class="tool-tag">Email Automation</div>
+                </div>
+
+                <!-- Coding -->
+                <div class="tool-card">
+                    <div class="tool-icon">💻</div>
+                    <div class="tool-name">Cursor</div>
+                    <div class="tool-tag">AI Code Editor</div>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">🛠️</div>
+                    <div class="tool-name">VS Code</div>
+                    <div class="tool-tag">Development</div>
+                </div>
+
+                <!-- Design & Video -->
+                <div class="tool-card">
+                    <div class="tool-icon">🎨</div>
+                    <div class="tool-name">Adobe CC</div>
+                    <div class="tool-tag">Creative Suite</div>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">🎞️</div>
+                    <div class="tool-name">DaVinci Resolve</div>
+                    <div class="tool-tag">Video Editing</div>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">🎬</div>
+                    <div class="tool-name">CapCut</div>
+                    <div class="tool-tag">Content Creation</div>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">📱</div>
+                    <div class="tool-name">InShot</div>
+                    <div class="tool-tag">Mobile Editing</div>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">🖌️</div>
+                    <div class="tool-name">Canva</div>
+                    <div class="tool-tag">Design Asset</div>
+                </div>
+
+                <!-- Marketing & Data -->
+                <div class="tool-card">
+                    <div class="tool-icon">📊</div>
+                    <div class="tool-name">GA4</div>
+                    <div class="tool-tag">Google Analytics</div>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">📈</div>
+                    <div class="tool-name">SemRush</div>
+                    <div class="tool-tag">SEO & Keyword</div>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">🎯</div>
+                    <div class="tool-name">Meta Ads</div>
+                    <div class="tool-tag">Ad Manager</div>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">🔍</div>
+                    <div class="tool-name">Google Ads</div>
+                    <div class="tool-tag">PPC Campaigns</div>
+                </div>
+
+                <!-- Other -->
+                <div class="tool-card">
+                    <div class="tool-icon">🧠</div>
+                    <div class="tool-name">Google AI</div>
+                    <div class="tool-tag">Gemini / Labs</div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Comprehensive Skills List -->
+        <section>
+            <h2 class="section-title">Technical Proficiencies</h2>
+            <div class="skills-section-grid">
+
+                <div class="skill-block">
+                    <h3>🚀 Digital Marketing</h3>
+                    <ul class="skill-list-detail">
+                        <li>Meta Ads (Facebook & Instagram)</li>
+                        <li>Google Ads (Search & Display)</li>
+                        <li>Google Analytics 4 (GA4)</li>
+                        <li>SemRush & SEO Strategy</li>
+                        <li>CRO & A/B Testing</li>
+                        <li>Audience Segmentation</li>
+                    </ul>
+                </div>
+
+                <div class="skill-block">
+                    <h3>👨‍💻 Development & Code</h3>
+                    <ul class="skill-list-detail">
+                        <li>HTML5 & CSS3 (Expert)</li>
+                        <li>Shopify Liquid (Advanced)</li>
+                        <li>JavaScript & DOM Manipulation</li>
+                        <li>JSON & Data Structures</li>
+                        <li>Git & Version Control</li>
+                        <li>Responsive Mobile Design</li>
+                    </ul>
+                </div>
+
+                <div class="skill-block">
+                    <h3>💌 Email Marketing</h3>
+                    <ul class="skill-list-detail">
+                        <li>Klaviyo Advanced Flows</li>
+                        <li>Custom HTML Templates</li>
+                        <li>Dark Mode Optimization</li>
+                        <li>Deliverability (SPF/DKIM/DMARC)</li>
+                        <li>Litmus / Email on Acid Testing</li>
+                        <li>List Hygiene & Growth</li>
+                    </ul>
+                </div>
+
+                <div class="skill-block">
+                    <h3>🎥 Content & Creative</h3>
+                    <ul class="skill-list-detail">
+                        <li>Video Editing (DaVinci/CapCut)</li>
+                        <li>Visual Storytelling</li>
+                        <li>Graphic Design (Adobe/Canva)</li>
+                        <li>Copywriting & Scripting</li>
+                        <li>Social Media Strategy</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Iman Farasat</p>
+    </footer>
+
+</body>
+
+</html>

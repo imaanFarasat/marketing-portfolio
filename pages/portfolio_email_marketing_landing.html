@@ -1,0 +1,740 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Marketing Portfolio - B2B & B2C</title>
+    <link rel="stylesheet" href="../assets/css/creative_style.css">
+    <link rel="stylesheet" href="../assets/css/navigation.css">
+    <style>
+        /* Specific overrides for Email Portfolio */
+        .hero-section {
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+            padding: 120px 20px 100px;
+            text-align: center;
+            color: #ffffff;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #2c3e50, #e67e22, #6366f1);
+        }
+
+        .hero-section h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: #ffffff;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+
+        .hero-section p {
+            color: #a0a0a0;
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .section-title {
+            padding: 40px 5%;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--text-color);
+            border-bottom: 1px solid var(--border-color);
+            margin-top: 20px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .email-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            /* Single column for horizontal cards */
+            gap: 30px;
+            padding: 40px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .email-card {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--card-shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: row;
+            /* Horizontal layout */
+            border: 1px solid var(--border-color);
+            height: 280px;
+            /* Fixed height */
+        }
+
+        .email-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .email-preview {
+            flex: 0 0 320px;
+            /* Fixed width for preview area */
+            background-color: #f9f9f9;
+            position: relative;
+            overflow: hidden;
+            border-right: 1px solid #eee;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Static Image Preview Styles */
+        .preview-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            /* Ensures the image covers the preview area cleanly */
+            object-position: top center;
+            /* Show the top of the email */
+            transition: transform 0.5s ease;
+        }
+
+        .email-card:hover .preview-image {
+            transform: scale(1.05);
+            /* Subtle zoom on hover */
+        }
+
+        .email-info {
+            flex: 1;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .email-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #000000;
+        }
+
+        .email-desc {
+            font-size: 1rem;
+            color: #222222;
+            font-weight: 500;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        /* REBUILT HERO SECTION */
+        .page-hero {
+            background-color: #f8f9fa;
+            padding: 80px 20px 60px;
+            text-align: center;
+            border-bottom: 1px solid #e9ecef;
+            position: relative;
+        }
+
+        .page-hero h1 {
+            font-size: 2.8rem;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .page-hero p {
+            font-size: 1.1rem;
+            color: #6c757d;
+            max-width: 600px;
+            margin: 0 auto 40px;
+            line-height: 1.6;
+        }
+
+        /* Top Nav ("Back") */
+        .top-nav {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+
+        .back-link {
+            text-decoration: none;
+            color: #6c757d;
+            font-weight: 500;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            transition: color 0.2s;
+        }
+
+        .back-link:hover {
+            color: #2c3e50;
+        }
+
+        /* Filter Navigation */
+        .filter-nav {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            /* Allows wrapping on small screens without forcing stacks */
+        }
+
+        .nav-pill {
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: white;
+            transition: transform 0.2s, box-shadow 0.2s;
+            white-space: nowrap;
+        }
+
+        .nav-pill:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Responsive */
+        @media screen and (max-width: 768px) {
+            .page-hero {
+                padding: 60px 20px 40px;
+            }
+
+            .page-hero h1 {
+                font-size: 2rem;
+            }
+
+            .top-nav {
+                position: relative;
+                top: 0;
+                left: 0;
+                text-align: left;
+                margin-bottom: 20px;
+                display: block;
+            }
+
+            /* Enhanced scrollable nav for mobile */
+            .filter-nav {
+                justify-content: flex-start;
+                overflow-x: auto;
+                padding-bottom: 10px;
+                -webkit-overflow-scrolling: touch;
+                margin: 0 -20px;
+                padding-left: 20px;
+                padding-right: 20px;
+            }
+
+            /* Hide scrollbar */
+            .filter-nav::-webkit-scrollbar {
+                display: none;
+            }
+        }
+
+        .email-tag {
+            display: inline-block;
+            padding: 6px 12px;
+            background-color: var(--accent-color);
+            color: white;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .tag-b2b {
+            background-color: #2c3e50;
+        }
+
+        .tag-b2c {
+            background-color: #e67e22;
+        }
+
+        .tag-trans {
+            background-color: #6366f1;
+        }
+
+        .view-btn {
+            margin-top: auto;
+            /* Push to bottom if flex container allows, or just margin */
+            padding: 10px 20px;
+            border: 1px solid #FF4500;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            background-color: transparent;
+            color: #FF4500;
+            font-weight: 700;
+            transition: all 0.2s;
+        }
+
+        .email-card:hover .view-btn {
+            background-color: var(--secondary-color);
+            border-color: var(--secondary-color);
+        }
+
+        .placeholder-icon {
+            font-size: 4rem;
+        }
+
+        /* Mobile Responsive adjustment */
+        @media screen and (max-width: 768px) {
+
+            /* Show breadcrumb clearly on mobile */
+            .breadcrumb-link {
+                position: static;
+                display: inline-block;
+                margin-bottom: 20px;
+                align-self: flex-start;
+            }
+
+            .email-grid {
+                padding: 20px 10px;
+                gap: 20px;
+            }
+
+            .email-card {
+                flex-direction: column;
+                height: auto;
+            }
+
+            .email-preview {
+                flex: none;
+                height: 250px;
+                width: 100%;
+                border-right: none;
+                border-bottom: 1px solid #eee;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- New Hero Section -->
+    <header class="page-hero">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Home</a>
+        </div>
+
+        <h1>Email Marketing Portfolio</h1>
+        <p>A comprehensive collection of high-converting email campaigns, covering B2B machinery, B2C lifestyle, and
+            transactional flows.</p>
+
+        <nav class="filter-nav">
+            <a href="#b2b" class="nav-pill" style="background-color: #2c3e50;">B2B Campaigns</a>
+            <a href="#b2c" class="nav-pill" style="background-color: #e67e22;">B2C Campaigns</a>
+            <a href="#transactional" class="nav-pill" style="background-color: #6366f1;">Transactional</a>
+        </nav>
+    </header>
+
+
+
+    <!-- B2C Section -->
+    <div id="b2c" class="section-title" style="scroll-margin-top: 20px;">B2C Campaigns (Lifestyle & Retail)</div>
+    <div class="email-grid">
+
+        <a href="../assets/images/Email%20Marketing%20Sample%20A.png" class="email-card">
+            <div class="email-preview">
+                <img src="../assets/images/Email%20Marketing%20Sample%20A.png" alt="Strategic Email Architecture"
+                    class="preview-image">
+            </div>
+            <div class="email-info">
+                <span class="email-tag" style="background-color: #FF4500;">Featured Strategy</span>
+                <div class="email-title">Strategic Email Architecture</div>
+                <div class="email-desc">A high-fidelity example of conversion-focused email design.</div>
+                <div class="view-btn">View Full Image &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_fashion_lifestyle_maison.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Fashion Email Preview" class="preview-image">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-b2c">Fashion</span>
+                <div class="email-title">Maison Lifestyle</div>
+                <div class="email-desc">Typographic and image-led fashion promotion.</div>
+                <div class="view-btn">View Campaign &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_maison_summer_collection.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://i.pinimg.com/1200x/30/bb/df/30bbdfaf0c41ad426e4729532bedbf0d.jpg"
+                    alt="Summer Collection" class="preview-image">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-b2c">Fashion</span>
+                <div class="email-title">Summer Collection</div>
+                <div class="email-desc">Vibrant seasonal showcase with responsive grid.</div>
+                <div class="view-btn">View Campaign &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_bombshell.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://i.pinimg.com/1200x/8a/4e/9d/8a4e9dea22cd28778a4df6bea9c21899.jpg"
+                    alt="Bombshell Wax Email Preview" class="preview-image">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-b2c">Beauty & Wellness</span>
+                <div class="email-title">Bombshell Wax</div>
+                <div class="email-desc">High-impact visual email for beauty services.</div>
+                <div class="view-btn">View Campaign &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_yooperlite.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://rezagemcollection.ca/cdn/shop/files/e14e4dc4-4a6cd6_e2abf31bf39844a09ea99863ba7bc6b5_mv2.jpg?v=1756628679&width=900"
+                    alt="Yooperlite Preview" class="preview-image">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-b2c">Gemstones</span>
+                <div class="email-title">Yooperlite "Fire Rock"</div>
+                <div class="email-desc">Dark magma aesthetic highlighting UV-reactive stones.</div>
+                <div class="view-btn">View Campaign &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_turquoise.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://rezagemcollection.ca/cdn/shop/files/0923069e-4a6cd6_348d3cc28951476090a8ca58d16cf870_mv2.jpg"
+                    alt="Turquoise Collection" class="preview-image">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-b2c">Jewelry</span>
+                <div class="email-title">Turquoise Collection</div>
+                <div class="email-desc">Elegant layout showcasing premium jewelry pieces.</div>
+                <div class="view-btn">View Campaign &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_fashion_gemstone.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://rezagemcollection.ca/cdn/shop/files/IMG_3458.jpg?v=1763492923&width=600"
+                    alt="Gemstone Extravaganza" class="preview-image"
+                    style="object-position: center; object-fit: contain; padding: 15px; background: #ced1cb;">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-b2c">Luxury</span>
+                <div class="email-title">Gemstone Extravaganza</div>
+                <div class="email-desc">High-ticket item showcase with premium typography.</div>
+                <div class="view-btn">View Campaign &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_restaurant_cafe.html" class="email-card">
+            <div class="email-preview">
+                <img src="../assets/images/pamchal (1).jpg" alt="Pamchal Restaurant" class="preview-image">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-b2c">Hospitality</span>
+                <div class="email-title">Pamchal Restaurant</div>
+                <div class="email-desc">Appetizing visuals for food & beverage marketing.</div>
+                <div class="view-btn">View Campaign &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_music_event_promotion.html" class="email-card">
+            <div class="email-preview">
+                <img src="../assets/images/music_event_hero.jpg" alt="Music Event Promo" class="preview-image">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-b2c">Events</span>
+                <div class="email-title">Music Event Promo</div>
+                <div class="email-desc">Concert promotion with ticket reservation flow.</div>
+                <div class="view-btn">View Campaign &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_neumorphic_product.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://static.ticimax.cloud/cdn-cgi/image/width=250,quality=90/53979/uploads/urunresimleri/buyuk/bilge-inox-19-100-standart-gn-kuvet-17-24d-ba.png"
+                    alt="Neumorphic Product Launch" class="preview-image"
+                    style="object-position: center; object-fit: contain; padding: 15px; background: #f4f4f4;">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-b2c">Tech</span>
+                <div class="email-title">Neumorphic Product Launch</div>
+                <div class="email-desc">Modern soft-UI design for gadget announcements.</div>
+                <div class="view-btn">View Campaign &rarr;</div>
+            </div>
+        </a>
+
+
+        <a href="../emails/email_black_friday.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://ae-pic-a1.aliexpress-media.com/kf/S139e89a761d844ebb3045186ef9224caQ.jpg_960x960q75.jpg"
+                    alt="Black Friday Email Preview" class="preview-image"
+                    style="object-position: center; object-fit: contain; padding: 10px; background: #494542;">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-b2c">Seasonal</span>
+                <div class="email-title">Black Friday Sale</div>
+                <div class="email-desc">High-urgency sales campaign template with countdowns.</div>
+                <div class="view-btn">View Campaign &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_shopping_deals.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/tjkr8ecmktw7qooy9d0h/NIKE+SHOX+TL.png"
+                    alt="Shopping Deals" class="preview-image"
+                    style="object-position: center; object-fit: contain; padding: 10px; background: #f5f5f5;">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-b2c">Retail</span>
+                <div class="email-title">Shopping Deals</div>
+                <div class="email-desc">Grid layout for multi-product retail promotions.</div>
+                <div class="view-btn">View Campaign &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../landing-pages/lp_travel_resorts.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://res.cloudinary.com/dt7fk1dey/image/upload/f_jpg,q_auto/v1754757498/dfug7nvvwzu4xdxnttmh.webp"
+                    alt="Travel Email Preview" class="preview-image">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-b2c">Resorts</span>
+                <div class="email-title">Dream Resorts</div>
+                <div class="email-desc">Vibrant, aspirational imagery for travel bookings.</div>
+                <div class="view-btn">View Campaign &rarr;</div>
+            </div>
+        </a>
+
+    </div>
+
+    <!-- B2B Section -->
+    <div id="b2b" class="section-title" style="scroll-margin-top: 20px;">B2B Campaigns (Industrial & Corporate)</div>
+    <div class="email-grid">
+
+        <a href="../emails/email_rio.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://i.pinimg.com/1200x/25/d6/5f/25d65f6e76eaf88a1831e0d3b3ba5acc.jpg"
+                    alt="Rio Dubai Refrigeration" class="preview-image" style="object-position: center;">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-b2b">B2B Machinery</span>
+                <div class="email-title">Rio Dubai Refrigeration</div>
+                <div class="email-desc">Clean, clinical design for commercial equipment.</div>
+                <div class="view-btn">View Campaign &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_forklift.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://i.pinimg.com/736x/82/ba/24/82ba24eb7e97dc0c572067cc08f0ed1a.jpg"
+                    alt="Forklift Email Preview" class="preview-image">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-b2b">B2B Heavy Equipment</span>
+                <div class="email-title">Forklift UAE</div>
+                <div class="email-desc">Industrial dark theme with high-contrast styling.</div>
+                <div class="view-btn">View Campaign &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_golden_light.html" class="email-card">
+            <div class="email-preview">
+                <img src="../assets/images/pvc_fire_retardant_tarpaulin.jpg" alt="Golden Light Email Preview"
+                    class="preview-image"
+                    style="object-position: center; object-fit: contain; padding: 15px; background: #ffffff;">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-b2b">B2B Supplies</span>
+                <div class="email-title">Golden Light Trading</div>
+                <div class="email-desc">Product catalog heavy design for bulk supplies.</div>
+                <div class="view-btn">View Campaign &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_panda_tools.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://www.pandatools.tr/cdn/shop/files/retouch_2025091114455030.jpg?v=1757579919&width=493"
+                    alt="Panda Tools Email Preview" class="preview-image"
+                    style="object-position: center; object-fit: contain; padding: 15px; background: #ffffff;">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-b2b">B2B Tools</span>
+                <div class="email-title">Panda Tools New Arrivals</div>
+                <div class="email-desc">Bold, tech-focused showcase of industrial power tools.
+                </div>
+                <div class="view-btn">View Campaign &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_informative_newsletter.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://i.pinimg.com/1200x/0f/32/67/0f3267f6f9f63071d9663b9f4c87de79.jpg"
+                    alt="Newsletter Preview" class="preview-image"
+                    style="object-position: center; object-fit: contain; padding: 15px; background: #ffffff;">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-b2b">Corporate Comms</span>
+                <div class="email-title">Monthly Newsletter</div>
+                <div class="email-desc">Professional layout for company updates and news.</div>
+                <div class="view-btn">View Campaign &rarr;</div>
+            </div>
+        </a>
+
+    </div>
+
+    <!-- Transactional & Flows Section -->
+    <div id="transactional" class="section-title" style="scroll-margin-top: 20px;">Transactional & Automated Flows</div>
+    <div class="email-grid">
+
+        <a href="../emails/email_welcome.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://ae-pic-a1.aliexpress-media.com/kf/S0e18dfba1c884795a50cab6d1f564b2bN.jpg_960x960q75.jpg"
+                    alt="Welcome Series" class="preview-image">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-trans">Onboarding</span>
+                <div class="email-title">Welcome Series</div>
+                <div class="email-desc">Warm, branded welcome email to nurture new subscribers.
+                </div>
+                <div class="view-btn">View Template &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_abandoned_cart.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://images.weserv.nl/?url=https://ae-pic-a1.aliexpress-media.com/kf/S640bbb0412964c67b0d855da687b11d9K.jpg_960x960q75.jpg"
+                    alt="Abandoned Cart Email Preview" class="preview-image">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-trans">Retention</span>
+                <div class="email-title">Abandoned Cart Recovery</div>
+                <div class="email-desc">Conversion-focused reminder email to recover sales.</div>
+                <div class="view-btn">View Template &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_ecommerce_reactivation.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://en.love-onfriday.com/cdn/shop/files/DVN-BDY-ST-01-Siyah_1_460x.jpg?v=1761122174"
+                    alt="Reactivation" class="preview-image">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-trans">Re-engagement</span>
+                <div class="email-title">Customer Reactivation</div>
+                <div class="email-desc">Win-back campaign designed to re-engage dormant users.
+                </div>
+                <div class="view-btn">View Template &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_order_confirmation_ubuy.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://images.weserv.nl/?url=https://ae-pic-a1.aliexpress-media.com/kf/Sdbd23024af5d49028584ed6f07f59a60r.jpg_960x960q75.jpg_.avif"
+                    alt="Order Confirmation" class="preview-image"
+                    style="object-position: center; object-fit: contain; padding: 10px; background: #f5f5f5;">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-trans">Transactional</span>
+                <div class="email-title">Order Confirmation (Branded)</div>
+                <div class="email-desc">Detailed receipt and shipping info for Ubuy.</div>
+                <div class="view-btn">View Template &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_order_confirmation_generic.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://images.weserv.nl/?url=https://ae-pic-a1.aliexpress-media.com/kf/S7ff0f076d41d403181e14847b3c74203G.jpg_960x960q75.jpg_.avif"
+                    alt="Simple Receipt" class="preview-image">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-trans">Transactional</span>
+                <div class="email-title">Order Confirmation (Simple)</div>
+                <div class="email-desc">Clean, minimalist receipt template.</div>
+                <div class="view-btn">View Template &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_post_purchase_upsell.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://images.weserv.nl/?url=https://ae-pic-a1.aliexpress-media.com/kf/S8a04ac479a3141718a802a4b4381e668e.jpg_960x960q75.jpg"
+                    alt="Upsell" class="preview-image">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-trans">Upsell</span>
+                <div class="email-title">Post-Purchase Upsell</div>
+                <div class="email-desc">Strategic product recommendations after purchase.</div>
+                <div class="view-btn">View Template &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_product_review.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://rezagemcollection.ca/cdn/shop/files/3d5c6ae9-4a6cd6_a351b240d44345c7a45b21dce1c63802_mv2.jpg?v=1756629477&width=600"
+                    alt="Review Request" class="preview-image">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-trans">Feedback</span>
+                <div class="email-title">Review Request</div>
+                <div class="email-desc">Polite request for user feedback and ratings.</div>
+                <div class="view-btn">View Template &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_account_verification.html" class="email-card">
+            <div class="email-preview">
+                <img src="https://mintmarket-ae-2.nimbus-cdn.uk/wp-content/uploads/2024/09/Mint-Market-Logo-1024x466.webp?format=webp&nv=8ac84084-091d-4bc9-b0ce-e45f4f3639f1"
+                    alt="Secure Verification" class="preview-image"
+                    style="object-position: center; object-fit: contain; padding: 20px; background: #f5f5f5;">
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-trans">Security</span>
+                <div class="email-title">Account Verification</div>
+                <div class="email-desc">Clean, secure authentication flow with bulletproof CTA.
+                </div>
+                <div class="view-btn">View Template &rarr;</div>
+            </div>
+        </a>
+
+        <a href="../emails/email_password_reset.html" class="email-card">
+            <div class="email-preview"
+                style="background: linear-gradient(135deg, #2c3e50 0%, #000000 100%); display: flex; align-items: center; justify-content: center; flex-direction: column; height: 200px;">
+                <span style="font-size: 48px; margin-bottom: 10px;">🔒</span>
+                <span
+                    style="color: #ffffff; font-family: 'Helvetica Neue', sans-serif; font-weight: bold; letter-spacing: 2px; font-size: 14px;">SECURE
+                    FLOW</span>
+            </div>
+            <div class="email-info">
+                <span class="email-tag tag-trans">Security</span>
+                <div class="email-title">Password Reset</div>
+                <div class="email-desc">Clear, urgent instructions for account recovery.</div>
+                <div class="view-btn">View Template &rarr;</div>
+            </div>
+        </a>
+
+    </div>
+
+    <!-- Strategy Section -->
+    <div style="text-align:center; padding: 60px;">
+        <a href="../index.html" class="view-btn" style="padding: 15px 30px; font-size: 1rem;">Back to Main Portfolio</a>
+    </div>
+
+    <script src="../assets/js/navigation.js"></script>
+</body>
+
+</html>

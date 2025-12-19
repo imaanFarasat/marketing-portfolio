@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial Coffee Copywriting — Iman Farasat</title>
+    <link rel="stylesheet" href="../assets/css/navigation.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+        /* ============================================
+           RESET & BASE STYLES
+           ============================================ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #050505;
+            color: #e0e0e0;
+            overflow-x: hidden;
+            min-height: 100vh;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.3s ease;
+        }
+
+        /* ============================================
+           SIDEBAR NAVIGATION
+           ============================================ */
+        .sidebar {
+            width: 280px;
+            background: #0a0a0a;
+            padding: 48px 32px;
+            position: fixed;
+            height: 100vh;
+            overflow-y: auto;
+            border-right: 1px solid #222;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 56px;
+            color: #fff;
+            letter-spacing: -0.5px;
+        }
+
+        .logo a:hover {
+            color: #d4a574;
+        }
+
+        .menu-title {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 20px;
+            font-weight: 600;
+            color: #666;
+        }
+
+        .menu-item {
+            font-size: 0.95rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+            cursor: pointer;
+            padding: 12px 16px;
+            border-radius: 8px;
+            color: #888;
+            display: block;
+            border: 1px solid transparent;
+        }
+
+        .menu-item:hover {
+            background: rgba(255, 255, 255, 0.03);
+            color: #fff;
+            border-color: #333;
+        }
+
+        .menu-item.active {
+            background: #111;
+            color: #fff;
+            border-color: #333;
+        }
+
+        /* ============================================
+           MAIN CONTENT AREA
+           ============================================ */
+        .main-content {
+            margin-left: 280px;
+            padding: 80px 100px;
+            max-width: 1400px;
+        }
+
+        .header {
+            margin-bottom: 100px;
+            max-width: 800px;
+        }
+
+        .header h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            letter-spacing: -1.5px;
+            margin-bottom: 20px;
+            color: #fff;
+            line-height: 1.1;
+        }
+
+        .header h1 span {
+            display: block;
+            background: linear-gradient(135deg, #d4a574 0%, #8b6f47 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            color: #888;
+            line-height: 1.7;
+        }
+
+        /* ============================================
+           SHOWCASE GRID
+           ============================================ */
+        .showcase-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 150px;
+            gap: 80px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeIn 1s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .showcase-item:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .visual-container {
+            width: 50%;
+            position: relative;
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        .visual-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .visual-container:hover img {
+            transform: scale(1.05);
+        }
+
+        .copy-container {
+            width: 45%;
+        }
+
+        .machine-type {
+            font-family: 'Space Mono', monospace;
+            color: #d4a574;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .headline {
+            font-size: 2.5rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 25px;
+            color: #fff;
+        }
+
+        .body-copy {
+            font-size: 1.15rem;
+            color: #ccc;
+            white-space: pre-line;
+            line-height: 1.8;
+            font-weight: 300;
+            border-left: 2px solid #d4a574;
+            padding-left: 30px;
+        }
+
+        /* ============================================
+           RESPONSIVE STYLES
+           ============================================ */
+        @media (max-width: 1024px) {
+            .sidebar {
+                width: 240px;
+            }
+
+            .main-content {
+                margin-left: 240px;
+                padding: 40px;
+            }
+
+            .headline {
+                font-size: 2rem;
+            }
+
+            .showcase-item {
+                gap: 40px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .sidebar {
+                position: relative;
+                width: 100%;
+                height: auto;
+                border-right: none;
+                border-bottom: 1px solid #222;
+            }
+
+            .main-content {
+                margin-left: 0;
+                padding: 30px 20px;
+            }
+
+            .showcase-item {
+                flex-direction: column !important;
+                margin-bottom: 80px;
+                gap: 30px;
+            }
+
+            .visual-container,
+            .copy-container {
+                width: 100%;
+            }
+
+            .header h1 {
+                font-size: 2.5rem;
+            }
+
+            .body-copy {
+                padding-left: 20px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <div class="logo">
+            <a href="email_marketing.html">Iman Farasat</a>
+        </div>
+
+        <div class="menu-title">NAVIGATION</div>
+
+        <a href="email_marketing.html" class="menu-item">← Back to Portfolio</a>
+        <a href="subject_lines_showcase.html" class="menu-item">Subject Lines Strategy</a>
+        <a href="industrial_copywriting_showcase.html" class="menu-item">Industrial Copywriting</a>
+        <a href="#" class="menu-item active">Coffee Copywriting</a>
+    </aside>
+
+    <main class="main-content">
+        <div class="header">
+            <h1>Brewing Excellence, <span>One Word at a Time.</span></h1>
+            <p>Copywriting that captures the soul of specialty coffee. From the first grind to the final pour—words that
+                awaken the senses and celebrate the craft.</p>
+        </div>
+
+        <!-- 1. La Marzocco Linea PB Espresso Machine -->
+        <div class="showcase-item" style="animation-delay: 0.1s;">
+            <div class="visual-container">
+                <img src="https://cdn.shopify.com/s/files/1/1201/3604/files/enhanced_126LaMarzoccoLineaMicra-StainlessSteel_1.avif?v=1762375480&width=592&crop=center"
+                    alt="La Marzocco Linea Micra Espresso Machine">
+            </div>
+            <div class="copy-container">
+                <span class="machine-type">Espresso Excellence</span>
+                <div class="headline">The Icon Refined</div>
+                <div class="body-copy">Dual boilers, precision heat,
+                    Where artistry and engineering meet.
+                    Saturated groups, a barista's dream,
+                    Extracting perfection in every steam.
+                    La Marzocco's legacy, bold and true,
+                    Crafting espresso that awakens you.</div>
+            </div>
+        </div>
+
+        <!-- 2. Mahlkonig E80S Grinder -->
+        <div class="showcase-item" style="animation-delay: 0.2s;">
+            <div class="visual-container">
+                <img src="https://cdn.shopify.com/s/files/1/1201/3604/files/EK43_allround_grinder_1400_d1ea51ef-58be-4352-b69c-c37d323fc06c.png?v=1762457406&width=592&crop=center"
+                    alt="Mahlkonig EK43 All-Round Grinder">
+            </div>
+            <div class="copy-container">
+                <span class="machine-type">Precision Grinding</span>
+                <div class="headline">German Precision</div>
+                <div class="body-copy">Burrs that spin with surgical grace,
+                    Grinding beans at the perfect pace.
+                    Grind-by-weight, no waste, no guess,
+                    Consistency that defines success.
+                    From coarse to fine, the spectrum wide,
+                    Mahlkonig's mastery, your barista's pride.</div>
+            </div>
+        </div>
+
+        <!-- 3. Fetco CBS Batch Brewer -->
+        <div class="showcase-item" style="animation-delay: 0.3s;">
+            <div class="visual-container">
+                <img src="https://cdn11.bigcommerce.com/s-6h7ychjk4/images/stencil/1920w/products/11216/94835/2020-08-07_Fetco_CBS_1232_Extractor_Plus_front__86972.1746541622.png?c=1"
+                    alt="Fetco CBS 1232 Extractor Plus Batch Brewer">
+            </div>
+            <div class="copy-container">
+                <span class="machine-type">Batch Brewing</span>
+                <div class="headline">Volume Meets Virtue</div>
+                <div class="body-copy">Touchscreen control, precision flow,
+                    Brewing batches that steal the show.
+                    Thermal carafes keep flavor locked,
+                    From morning rush to five o'clock.
+                    Fetco's promise: never compromise,
+                    Quality coffee that multiplies.</div>
+            </div>
+        </div>
+
+        <!-- 4. Nuova Simonelli Aurelia Wave -->
+        <div class="showcase-item" style="animation-delay: 0.4s;">
+            <div class="visual-container">
+                <img src="https://www.nuovasimonelli.com/wp-content/uploads/2022/01/aurelia-wave-2gr-black-dx.png"
+                    alt="Nuova Simonelli Aurelia Wave">
+            </div>
+            <div class="copy-container">
+                <span class="machine-type">Temperature Profiling</span>
+                <div class="headline">Waves of Innovation</div>
+                <div class="body-copy">T3 technology, temperature's dance,
+                    Giving every bean its perfect chance.
+                    Curves and waves, a thermal ride,
+                    Unlocking flavors locked inside.
+                    Italian soul, digital mind,
+                    The future of espresso, redefined.</div>
+            </div>
+        </div>
+
+        <!-- 5. Bunn Infusion Series -->
+        <div class="showcase-item" style="animation-delay: 0.5s;">
+            <div class="visual-container">
+                <img src="https://www.bunn.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/5/2/52200.0101_icb-dv_platinum_edition_dual_voltage_infusion_series_coffee_brewer_angle_left.png"
+                    alt="Bunn Infusion Series Brewer">
+            </div>
+            <div class="copy-container">
+                <span class="machine-type">Programmable Brewing</span>
+                <div class="headline">Infusion Perfection</div>
+                <div class="body-copy">Pre-infusion bloom, a gentle start,
+                    Brewing coffee as a work of art.
+                    Programmable profiles, recipes saved,
+                    Every cup consistently craved.
+                    Bunn's legacy in every pour,
+                    Reliability you can't ignore.</div>
+            </div>
+        </div>
+
+        <!-- 6. Mazzer Major Grinder -->
+        <div class="showcase-item" style="animation-delay: 0.6s;">
+            <div class="visual-container">
+                <img src="https://cdn.shopify.com/s/files/1/0426/2135/5219/products/mazzer-major-v-electronic-doserless-espresso-grinder-black-clive-coffee-1_1024x1024.png"
+                    alt="Mazzer Major V Grinder">
+            </div>
+            <div class="copy-container">
+                <span class="machine-type">High-Volume Grinding</span>
+                <div class="headline">The Workhorse</div>
+                <div class="body-copy">Eighty-three millimeters of steel,
+                    Flat burrs that make perfection real.
+                    High-speed grinding, never slow,
+                    Built for cafes on the go.
+                    Venetian craftsmanship, tried and true,
+                    Mazzer Major, working for you.</div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="../assets/js/navigation.js"></script>
+</body>
+
+</html>
+

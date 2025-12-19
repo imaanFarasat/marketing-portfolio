@@ -1,0 +1,1105 @@
+{
+    "racking_industries": {
+        "core_primary": {
+            "category": "Core & Primary Client Industries (Highest Demand)",
+            "industries": [
+                {
+                    "id": 1,
+                    "name": "Warehousing & Distribution",
+                    "subcategories": [
+                        "Third-party logistics (3PL)",
+                        "Distribution centers",
+                        "Fulfillment centers",
+                        "Cross-dock facilities",
+                        "Public & private warehouses"
+                    ],
+                    "needs": [
+                        "pallet racking",
+                        "selective racking",
+                        "drive-in",
+                        "push-back",
+                        "mezzanines"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "HIGHEST",
+                        "typical_project_size": "$100K - $2M+",
+                        "decision_makers": [
+                            "Operations Director",
+                            "Warehouse Manager",
+                            "VP of Logistics",
+                            "Facility Manager"
+                        ],
+                        "key_pain_points": [
+                            "Capacity constraints limiting growth",
+                            "High labor costs from inefficient layouts",
+                            "Safety compliance pressure",
+                            "Seasonal inventory surges"
+                        ],
+                        "buying_triggers": [
+                            "Facility expansion or relocation",
+                            "Failed OSHA inspection",
+                            "New client contracts requiring more capacity",
+                            "Insurance premium increases",
+                            "Peak season preparation"
+                        ],
+                        "sales_approach": "ROI-focused: emphasize capacity increase, labor efficiency, and fast payback period",
+                        "typical_sales_cycle": "3-6 months",
+                        "content_strategy": [
+                            "Case studies showing capacity gains",
+                            "Safety compliance guides",
+                            "Warehouse optimization calculators",
+                            "Industry benchmark reports"
+                        ]
+                    }
+                },
+                {
+                    "id": 2,
+                    "name": "Manufacturing & Industrial Facilities",
+                    "subcategories": [
+                        "Automotive manufacturers",
+                        "Aerospace manufacturers",
+                        "Metal fabrication plants",
+                        "Plastics & injection molding",
+                        "Machinery & equipment manufacturers",
+                        "Electronics manufacturing",
+                        "Packaging manufacturers"
+                    ],
+                    "needs": [
+                        "heavy-duty racking",
+                        "cantilever",
+                        "long-span shelving",
+                        "safety systems"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "HIGH",
+                        "typical_project_size": "$75K - $1.5M",
+                        "decision_makers": [
+                            "Plant Manager",
+                            "Production Manager",
+                            "Facilities Director",
+                            "Safety Manager"
+                        ],
+                        "key_pain_points": [
+                            "Heavy load storage requirements",
+                            "Production line efficiency",
+                            "Raw material organization",
+                            "Work-in-progress storage",
+                            "Safety incidents affecting production"
+                        ],
+                        "buying_triggers": [
+                            "Production expansion",
+                            "Lean manufacturing initiatives",
+                            "Safety audit failures",
+                            "New product lines",
+                            "Equipment upgrades"
+                        ],
+                        "sales_approach": "Efficiency and safety-focused: emphasize production flow, heavy-duty capacity, and worker safety",
+                        "typical_sales_cycle": "4-8 months",
+                        "content_strategy": [
+                            "Heavy-duty capacity specifications",
+                            "Manufacturing efficiency case studies",
+                            "Safety compliance checklists",
+                            "Lean storage solutions"
+                        ]
+                    }
+                },
+                {
+                    "id": 3,
+                    "name": "Logistics & Transportation",
+                    "subcategories": [
+                        "Freight companies",
+                        "Trucking terminals",
+                        "Cargo handling facilities",
+                        "Air freight warehouses",
+                        "Rail logistics hubs",
+                        "Port storage facilities"
+                    ],
+                    "needs": [
+                        "high-density storage",
+                        "fast-access systems",
+                        "safety-compliant layouts"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "HIGH",
+                        "typical_project_size": "$150K - $3M+",
+                        "decision_makers": [
+                            "Terminal Manager",
+                            "Operations VP",
+                            "Logistics Director",
+                            "Port Authority"
+                        ],
+                        "key_pain_points": [
+                            "High throughput requirements",
+                            "Limited dwell time",
+                            "Cross-dock efficiency",
+                            "Cargo damage prevention",
+                            "Regulatory compliance"
+                        ],
+                        "buying_triggers": [
+                            "New shipping routes",
+                            "Volume increases",
+                            "Cargo damage claims",
+                            "Terminal expansion",
+                            "Contract renewals"
+                        ],
+                        "sales_approach": "Speed and durability-focused: emphasize quick access, high-density storage, and damage prevention",
+                        "typical_sales_cycle": "6-12 months (longer due to regulatory approvals)",
+                        "content_strategy": [
+                            "Throughput optimization guides",
+                            "Cargo protection case studies",
+                            "Compliance documentation",
+                            "Terminal efficiency benchmarks"
+                        ]
+                    }
+                },
+                {
+                    "id": 4,
+                    "name": "Retail & Wholesale Operations",
+                    "subcategories": [
+                        "Big-box retailers",
+                        "Wholesale distributors",
+                        "Cash & carry warehouses",
+                        "Retail back-of-house storage",
+                        "Dark stores"
+                    ],
+                    "needs": [
+                        "shelving systems",
+                        "pallet racking",
+                        "picking systems"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "MEDIUM-HIGH",
+                        "typical_project_size": "$50K - $800K",
+                        "decision_makers": [
+                            "Store Manager",
+                            "Regional Operations Manager",
+                            "Merchandising Director",
+                            "Supply Chain Manager"
+                        ],
+                        "key_pain_points": [
+                            "Seasonal inventory fluctuations",
+                            "SKU proliferation",
+                            "Back-of-house space constraints",
+                            "Picking speed for online orders",
+                            "Inventory accuracy"
+                        ],
+                        "buying_triggers": [
+                            "Store remodels",
+                            "Omnichannel expansion",
+                            "Holiday season prep",
+                            "New store openings",
+                            "Inventory shrinkage issues"
+                        ],
+                        "sales_approach": "Flexibility and accessibility-focused: emphasize easy reconfiguration, SKU density, and picking efficiency",
+                        "typical_sales_cycle": "2-4 months",
+                        "content_strategy": [
+                            "Retail storage best practices",
+                            "Omnichannel fulfillment guides",
+                            "Seasonal planning templates",
+                            "Inventory accuracy tips"
+                        ]
+                    }
+                },
+                {
+                    "id": 5,
+                    "name": "E-Commerce & Fulfillment",
+                    "subcategories": [
+                        "E-commerce warehouses",
+                        "Amazon sellers / 3PL prep centers",
+                        "Dropshipping warehouses",
+                        "Returns processing centers"
+                    ],
+                    "needs": [
+                        "picking shelves",
+                        "mezzanines",
+                        "high-throughput layouts"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "VERY HIGH",
+                        "typical_project_size": "$75K - $2M",
+                        "decision_makers": [
+                            "Fulfillment Director",
+                            "Operations Manager",
+                            "CEO/Founder (smaller operations)",
+                            "Warehouse Manager"
+                        ],
+                        "key_pain_points": [
+                            "Order volume spikes",
+                            "Fast shipping expectations",
+                            "Returns processing bottlenecks",
+                            "Labor shortages",
+                            "Peak season capacity"
+                        ],
+                        "buying_triggers": [
+                            "Rapid growth/scaling",
+                            "Prime Day/Black Friday prep",
+                            "New marketplace expansion",
+                            "SLA violations",
+                            "Warehouse lease renewal"
+                        ],
+                        "sales_approach": "Speed and scalability-focused: emphasize quick installation, modular expansion, and pick rate improvements",
+                        "typical_sales_cycle": "1-3 months (fast-moving)",
+                        "content_strategy": [
+                            "E-commerce growth case studies",
+                            "Peak season preparation guides",
+                            "Pick rate optimization tips",
+                            "Scalability planning tools"
+                        ]
+                    }
+                }
+            ]
+        },
+        "secondary_high_value": {
+            "category": "Secondary High-Value Industries",
+            "industries": [
+                {
+                    "id": 6,
+                    "name": "Food & Beverage",
+                    "subcategories": [
+                        "Food distributors",
+                        "Beverage manufacturers",
+                        "Cold storage facilities",
+                        "Frozen food warehouses",
+                        "Breweries & bottling plants"
+                    ],
+                    "needs": [
+                        "food-grade racking",
+                        "cold-storage compliant systems"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "HIGH",
+                        "typical_project_size": "$100K - $1.5M",
+                        "decision_makers": [
+                            "Plant Manager",
+                            "Quality Assurance Manager",
+                            "Cold Storage Manager",
+                            "Operations Director"
+                        ],
+                        "key_pain_points": [
+                            "Temperature control requirements",
+                            "Food safety compliance (HACCP, FDA)",
+                            "FIFO rotation challenges",
+                            "Contamination prevention",
+                            "Energy efficiency in cold storage"
+                        ],
+                        "buying_triggers": [
+                            "Food safety audits",
+                            "Facility certifications",
+                            "Product recalls",
+                            "Expansion into new product lines",
+                            "Cold storage upgrades"
+                        ],
+                        "sales_approach": "Compliance and hygiene-focused: emphasize food-grade materials, easy cleaning, and regulatory compliance",
+                        "typical_sales_cycle": "4-6 months",
+                        "content_strategy": [
+                            "Food safety compliance guides",
+                            "Cold storage best practices",
+                            "FIFO system implementations",
+                            "Sanitation protocols"
+                        ]
+                    }
+                },
+                {
+                    "id": 7,
+                    "name": "Pharmaceuticals & Healthcare",
+                    "subcategories": [
+                        "Pharmaceutical warehouses",
+                        "Medical supply distributors",
+                        "Hospitals & medical centers",
+                        "Lab storage facilities",
+                        "Vaccine storage facilities"
+                    ],
+                    "needs": [
+                        "compliant storage",
+                        "organized systems",
+                        "clean storage systems"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "HIGH",
+                        "typical_project_size": "$80K - $1.2M",
+                        "decision_makers": [
+                            "Pharmacy Director",
+                            "Supply Chain Manager",
+                            "Compliance Officer",
+                            "Facilities Manager"
+                        ],
+                        "key_pain_points": [
+                            "Strict regulatory compliance (FDA, Health Canada)",
+                            "Temperature-sensitive products",
+                            "Lot tracking and traceability",
+                            "Controlled substance security",
+                            "Expiration date management"
+                        ],
+                        "buying_triggers": [
+                            "Regulatory inspections",
+                            "New drug approvals",
+                            "Vaccine storage requirements",
+                            "Facility accreditation",
+                            "Security upgrades"
+                        ],
+                        "sales_approach": "Compliance and security-focused: emphasize regulatory adherence, traceability, and secure storage",
+                        "typical_sales_cycle": "5-8 months (extensive approval process)",
+                        "content_strategy": [
+                            "Pharmaceutical compliance guides",
+                            "Temperature monitoring solutions",
+                            "Security best practices",
+                            "Regulatory checklists"
+                        ]
+                    }
+                },
+                {
+                    "id": 8,
+                    "name": "Construction & Building Materials",
+                    "subcategories": [
+                        "Construction material suppliers",
+                        "Lumber yards",
+                        "Steel & pipe suppliers",
+                        "HVAC distributors",
+                        "Electrical wholesalers"
+                    ],
+                    "needs": [
+                        "cantilever racking",
+                        "heavy-load storage"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "MEDIUM-HIGH",
+                        "typical_project_size": "$60K - $900K",
+                        "decision_makers": [
+                            "Yard Manager",
+                            "Operations Manager",
+                            "Owner (smaller operations)",
+                            "Purchasing Manager"
+                        ],
+                        "key_pain_points": [
+                            "Long, bulky material storage",
+                            "Weather protection needs",
+                            "Forklift damage to inventory",
+                            "Material organization and retrieval",
+                            "Outdoor vs indoor storage"
+                        ],
+                        "buying_triggers": [
+                            "Inventory damage issues",
+                            "Yard expansion",
+                            "New product lines (longer materials)",
+                            "Safety incidents",
+                            "Seasonal demand preparation"
+                        ],
+                        "sales_approach": "Durability and accessibility-focused: emphasize heavy-duty construction, long-span capabilities, and easy access",
+                        "typical_sales_cycle": "2-4 months",
+                        "content_strategy": [
+                            "Cantilever racking guides",
+                            "Material protection tips",
+                            "Yard organization case studies",
+                            "Load capacity specifications"
+                        ]
+                    }
+                },
+                {
+                    "id": 9,
+                    "name": "Automotive Industry",
+                    "subcategories": [
+                        "Auto parts distributors",
+                        "Dealership storage facilities",
+                        "Tire warehouses",
+                        "Repair and service centers",
+                        "EV battery storage facilities"
+                    ],
+                    "needs": [
+                        "parts racking",
+                        "heavy shelving",
+                        "safety systems"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "MEDIUM-HIGH",
+                        "typical_project_size": "$50K - $700K",
+                        "decision_makers": [
+                            "Parts Manager",
+                            "Service Manager",
+                            "Dealership GM",
+                            "Warehouse Supervisor"
+                        ],
+                        "key_pain_points": [
+                            "SKU complexity (thousands of parts)",
+                            "Fast parts retrieval for service bays",
+                            "Tire storage and rotation",
+                            "Heavy component storage",
+                            "Parts obsolescence management"
+                        ],
+                        "buying_triggers": [
+                            "Dealership renovations",
+                            "Service bay expansion",
+                            "Inventory accuracy issues",
+                            "New vehicle lines",
+                            "EV parts storage needs"
+                        ],
+                        "sales_approach": "Organization and speed-focused: emphasize part number visibility, quick retrieval, and inventory accuracy",
+                        "typical_sales_cycle": "3-5 months",
+                        "content_strategy": [
+                            "Auto parts organization guides",
+                            "Tire storage best practices",
+                            "Inventory management tips",
+                            "Service efficiency case studies"
+                        ]
+                    }
+                },
+                {
+                    "id": 10,
+                    "name": "Aerospace & Defense",
+                    "subcategories": [
+                        "Aircraft maintenance facilities",
+                        "Aerospace parts suppliers",
+                        "Defense contractors",
+                        "Secure storage facilities"
+                    ],
+                    "needs": [
+                        "precision storage",
+                        "high safety standards"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "MEDIUM",
+                        "typical_project_size": "$100K - $2M+",
+                        "decision_makers": [
+                            "Facility Manager",
+                            "Quality Manager",
+                            "Security Director",
+                            "Procurement Manager"
+                        ],
+                        "key_pain_points": [
+                            "Strict traceability requirements",
+                            "High-value component protection",
+                            "Security clearance compliance",
+                            "Precision part organization",
+                            "FOD (Foreign Object Debris) prevention"
+                        ],
+                        "buying_triggers": [
+                            "New contracts",
+                            "Facility certifications (AS9100)",
+                            "Security audits",
+                            "Hangar expansions",
+                            "Government compliance requirements"
+                        ],
+                        "sales_approach": "Precision and security-focused: emphasize traceability, secure access, and quality standards",
+                        "typical_sales_cycle": "6-12 months (extensive approval process)",
+                        "content_strategy": [
+                            "Aerospace compliance guides",
+                            "Traceability system documentation",
+                            "Security protocols",
+                            "Quality assurance best practices"
+                        ]
+                    }
+                }
+            ]
+        },
+        "specialized_niche": {
+            "category": "Specialized & Niche Industries",
+            "industries": [
+                {
+                    "id": 11,
+                    "name": "Cold Storage & Climate-Controlled Facilities",
+                    "subcategories": [
+                        "Refrigerated warehouses",
+                        "Pharmaceutical cold storage",
+                        "Floral storage",
+                        "Specialty food storage"
+                    ],
+                    "needs": [
+                        "temperature-controlled racking",
+                        "cold-storage systems"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "MEDIUM-HIGH",
+                        "typical_project_size": "$120K - $1.8M",
+                        "decision_makers": [
+                            "Cold Storage Manager",
+                            "Facility Engineer",
+                            "Operations Director"
+                        ],
+                        "key_pain_points": [
+                            "Energy efficiency in cold environments",
+                            "Condensation and corrosion",
+                            "Temperature zone separation",
+                            "Rapid temperature recovery",
+                            "Worker safety in cold conditions"
+                        ],
+                        "buying_triggers": [
+                            "Energy cost reduction initiatives",
+                            "Facility expansion",
+                            "Corrosion replacement needs",
+                            "New cold storage zones",
+                            "Temperature compliance issues"
+                        ],
+                        "sales_approach": "Durability and efficiency-focused: emphasize corrosion resistance, energy savings, and temperature stability",
+                        "typical_sales_cycle": "4-7 months",
+                        "content_strategy": [
+                            "Cold storage efficiency guides",
+                            "Corrosion prevention tips",
+                            "Energy savings calculators",
+                            "Temperature zone design"
+                        ]
+                    }
+                },
+                {
+                    "id": 12,
+                    "name": "Recycling & Waste Management",
+                    "subcategories": [
+                        "Recycling plants",
+                        "Scrap metal yards",
+                        "E-waste processing facilities",
+                        "Waste transfer stations"
+                    ],
+                    "needs": [
+                        "heavy-duty storage",
+                        "durable systems"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "MEDIUM",
+                        "typical_project_size": "$40K - $500K",
+                        "decision_makers": [
+                            "Facility Manager",
+                            "Operations Manager",
+                            "Owner"
+                        ],
+                        "key_pain_points": [
+                            "Extreme durability requirements",
+                            "Heavy, irregular loads",
+                            "Outdoor exposure",
+                            "Contamination management",
+                            "Material sorting efficiency"
+                        ],
+                        "buying_triggers": [
+                            "Equipment damage",
+                            "Facility expansion",
+                            "New material streams",
+                            "Safety incidents",
+                            "Operational efficiency needs"
+                        ],
+                        "sales_approach": "Durability-focused: emphasize heavy-duty construction, outdoor ratings, and abuse resistance",
+                        "typical_sales_cycle": "2-4 months",
+                        "content_strategy": [
+                            "Heavy-duty specifications",
+                            "Outdoor storage solutions",
+                            "Material handling efficiency",
+                            "Durability case studies"
+                        ]
+                    }
+                },
+                {
+                    "id": 13,
+                    "name": "Chemical & Hazardous Materials",
+                    "subcategories": [
+                        "Chemical manufacturers",
+                        "Paint & coating manufacturers",
+                        "Hazardous material storage",
+                        "Oil & gas supply depots"
+                    ],
+                    "needs": [
+                        "safety-rated racking",
+                        "compliant systems"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "MEDIUM-HIGH",
+                        "typical_project_size": "$80K - $1.2M",
+                        "decision_makers": [
+                            "EHS Manager",
+                            "Facility Manager",
+                            "Compliance Officer",
+                            "Operations Director"
+                        ],
+                        "key_pain_points": [
+                            "Hazmat storage regulations",
+                            "Spill containment requirements",
+                            "Fire safety compliance",
+                            "Chemical compatibility",
+                            "Emergency response access"
+                        ],
+                        "buying_triggers": [
+                            "Safety audits",
+                            "Regulatory violations",
+                            "Facility certifications",
+                            "Insurance requirements",
+                            "Incident investigations"
+                        ],
+                        "sales_approach": "Safety and compliance-focused: emphasize regulatory adherence, spill containment, and fire ratings",
+                        "typical_sales_cycle": "5-8 months (extensive compliance review)",
+                        "content_strategy": [
+                            "Hazmat storage regulations",
+                            "Fire safety compliance guides",
+                            "Spill containment solutions",
+                            "Emergency access protocols"
+                        ]
+                    }
+                },
+                {
+                    "id": 14,
+                    "name": "Government & Public Sector",
+                    "subcategories": [
+                        "Municipal warehouses",
+                        "Federal & provincial storage facilities",
+                        "Military storage",
+                        "Emergency response warehouses",
+                        "Utilities storage"
+                    ],
+                    "needs": [
+                        "secure storage",
+                        "compliant systems"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "MEDIUM",
+                        "typical_project_size": "$75K - $1.5M",
+                        "decision_makers": [
+                            "Procurement Officer",
+                            "Facility Manager",
+                            "Department Head",
+                            "Contracting Officer"
+                        ],
+                        "key_pain_points": [
+                            "Budget constraints",
+                            "Procurement process complexity",
+                            "Security requirements",
+                            "Long-term durability needs",
+                            "Compliance with government standards"
+                        ],
+                        "buying_triggers": [
+                            "Budget cycles (fiscal year)",
+                            "Facility upgrades",
+                            "Security assessments",
+                            "Emergency preparedness initiatives",
+                            "Asset management programs"
+                        ],
+                        "sales_approach": "Value and compliance-focused: emphasize competitive pricing, government certifications, and long-term durability",
+                        "typical_sales_cycle": "6-18 months (RFP process)",
+                        "content_strategy": [
+                            "Government procurement guides",
+                            "Compliance documentation",
+                            "Long-term value analysis",
+                            "Security specifications"
+                        ]
+                    }
+                },
+                {
+                    "id": 15,
+                    "name": "Education & Institutions",
+                    "subcategories": [
+                        "Universities & colleges",
+                        "Research facilities",
+                        "School district warehouses",
+                        "Campus maintenance storage"
+                    ],
+                    "needs": [
+                        "organized storage",
+                        "flexible systems"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "LOW-MEDIUM",
+                        "typical_project_size": "$30K - $400K",
+                        "decision_makers": [
+                            "Facilities Director",
+                            "Purchasing Manager",
+                            "Campus Operations Manager"
+                        ],
+                        "key_pain_points": [
+                            "Limited budgets",
+                            "Seasonal storage needs",
+                            "Multi-purpose space requirements",
+                            "Student safety concerns",
+                            "Long-term planning"
+                        ],
+                        "buying_triggers": [
+                            "Campus expansions",
+                            "Budget approvals",
+                            "Safety audits",
+                            "Space optimization initiatives",
+                            "Facility renovations"
+                        ],
+                        "sales_approach": "Budget and flexibility-focused: emphasize cost-effectiveness, reconfigurability, and safety",
+                        "typical_sales_cycle": "4-8 months (budget approval cycles)",
+                        "content_strategy": [
+                            "Educational facility guides",
+                            "Budget planning tools",
+                            "Safety best practices",
+                            "Space optimization tips"
+                        ]
+                    }
+                },
+                {
+                    "id": 16,
+                    "name": "Agriculture & Agri-Business",
+                    "subcategories": [
+                        "Farm supply distributors",
+                        "Seed & fertilizer storage",
+                        "Agricultural equipment dealers",
+                        "Produce distribution centers"
+                    ],
+                    "needs": [
+                        "bulk storage",
+                        "heavy-duty racking"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "MEDIUM",
+                        "typical_project_size": "$50K - $700K",
+                        "decision_makers": [
+                            "Operations Manager",
+                            "Owner",
+                            "Warehouse Manager"
+                        ],
+                        "key_pain_points": [
+                            "Seasonal demand fluctuations",
+                            "Bulk product storage",
+                            "Weather protection needs",
+                            "Heavy equipment storage",
+                            "Produce freshness preservation"
+                        ],
+                        "buying_triggers": [
+                            "Harvest season preparation",
+                            "Facility expansion",
+                            "New product lines",
+                            "Equipment upgrades",
+                            "Weather damage replacement"
+                        ],
+                        "sales_approach": "Durability and capacity-focused: emphasize bulk storage, weather resistance, and seasonal flexibility",
+                        "typical_sales_cycle": "3-6 months (seasonal timing)",
+                        "content_strategy": [
+                            "Agricultural storage guides",
+                            "Seasonal planning tips",
+                            "Bulk storage solutions",
+                            "Weather protection strategies"
+                        ]
+                    }
+                },
+                {
+                    "id": 17,
+                    "name": "Furniture & Home Goods",
+                    "subcategories": [
+                        "Furniture manufacturers",
+                        "Mattress warehouses",
+                        "Home improvement distribution",
+                        "Appliance warehouses"
+                    ],
+                    "needs": [
+                        "cantilever racking",
+                        "wide-span storage"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "MEDIUM",
+                        "typical_project_size": "$60K - $800K",
+                        "decision_makers": [
+                            "Warehouse Manager",
+                            "Operations Director",
+                            "Distribution Manager"
+                        ],
+                        "key_pain_points": [
+                            "Large, bulky item storage",
+                            "Product damage prevention",
+                            "Showroom vs warehouse balance",
+                            "Delivery scheduling efficiency",
+                            "Returns processing"
+                        ],
+                        "buying_triggers": [
+                            "Warehouse expansion",
+                            "Product line additions",
+                            "Damage reduction initiatives",
+                            "E-commerce growth",
+                            "Showroom renovations"
+                        ],
+                        "sales_approach": "Protection and accessibility-focused: emphasize damage prevention, easy access, and flexible configurations",
+                        "typical_sales_cycle": "3-5 months",
+                        "content_strategy": [
+                            "Furniture storage best practices",
+                            "Damage prevention guides",
+                            "Space optimization tips",
+                            "Returns processing efficiency"
+                        ]
+                    }
+                },
+                {
+                    "id": 18,
+                    "name": "Apparel & Textiles",
+                    "subcategories": [
+                        "Clothing distribution centers",
+                        "Fashion logistics warehouses",
+                        "Textile manufacturers"
+                    ],
+                    "needs": [
+                        "garment racking",
+                        "picking systems"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "MEDIUM",
+                        "typical_project_size": "$50K - $600K",
+                        "decision_makers": [
+                            "Distribution Manager",
+                            "Operations Manager",
+                            "Merchandising Director"
+                        ],
+                        "key_pain_points": [
+                            "Seasonal inventory swings",
+                            "Fast fashion turnaround",
+                            "Garment protection",
+                            "Size/color/style complexity",
+                            "Returns processing volume"
+                        ],
+                        "buying_triggers": [
+                            "Fashion season preparation",
+                            "E-commerce expansion",
+                            "New brand launches",
+                            "Warehouse relocation",
+                            "Omnichannel initiatives"
+                        ],
+                        "sales_approach": "Speed and protection-focused: emphasize quick reconfiguration, garment protection, and picking efficiency",
+                        "typical_sales_cycle": "2-4 months (fast fashion timing)",
+                        "content_strategy": [
+                            "Fashion logistics guides",
+                            "Seasonal planning templates",
+                            "Garment protection tips",
+                            "Omnichannel fulfillment"
+                        ]
+                    }
+                },
+                {
+                    "id": 19,
+                    "name": "Electronics & Technology",
+                    "subcategories": [
+                        "Electronics distributors",
+                        "Data center storage",
+                        "Component manufacturers",
+                        "Telecom equipment warehouses"
+                    ],
+                    "needs": [
+                        "ESD-safe storage",
+                        "organized systems"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "MEDIUM-HIGH",
+                        "typical_project_size": "$60K - $900K",
+                        "decision_makers": [
+                            "Warehouse Manager",
+                            "IT Manager",
+                            "Operations Director",
+                            "Supply Chain Manager"
+                        ],
+                        "key_pain_points": [
+                            "ESD protection requirements",
+                            "High-value component security",
+                            "Precise inventory tracking",
+                            "Temperature/humidity control",
+                            "Rapid product obsolescence"
+                        ],
+                        "buying_triggers": [
+                            "New product launches",
+                            "Facility certifications",
+                            "Inventory accuracy issues",
+                            "Security breaches",
+                            "Warehouse expansion"
+                        ],
+                        "sales_approach": "Precision and security-focused: emphasize ESD protection, inventory accuracy, and secure storage",
+                        "typical_sales_cycle": "3-6 months",
+                        "content_strategy": [
+                            "ESD protection guides",
+                            "Inventory accuracy tips",
+                            "Security best practices",
+                            "Component storage solutions"
+                        ]
+                    }
+                },
+                {
+                    "id": 20,
+                    "name": "Printing, Paper & Publishing",
+                    "subcategories": [
+                        "Paper distributors",
+                        "Printing plants",
+                        "Packaging suppliers"
+                    ],
+                    "needs": [
+                        "roll storage",
+                        "sheet racking"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "LOW-MEDIUM",
+                        "typical_project_size": "$40K - $500K",
+                        "decision_makers": [
+                            "Plant Manager",
+                            "Operations Manager",
+                            "Warehouse Supervisor"
+                        ],
+                        "key_pain_points": [
+                            "Roll storage and handling",
+                            "Sheet protection from damage",
+                            "FIFO rotation",
+                            "Space optimization",
+                            "Material handling efficiency"
+                        ],
+                        "buying_triggers": [
+                            "Equipment upgrades",
+                            "Facility expansion",
+                            "Material damage issues",
+                            "New product lines",
+                            "Operational efficiency initiatives"
+                        ],
+                        "sales_approach": "Specialized storage-focused: emphasize roll handling, sheet protection, and space efficiency",
+                        "typical_sales_cycle": "3-5 months",
+                        "content_strategy": [
+                            "Roll storage solutions",
+                            "Sheet protection guides",
+                            "Space optimization tips",
+                            "Material handling efficiency"
+                        ]
+                    }
+                }
+            ]
+        },
+        "emerging_high_growth": {
+            "category": "Emerging & High-Growth Segments",
+            "industries": [
+                {
+                    "id": 21,
+                    "name": "EV & Battery Storage",
+                    "subcategories": [
+                        "EV manufacturers",
+                        "Battery warehousing",
+                        "Energy storage facilities"
+                    ],
+                    "needs": [
+                        "fire-rated storage",
+                        "safety systems",
+                        "compliant racking"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "VERY HIGH",
+                        "typical_project_size": "$100K - $2M+",
+                        "decision_makers": [
+                            "Safety Manager",
+                            "Facility Manager",
+                            "Operations Director",
+                            "Compliance Officer"
+                        ],
+                        "key_pain_points": [
+                            "Fire safety regulations (lithium-ion)",
+                            "Thermal runaway prevention",
+                            "Hazmat compliance",
+                            "Insurance requirements",
+                            "Rapid industry growth"
+                        ],
+                        "buying_triggers": [
+                            "New facility construction",
+                            "Fire safety audits",
+                            "Insurance mandates",
+                            "Production scaling",
+                            "Regulatory changes"
+                        ],
+                        "sales_approach": "Safety and innovation-focused: emphasize fire ratings, thermal management, and cutting-edge compliance",
+                        "typical_sales_cycle": "4-8 months",
+                        "content_strategy": [
+                            "EV battery safety guides",
+                            "Fire prevention protocols",
+                            "Regulatory compliance updates",
+                            "Industry growth insights"
+                        ]
+                    }
+                },
+                {
+                    "id": 22,
+                    "name": "Renewable Energy",
+                    "subcategories": [
+                        "Solar panel distributors",
+                        "Wind turbine parts storage",
+                        "Energy equipment warehouses"
+                    ],
+                    "needs": [
+                        "large-item storage",
+                        "heavy-duty systems"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "HIGH",
+                        "typical_project_size": "$80K - $1.5M",
+                        "decision_makers": [
+                            "Operations Manager",
+                            "Warehouse Manager",
+                            "Supply Chain Director"
+                        ],
+                        "key_pain_points": [
+                            "Oversized component storage",
+                            "Fragile equipment protection",
+                            "Project-based inventory",
+                            "Rapid industry growth",
+                            "Weather protection needs"
+                        ],
+                        "buying_triggers": [
+                            "Project pipeline growth",
+                            "Warehouse expansion",
+                            "New product lines",
+                            "Damage reduction initiatives",
+                            "Operational scaling"
+                        ],
+                        "sales_approach": "Growth and protection-focused: emphasize scalability, large-item capacity, and equipment protection",
+                        "typical_sales_cycle": "3-6 months",
+                        "content_strategy": [
+                            "Renewable energy storage guides",
+                            "Large component handling",
+                            "Industry growth reports",
+                            "Project logistics tips"
+                        ]
+                    }
+                },
+                {
+                    "id": 23,
+                    "name": "Cannabis & Controlled Substances (Canada-Specific)",
+                    "subcategories": [
+                        "Licensed producers",
+                        "Cannabis distribution centers",
+                        "Secure storage facilities"
+                    ],
+                    "needs": [
+                        "secure storage",
+                        "compliant systems",
+                        "climate-controlled racking"
+                    ],
+                    "decision_criteria": {
+                        "target_priority": "HIGH",
+                        "typical_project_size": "$70K - $1M",
+                        "decision_makers": [
+                            "Compliance Officer",
+                            "Facility Manager",
+                            "Security Director",
+                            "Operations Manager"
+                        ],
+                        "key_pain_points": [
+                            "Strict regulatory compliance (Health Canada)",
+                            "Security requirements",
+                            "Climate control for product quality",
+                            "Inventory tracking and traceability",
+                            "Vault storage mandates"
+                        ],
+                        "buying_triggers": [
+                            "License applications/renewals",
+                            "Regulatory audits",
+                            "Facility expansions",
+                            "Security upgrades",
+                            "Compliance violations"
+                        ],
+                        "sales_approach": "Compliance and security-focused: emphasize regulatory adherence, secure access, and climate control",
+                        "typical_sales_cycle": "5-9 months (extensive compliance review)",
+                        "content_strategy": [
+                            "Cannabis storage regulations",
+                            "Security compliance guides",
+                            "Climate control solutions",
+                            "Traceability systems"
+                        ]
+                    }
+                }
+            ]
+        }
+    },
+    "metadata": {
+        "total_industries": 23,
+        "total_categories": 4,
+        "last_updated": "2025-01-15",
+        "region": "North America (Canada focus)",
+        "usage_notes": {
+            "target_priority": "VERY HIGH = immediate focus, HIGH = strong opportunity, MEDIUM-HIGH = good potential, MEDIUM = selective targeting, LOW-MEDIUM = opportunistic",
+            "sales_cycle": "Typical timeline from first contact to contract signing",
+            "decision_makers": "Key contacts to reach in sales process",
+            "buying_triggers": "Events that create urgency and buying intent",
+            "content_strategy": "Recommended content types for each industry segment"
+        }
+    }
+}

@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copywriting Portfolio — Iman Farasat</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&family=Space+Mono:wght@400;700&display=swap');
+
+        /* ============================================
+           RESET & BASE STYLES (LIGHT THEME)
+           ============================================ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #ffffff;
+            color: #333333;
+            overflow-x: hidden;
+            min-height: 100vh;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.3s ease;
+        }
+
+        /* ============================================
+           SIDEBAR NAVIGATION (LIGHT)
+           ============================================ */
+        .sidebar {
+            width: 280px;
+            background: #f8f9fa;
+            padding: 48px 32px;
+            position: fixed;
+            height: 100vh;
+            overflow-y: auto;
+            border-right: 1px solid rgba(0, 0, 0, 0.08);
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 56px;
+            color: #1a1a1a;
+            letter-spacing: -0.5px;
+        }
+
+        .logo a:hover {
+            color: #FF4500;
+        }
+
+        .menu-title {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 20px;
+            font-weight: 600;
+            color: #888;
+        }
+
+        .menu-item {
+            font-size: 0.95rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+            cursor: pointer;
+            padding: 12px 16px;
+            border-radius: 8px;
+            color: #555;
+            display: block;
+            border: 1px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .menu-item:hover {
+            background: rgba(255, 69, 0, 0.08);
+            color: #FF4500;
+            border-color: rgba(255, 69, 0, 0.1);
+        }
+
+        .menu-item.active {
+            background: #FF4500;
+            color: #fff;
+            font-weight: 600;
+            box-shadow: 0 4px 12px rgba(255, 69, 0, 0.2);
+        }
+
+        /* ============================================
+           MAIN CONTENT AREA
+           ============================================ */
+        .main-content {
+            margin-left: 280px;
+            padding: 80px 100px;
+            max-width: 1400px;
+        }
+
+        .header {
+            margin-bottom: 80px;
+            max-width: 900px;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+            padding-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            letter-spacing: -1.5px;
+            margin-bottom: 15px;
+            color: #1a1a1a;
+            line-height: 1.1;
+        }
+
+        .header p {
+            font-size: 1.3rem;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* ============================================
+           SECTION STYLES
+           ============================================ */
+        .copy-section {
+            margin-bottom: 120px;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 60px;
+            color: #1a1a1a;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .section-title::before {
+            content: '';
+            display: block;
+            width: 8px;
+            height: 40px;
+            background: #FF4500;
+            border-radius: 4px;
+        }
+
+        /* ============================================
+           SHOWCASE ITEM (LIGHT)
+           ============================================ */
+        .showcase-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 120px;
+            gap: 60px;
+            padding: 40px;
+            border-radius: 20px;
+            background: #ffffff;
+            border: 1px solid #eaeaea;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+        }
+
+        .showcase-item:hover {
+            border-color: #FF4500;
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(255, 69, 0, 0.08);
+        }
+
+        .showcase-item:nth-child(even) {
+            flex-direction: row-reverse;
+            background: #fcfcfc;
+        }
+
+        .visual-container {
+            width: 45%;
+            position: relative;
+        }
+
+        .visual-container img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            border: 1px solid #eee;
+            transition: transform 0.4s ease;
+        }
+
+        .showcase-item:hover .visual-container img {
+            transform: scale(1.02);
+            border-color: #ddd;
+        }
+
+        .copy-container {
+            width: 50%;
+        }
+
+        .machine-type {
+            font-family: 'Space Mono', monospace;
+            color: #FF4500;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            display: block;
+            font-weight: 700;
+        }
+
+        .headline {
+            font-size: 2.2rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 25px;
+            color: #1a1a1a;
+        }
+
+        .body-copy {
+            font-size: 1.1rem;
+            color: #555;
+            white-space: pre-line;
+            line-height: 1.8;
+            font-weight: 400;
+            border-left: 3px solid #FF4500;
+            padding-left: 25px;
+            font-style: italic;
+        }
+
+        /* ============================================
+           RESPONSIVE
+           ============================================ */
+        @media (max-width: 1024px) {
+            .sidebar {
+                width: 220px;
+                padding: 30px 20px;
+            }
+
+            .main-content {
+                margin-left: 220px;
+                padding: 40px;
+            }
+
+            .headline {
+                font-size: 1.8rem;
+            }
+
+            .showcase-item {
+                gap: 40px;
+                padding: 30px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .sidebar {
+                display: none;
+            }
+
+            .main-content {
+                margin-left: 0;
+                padding: 20px;
+            }
+
+            .showcase-item {
+                flex-direction: column !important;
+                gap: 30px;
+            }
+
+            .visual-container,
+            .copy-container {
+                width: 100%;
+            }
+
+            .header h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <div class="logo">
+            <a href="../index.html">IMAN FARASAT</a>
+        </div>
+
+        <div class="menu-title">NAVIGATION</div>
+
+        <a href="../index.html" class="menu-item">← Back to Home</a>
+        <a href="#" class="menu-item active">Copywriting Portfolio</a>
+        <a href="portfolio_fundamentals.html" class="menu-item">Writing Fundamentals</a>
+        <a href="portfolio_email_marketing_landing.html" class="menu-item">Email Portfolio</a>
+    </aside>
+
+    <main class="main-content">
+        <div class="header">
+            <h1>Copywriting Portfolio</h1>
+            <p>Rhythmic, compelling copy that brings products and strategies to life.</p>
+        </div>
+
+        <!-- SECTION 1: INDUSTRIAL -->
+        <div class="copy-section">
+            <h2 class="section-title">Industrial Copywriting</h2>
+
+            <!-- Charcoal Machine -->
+            <div class="showcase-item">
+                <div class="visual-container">
+                    <img src="../assets/images/machine_charcoal_custom.png" alt="Charcoal Machine">
+                </div>
+                <div class="copy-container">
+                    <span class="machine-type">Energy / Bio-Fuel</span>
+                    <div class="headline">Pressure to Power</div>
+                    <div class="body-copy">
+                        Dust to diamonds, a transformation stark,
+                        Forging fuel from the deepest dark.
+                        Massive rollers, a crushing weight,
+                        Defining energy's burning fate.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Metal Shredder -->
+            <div class="showcase-item">
+                <div class="visual-container">
+                    <img src="../assets/images/machine_shredder_custom.png" alt="Metal Shredder">
+                </div>
+                <div class="copy-container">
+                    <span class="machine-type">Recycling / Heavy Industry</span>
+                    <div class="headline">The Iron Eater</div>
+                    <div class="body-copy">
+                        Steel teeth grinding, no mercy finding,
+                        Metal screaming, sparks blinding.
+                        A chaotic dance of destruction and dust,
+                        Returning giants to piles of rust.
+                    </div>
+                </div>
+            </div>
+
+            <!-- CNC Laser -->
+            <div class="showcase-item">
+                <div class="visual-container">
+                    <img src="https://images.unsplash.com/photo-1624397640148-949b1732bb0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="CNC Fiber Laser">
+                </div>
+                <div class="copy-container">
+                    <span class="machine-type">Precision Manufacturing</span>
+                    <div class="headline">Precision of Light</div>
+                    <div class="body-copy">
+                        A beam so bright, cutting through night,
+                        Steel separating with surgical might.
+                        No friction, no force, just pure energy source,
+                        Charting the future's industrial course.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Robotic Arm -->
+            <div class="showcase-item">
+                <div class="visual-container">
+                    <img src="https://images.unsplash.com/photo-1535378437321-29e904d3a68e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Robotic Arm">
+                </div>
+                <div class="copy-container">
+                    <span class="machine-type">Automation / Robotics</span>
+                    <div class="headline">Automated Grace</div>
+                    <div class="body-copy">
+                        Winning the race, with automated grace,
+                        Welding the future in this industrial space.
+                        Unsleeping, unweeping, a mechanical art,
+                        The beating pulse of the factory heart.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- SECTION 2: COFFEE -->
+        <div class="copy-section">
+            <h2 class="section-title">Coffee Copywriting</h2>
+
+            <!-- La Marzocco -->
+            <div class="showcase-item">
+                <div class="visual-container">
+                    <img src="https://cdn.shopify.com/s/files/1/1201/3604/files/enhanced_126LaMarzoccoLineaMicra-StainlessSteel_1.avif?v=1762375480&width=592&crop=center"
+                        alt="La Marzocco Linea Micra">
+                </div>
+                <div class="copy-container">
+                    <span class="machine-type">Espresso Excellence</span>
+                    <div class="headline">The Icon Refined</div>
+                    <div class="body-copy">
+                        Dual boilers, precision heat,
+                        Where artistry and engineering meet.
+                        Saturated groups, a barista's dream,
+                        Extracting perfection in every steam.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mahlkonig -->
+            <div class="showcase-item">
+                <div class="visual-container">
+                    <img src="https://cdn.shopify.com/s/files/1/1201/3604/files/EK43_allround_grinder_1400_d1ea51ef-58be-4352-b69c-c37d323fc06c.png?v=1762457406&width=592&crop=center"
+                        alt="Mahlkonig EK43">
+                </div>
+                <div class="copy-container">
+                    <span class="machine-type">Precision Grinding</span>
+                    <div class="headline">German Precision</div>
+                    <div class="body-copy">
+                        Burrs that spin with surgical grace,
+                        Grinding beans at the perfect pace.
+                        Grind-by-weight, no waste, no guess,
+                        Consistency that defines success.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nuova Simonelli -->
+            <div class="showcase-item">
+                <div class="visual-container">
+                    <img src="https://www.nuovasimonelli.com/wp-content/uploads/2022/01/aurelia-wave-2gr-black-dx.png"
+                        alt="Nuova Simonelli">
+                </div>
+                <div class="copy-container">
+                    <span class="machine-type">Temperature Profiling</span>
+                    <div class="headline">Waves of Innovation</div>
+                    <div class="body-copy">
+                        T3 technology, temperature's dance,
+                        Giving every bean its perfect chance.
+                        Curves and waves, a thermal ride,
+                        Unlocking flavors locked inside.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>

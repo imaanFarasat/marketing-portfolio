@@ -1,0 +1,197 @@
+:root {
+    --bg-color: #e0e5ec;
+    --text-main: #4a4a4a;
+    --text-light: #8da2b3;
+    --accent: #ff6b6b;
+    /* Soft Red/Orange for call to action */
+    --shadow-light: #ffffff;
+    --shadow-dark: #a3b1c6;
+    --font-main: 'Outfit', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: var(--font-main);
+    color: var(--text-main);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Neuromorphic Utils */
+.neuro-box {
+    background: var(--bg-color);
+    border-radius: 20px;
+    box-shadow: 9px 9px 16px rgba(163, 177, 198, 0.6),
+        -9px -9px 16px rgba(255, 255, 255, 0.5);
+    padding: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.neuro-btn {
+    border: none;
+    outline: none;
+    background: var(--bg-color);
+    color: var(--accent);
+    font-weight: 700;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    box-shadow: 6px 6px 10px rgba(163, 177, 198, 0.6),
+        -6px -6px 10px rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.neuro-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 8px 8px 14px rgba(163, 177, 198, 0.7),
+        -8px -8px 14px rgba(255, 255, 255, 0.6);
+}
+
+.neuro-btn:active {
+    transform: translateY(1px);
+    box-shadow: inset 4px 4px 8px rgba(163, 177, 198, 0.6),
+        inset -4px -4px 8px rgba(255, 255, 255, 0.5);
+}
+
+.neuro-input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: var(--bg-color);
+    padding: 1rem 1.5rem;
+    border-radius: 50px;
+    box-shadow: inset 6px 6px 10px rgba(163, 177, 198, 0.6),
+        inset -6px -6px 10px rgba(255, 255, 255, 0.5);
+    color: var(--text-main);
+    font-family: var(--font-main);
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+}
+
+.neuro-input::placeholder {
+    color: var(--text-light);
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 3rem 0;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--text-main);
+    text-shadow: 2px 2px 4px rgba(163, 177, 198, 0.4),
+        -2px -2px 4px rgba(255, 255, 255, 0.8);
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    color: var(--accent);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Sections */
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+    align-items: center;
+}
+
+.product-image {
+    width: 100%;
+    border-radius: 30px;
+    padding: 20px;
+    /* Frame padding */
+}
+
+.product-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    display: block;
+    mix-blend-mode: multiply;
+    /* Helps integrate white bg images if needed */
+}
+
+.features-list {
+    list-style: none;
+}
+
+.features-list li {
+    margin-bottom: 1rem;
+    padding-left: 2rem;
+    position: relative;
+    font-size: 1.1rem;
+}
+
+.features-list li::before {
+    content: '•';
+    color: var(--accent);
+    font-size: 2rem;
+    position: absolute;
+    left: 0;
+    top: -8px;
+}
+
+.specs-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+}
+
+.specs-table td {
+    padding: 1rem;
+    background: transparent;
+}
+
+.specs-table tr td:first-child {
+    font-weight: 600;
+    color: var(--text-light);
+    width: 40%;
+}
+
+/* Form Section */
+.form-section {
+    max-width: 600px;
+    margin: 0 auto 4rem;
+    text-align: center;
+}
+
+.form-header {
+    margin-bottom: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .main-grid {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}

@@ -1,0 +1,341 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turquoise & Gemstone Collection</title>
+    <style>
+        /* Reset */
+        body,
+        p,
+        h1,
+        h2,
+        h3,
+        a {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #231F20;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Container */
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Header */
+        .header {
+            background-color: #ffffff;
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .logo {
+            color: #231F20;
+            font-size: 24px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-decoration: none;
+        }
+
+        /* Hero */
+        .hero {
+            position: relative;
+            background-color: #e0f2f1;
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 4px solid #00A693;
+        }
+
+        .hero h1 {
+            color: #231F20;
+            font-size: 32px;
+            margin-bottom: 15px;
+            font-weight: 300;
+        }
+
+        .hero h1 span {
+            color: #00A693;
+            font-weight: 700;
+        }
+
+        .hero p {
+            color: #555;
+            font-size: 16px;
+            max-width: 450px;
+            margin: 0 auto 25px;
+        }
+
+        .btn-hero {
+            display: inline-block;
+            background-color: #231F20;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+
+        .btn-hero:hover {
+            background-color: #000000;
+        }
+
+        /* Product Grid */
+        .products {
+            padding: 40px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 30px;
+            color: #231F20;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 3px;
+            background-color: #00A693;
+        }
+
+        .product-card {
+            background: #fff;
+            border: 1px solid #eee;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: box-shadow 0.3s;
+        }
+
+        .product-img {
+            width: 100%;
+            height: 300px;
+            object-fit: contain;
+            /* Ensure bead details are visible */
+            background-color: #fafafa;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .product-details {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .product-title {
+            font-size: 18px;
+            color: #231F20;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .btn-product {
+            display: inline-block;
+            border: 2px solid #00A693;
+            color: #00A693;
+            text-decoration: none;
+            padding: 8px 25px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 14px;
+            margin-top: 10px;
+            transition: all 0.3s;
+        }
+
+        .btn-product:hover {
+            background-color: #00A693;
+            color: #fff;
+        }
+
+        /* Highlight Section (Turquoise) */
+        .highlight {
+            background-color: #231F20;
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .highlight h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: #00A693;
+        }
+
+        .highlight p {
+            max-width: 500px;
+            margin: 0 auto 25px;
+            opacity: 0.9;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #f4f4f4;
+            padding: 30px 20px;
+            text-align: center;
+            font-size: 12px;
+            color: #888;
+        }
+
+        .footer a {
+            color: #00A693;
+            text-decoration: none;
+        }
+
+        /* Mobile Responsive */
+        @media only screen and (max-width: 600px) {
+            .hero h1 {
+                font-size: 26px;
+            }
+
+            .product-img {
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<!-- Global Portfolio Navigation -->
+<div id="portfolio-nav" style="background-color: #0a0a0a; color: white; padding: 12px; text-align: center; border-bottom: 1px solid #333; font-family: system-ui, -apple-system, sans-serif; position: sticky; top: 0; z-index: 99999; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+    <a href="../pages/portfolio_email_marketing_landing.html" onclick="if(document.referrer.indexOf('portfolio') !== -1) { history.back(); return false; }" style="color: white; text-decoration: none; font-weight: 500; font-size: 14px; display: inline-flex; align-items: center; gap: 5px; padding: 5px 15px; background: rgba(255, 69, 0, 0.2); border-radius: 20px; border: 1px solid rgba(255, 69, 0, 0.3); transition: all 0.2s;">&larr; Back to Email Portfolio</a>
+    <a href="../index.html" style="color: #888; text-decoration: none; font-size: 14px; margin-left: 15px; padding: 5px 10px;">Home</a>
+</div>
+
+<div class="container">
+        <!-- Header -->
+        <div class="header">
+            <a href="https://rezagemcollection.ca" class="logo">Reza Gem Collecion</a>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="hero">
+            <h1>The Beauty of <span>Turquoise</span></h1>
+            <p>Craft with stones that truly shine,<br>Make your jewelry designs divine.</p>
+            <a href="https://rezagemcollection.ca/collections/turquoise-gemstone-beads" class="btn-hero">Explore
+                Collection</a>
+        </div>
+
+        <!-- Products -->
+        <div class="products">
+            <h2 class="section-title">Turquoise Collection Showcase</h2>
+
+            <!-- Peruvian Turquoise -->
+            <div class="product-card">
+                <a href="https://rezagemcollection.ca/products/peruvian-turquoise-polished-round-beads">
+                    <img src="https://rezagemcollection.ca/cdn/shop/files/0923069e-4a6cd6_348d3cc28951476090a8ca58d16cf870_mv2.jpg"
+                        alt="Peruvian Turquoise Beads" class="product-img">
+                </a>
+                <div class="product-details">
+                    <h3 class="product-title">Peruvian Turquoise Beads - Polished Round Beads</h3>
+                    <a href="https://rezagemcollection.ca/products/peruvian-turquoise-polished-round-beads"
+                        class="btn-product">View Details</a>
+                </div>
+            </div>
+
+            <!-- Turquoise Square Beads (1) -->
+            <div class="product-card">
+                <a href="https://rezagemcollection.ca/products/turquoise-square-beads-1">
+                    <img src="https://rezagemcollection.ca/cdn/shop/files/88ddd9a2-4a6cd6_dcc313718ced4e9fad61b098de9cf999_mv2.jpg"
+                        alt="Turquoise Square Beads" class="product-img">
+                </a>
+                <div class="product-details">
+                    <h3 class="product-title">Turquoise Square Beads</h3>
+                    <a href="https://rezagemcollection.ca/products/turquoise-square-beads-1" class="btn-product">View
+                        Details</a>
+                </div>
+            </div>
+
+            <!-- Turquoise Blade Shape Beads -->
+            <div class="product-card">
+                <a href="https://rezagemcollection.ca/products/turquoise-beads-natural-gemstone-3">
+                    <img src="https://rezagemcollection.ca/cdn/shop/files/IMG_8772.jpg"
+                        alt="Turquoise Blade Shape Beads" class="product-img">
+                </a>
+                <div class="product-details">
+                    <h3 class="product-title">Turquoise Blade Shape Beads "“ Natural Gemstone</h3>
+                    <a href="https://rezagemcollection.ca/products/turquoise-beads-natural-gemstone-3"
+                        class="btn-product">View Details</a>
+                </div>
+            </div>
+
+            <!-- Turquoise Square Beads (2) -->
+            <div class="product-card">
+                <a href="https://rezagemcollection.ca/products/turquoise-square-beads-2">
+                    <img src="https://rezagemcollection.ca/cdn/shop/files/66e281fe-4a6cd6_13c5b0a9f88f4aa4a0720446e541b28e_mv2.jpg"
+                        alt="Turquoise Square Beads" class="product-img">
+                </a>
+                <div class="product-details">
+                    <h3 class="product-title">Turquoise Square Beads</h3>
+                    <a href="https://rezagemcollection.ca/products/turquoise-square-beads-2" class="btn-product">View
+                        Details</a>
+                </div>
+            </div>
+
+            <!-- African Turquoise Jasper -->
+            <div class="product-card">
+                <a href="https://rezagemcollection.ca/products/african-turquoise-jasper-square-beads">
+                    <img src="https://rezagemcollection.ca/cdn/shop/files/4e50b79a-4a6cd6_ff3f06c5582e421d818b7ec397142d41_mv2.jpg"
+                        alt="Turquoise (Jasper) African Faceted Square Beads" class="product-img">
+                </a>
+                <div class="product-details">
+                    <h3 class="product-title">Turquoise (Jasper) African Faceted Square Beads (AA Quality)</h3>
+                    <a href="https://rezagemcollection.ca/products/african-turquoise-jasper-square-beads"
+                        class="btn-product">View Details</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Highlight / CTA -->
+        <div class="highlight">
+            <h2>Authentic Gemstones</h2>
+            <p>Our collection features carefully selected beads, polished to perfection to bring out their natural
+                beauty.</p>
+            <a href="https://rezagemcollection.ca" class="btn-hero">Explore All Gems</a>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>&copy; 2025 Reza Gem Collection. All rights reserved.</p>
+            <p style="margin-top: 10px;">
+                You received this email because you subscribed to {{ shop.name }}.<br>
+                <a href="{{ unsubscribe_url }}">Unsubscribe</a> | <a href="https://rezagemcollection.ca">Visit
+                    Website</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Shopify Email Tracking -->
+    {{ open_tracking_block }}
+</body>
+
+</html>
+
+
+
+

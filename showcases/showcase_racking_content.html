@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content Marketing Showcase — Racking.ca</title>
+    <link rel="stylesheet" href="../assets/css/navigation.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f5f5f5;
+            color: #1a1a1a;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        .page-header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: #fff;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 900;
+            margin-bottom: 20px;
+        }
+
+        .page-header p {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        /* Content Section */
+        .content-section {
+            background: #fff;
+            border-radius: 16px;
+            padding: 60px;
+            margin-bottom: 60px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .section-header {
+            margin-bottom: 40px;
+        }
+
+        .section-number {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #f26f21;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 15px;
+            color: #1a1a1a;
+        }
+
+        .section-description {
+            font-size: 1.2rem;
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* Email Preview Container */
+        .email-preview {
+            max-width: 650px;
+            margin: 40px auto;
+            background: #fff;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Email Content Styles */
+        .email-header {
+            background: #f26f21;
+            padding: 40px 30px;
+            text-align: center;
+            color: #fff;
+        }
+
+        .email-logo {
+            font-size: 1.8rem;
+            font-weight: 900;
+            margin-bottom: 10px;
+        }
+
+        .email-subject {
+            font-size: 1.4rem;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .email-body {
+            padding: 40px 30px;
+        }
+
+        .email-body h2 {
+            font-size: 1.8rem;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        .email-body p {
+            font-size: 1.05rem;
+            color: #444;
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+
+        .email-image {
+            width: 100%;
+            height: 300px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 8px;
+            margin: 30px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        .email-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .stat-box {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .stat-box .number {
+            font-size: 2rem;
+            font-weight: 900;
+            color: #f26f21;
+            margin-bottom: 5px;
+        }
+
+        .stat-box .label {
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        .email-cta {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .email-cta a {
+            display: inline-block;
+            background: #f26f21;
+            color: #fff;
+            padding: 16px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .email-footer {
+            background: #f9f9f9;
+            padding: 30px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #666;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        /* Blog Preview */
+        .blog-preview {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 40px;
+            background: #fafafa;
+            border-radius: 12px;
+            border: 2px solid #e0e0e0;
+        }
+
+        .blog-preview .blog-title {
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: #1a1a1a;
+            margin-bottom: 15px;
+            line-height: 1.3;
+        }
+
+        .blog-preview .blog-meta {
+            font-size: 0.95rem;
+            color: #888;
+            margin-bottom: 25px;
+        }
+
+        .blog-preview .blog-excerpt {
+            font-size: 1.1rem;
+            color: #444;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .blog-preview .blog-image-placeholder {
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(135deg, #f26f21 0%, #d85a1a 100%);
+            border-radius: 8px;
+            margin: 25px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-weight: 600;
+        }
+
+        .blog-preview .read-more {
+            color: #f26f21;
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 1.05rem;
+        }
+
+        /* Case Study Preview */
+        .case-study-preview {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #fff;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .case-study-header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: #fff;
+            padding: 50px 40px;
+        }
+
+        .case-study-header h3 {
+            font-size: 2rem;
+            font-weight: 900;
+            margin-bottom: 15px;
+        }
+
+        .case-study-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .case-study-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0;
+            background: #f26f21;
+            color: #fff;
+        }
+
+        .case-stat {
+            padding: 30px 20px;
+            text-align: center;
+            border-right: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .case-stat:last-child {
+            border-right: none;
+        }
+
+        .case-stat .number {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 8px;
+        }
+
+        .case-stat .label {
+            font-size: 0.9rem;
+            opacity: 0.95;
+        }
+
+        .case-study-body {
+            padding: 40px;
+        }
+
+        .case-study-body h4 {
+            font-size: 1.4rem;
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        .case-study-body p {
+            font-size: 1.05rem;
+            color: #444;
+            line-height: 1.7;
+        }
+
+        /* Value Proposition */
+        .value-prop {
+            background: linear-gradient(135deg, #f26f21 0%, #d85a1a 100%);
+            color: #fff;
+            padding: 60px 40px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 80px;
+        }
+
+        .value-prop h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .value-prop p {
+            font-size: 1.2rem;
+            opacity: 0.95;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .content-section {
+                padding: 30px 20px;
+            }
+
+            .email-preview,
+            .blog-preview,
+            .case-study-preview {
+                margin: 20px 0;
+            }
+
+            .email-stats,
+            .case-study-stats {
+                grid-template-columns: 1fr;
+            }
+
+            .case-stat {
+                border-right: none;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            }
+
+            .case-stat:last-child {
+                border-bottom: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="page-header">
+        <h1>Content Marketing Showcase</h1>
+        <p>Examples of email newsletters, blog posts, and case studies that drive engagement and conversions</p>
+    </header>
+
+    <div class="container">
+
+        <!-- EMAIL NEWSLETTER SECTION -->
+        <section class="content-section">
+            <div class="section-header">
+                <div class="section-number">Content Type 1</div>
+                <h2 class="section-title">📧 Informative Email Newsletter</h2>
+                <p class="section-description">
+                    Monthly newsletters that educate customers, build trust, and drive engagement. Includes safety tips,
+                    industry insights, and product highlights with compelling visuals.
+                </p>
+            </div>
+
+            <div class="email-preview">
+                <!-- Email Header -->
+                <div class="email-header">
+                    <div class="email-logo">RACKING.CA</div>
+                    <div class="email-subject">Your Monthly Safety & Optimization Update</div>
+                </div>
+
+                <!-- Email Body -->
+                <div class="email-body">
+                    <h2>5 Critical Safety Checks Every Warehouse Manager Should Do Weekly</h2>
+
+                    <p>
+                        Dear Warehouse Professional,
+                    </p>
+
+                    <p>
+                        Safety isn't just about compliance—it's about protecting your team and your bottom line. This
+                        month, we're sharing the top 5 weekly safety checks that can prevent 90% of racking-related
+                        accidents.
+                    </p>
+
+                    <!-- Featured Image -->
+                    <div class="email-image">
+                        <img src="../assets/images/Prevent Winter Wearhouse ShoutDown.png"
+                            alt="Warehouse Safety Inspection"
+                            style="width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 8px;">
+                    </div>
+
+                    <p><strong>This Month's Key Insights:</strong></p>
+                    <ul style="margin: 20px 0 20px 25px; line-height: 1.8;">
+                        <li>Visual damage inspection protocols</li>
+                        <li>Load capacity verification techniques</li>
+                        <li>Column protector maintenance</li>
+                        <li>Beam safety clip checks</li>
+                        <li>Floor condition assessments</li>
+                    </ul>
+
+                    <!-- Stats Section -->
+                    <div class="email-stats">
+                        <div class="stat-box">
+                            <div class="number">87%</div>
+                            <div class="label">Accidents Prevented</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="number">$50K</div>
+                            <div class="label">Avg Cost Per Incident</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="number">5 min</div>
+                            <div class="label">Weekly Check Time</div>
+                        </div>
+                    </div>
+
+                    <p>
+                        <strong>Featured Case Study:</strong> See how ABC Logistics reduced accidents by 87% and saved
+                        $2.3M annually with our comprehensive safety program.
+                    </p>
+
+                    <!-- CTA -->
+                    <div class="email-cta">
+                        <a href="#">Download Free Safety Checklist</a>
+                    </div>
+
+                    <p style="margin-top: 30px;">
+                        <strong>Upcoming Webinar:</strong> "Warehouse Optimization in 2025" - January 25th, 2:00 PM
+                        EST<br>
+                        <a href="#" style="color: #f26f21; text-decoration: none; font-weight: 600;">Register Now →</a>
+                    </p>
+                </div>
+
+                <!-- Email Footer -->
+                <div class="email-footer">
+                    <p><strong>Racking.ca</strong> | Racking Solutions for Industries</p>
+                    <p style="margin-top: 10px; font-size: 0.85rem;">
+                        123 Industrial Blvd, Toronto, ON M1B 2K3<br>
+                        <a href="#" style="color: #f26f21; text-decoration: none;">Unsubscribe</a> |
+                        <a href="#" style="color: #f26f21; text-decoration: none;">View in Browser</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOG POST SECTION -->
+        <section class="content-section">
+            <div class="section-header">
+                <div class="section-number">Content Type 2</div>
+                <h2 class="section-title">📝 SEO-Optimized Blog Post</h2>
+                <p class="section-description">
+                    Educational blog content that ranks in search engines, attracts organic traffic, and positions your
+                    brand as an industry authority.
+                </p>
+            </div>
+
+            <div class="blog-preview">
+                <h3 class="blog-title">5 Warehouse Racking Safety Standards You Can't Ignore in 2025</h3>
+                <div class="blog-meta">By Racking.ca Team | January 15, 2025 | 8 min read | Safety & Compliance</div>
+
+                <div class="blog-image-placeholder">
+                    <img src="../assets/images/Prevent Winter Wearhouse ShoutDown.png"
+                        alt="Modern Warehouse with Safety Signage"
+                        style="width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 8px;">
+                </div>
+
+                <p class="blog-excerpt">
+                    <strong>Warehouse accidents cost North American businesses over $1 billion annually</strong>, with
+                    racking failures accounting for a significant portion. As facility managers face increasing pressure
+                    to maintain OSHA compliance while maximizing storage efficiency, understanding modern safety
+                    standards isn't just recommended—it's essential.
+                </p>
+
+                <p class="blog-excerpt">
+                    Whether you're managing a 50,000 sq ft distribution center or a multi-million square foot
+                    fulfillment operation, racking safety directly impacts your bottom line, employee wellbeing, and
+                    legal liability...
+                </p>
+
+                <h4 style="font-size: 1.4rem; margin: 25px 0 15px; color: #2c3e50;">1. ANSI MH16.1: The Foundation of
+                    Racking Safety</h4>
+                <p class="blog-excerpt">
+                    The American National Standards Institute's MH16.1 standard serves as the backbone of warehouse
+                    racking safety in North America. Updated regularly to reflect industry evolution, this standard
+                    covers everything from design and installation to inspection and maintenance.
+                </p>
+
+                <a href="#" class="read-more">Continue Reading →</a>
+            </div>
+        </section>
+
+        <!-- CASE STUDY SECTION -->
+        <section class="content-section">
+            <div class="section-header">
+                <div class="section-number">Content Type 3</div>
+                <h2 class="section-title">📊 Results-Driven Case Study</h2>
+                <p class="section-description">
+                    Compelling success stories with quantifiable metrics that demonstrate ROI and build credibility with
+                    prospects.
+                </p>
+            </div>
+
+            <div class="case-study-preview">
+                <div class="case-study-header">
+                    <h3>How ABC Logistics Reduced Warehouse Accidents by 87%</h3>
+                    <p>A strategic racking optimization project that delivered measurable safety improvements and
+                        operational efficiency gains in just 6 months.</p>
+                </div>
+
+                <div class="case-study-stats">
+                    <div class="case-stat">
+                        <div class="number">87%</div>
+                        <div class="label">Reduction in Accidents</div>
+                    </div>
+                    <div class="case-stat">
+                        <div class="number">40%</div>
+                        <div class="label">Increased Capacity</div>
+                    </div>
+                    <div class="case-stat">
+                        <div class="number">$2.3M</div>
+                        <div class="label">Annual Savings</div>
+                    </div>
+                    <div class="case-stat">
+                        <div class="number">6 mo</div>
+                        <div class="label">Time to ROI</div>
+                    </div>
+                </div>
+
+                <div class="case-study-body">
+                    <h4>The Challenge</h4>
+                    <p>
+                        ABC Logistics faced mounting pressure from increasing accident rates, OSHA compliance concerns,
+                        and maxed-out storage capacity that was limiting business growth. With 23 reportable incidents
+                        in 12 months and a failed OSHA inspection, they needed immediate action.
+                    </p>
+
+                    <h4 style="margin-top: 30px;">The Solution</h4>
+                    <p>
+                        Racking.ca implemented a phased approach combining safety compliance, capacity optimization, and
+                        operational efficiency improvements—all while maintaining 24/7 operations. The project included
+                        new selective pallet racking, drive-in systems, comprehensive safety upgrades, and staff
+                        training.
+                    </p>
+
+                    <h4 style="margin-top: 30px;">The Results</h4>
+                    <p>
+                        Within 6 months, ABC Logistics transformed from a safety liability into an industry leader.
+                        Insurance savings of $450K/year, workers' comp reduction of $280K/year, and $1.2M in additional
+                        revenue from increased capacity delivered a total annual impact of $2.3M.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- VALUE PROPOSITION -->
+        <div class="value-prop">
+            <h2>Why Content Marketing Matters</h2>
+            <p>
+                These three content types work together to attract, educate, and convert prospects. Email newsletters
+                nurture existing relationships, blog posts drive organic traffic, and case studies close deals.
+                Together, they establish your brand as the trusted authority in warehouse solutions.
+            </p>
+        </div>
+
+    </div>
+
+    <script src="../assets/js/navigation.js"></script>
+
+</body>
+
+</html>
+

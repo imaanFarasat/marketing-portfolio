@@ -1,0 +1,654 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velvet & Glaze | The World's Finest Donuts</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary: #121212;
+            --secondary: #D4AF37;
+            /* Gold */
+            --accent: #e0c097;
+            --surface: #F9F7F2;
+            /* Cream White */
+            --text-main: #1a1a1a;
+            --text-muted: #666;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--surface);
+            color: var(--text-main);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Utils */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            position: relative;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: var(--secondary);
+            border: 1px solid var(--primary);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--primary);
+            border: 1px solid var(--primary);
+        }
+
+        .btn-outline:hover {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        /* Nav */
+        nav {
+            padding: 30px 0;
+            position: absolute;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            color: var(--secondary);
+            font-style: italic;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 40px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 500;
+            font-size: 0.95rem;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0%;
+            height: 1px;
+            background: var(--secondary);
+            transition: 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero */
+        .hero {
+            height: 100vh;
+            min-height: 800px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            background: var(--surface);
+            overflow: hidden;
+        }
+
+        .hero-bg-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 18vw;
+            font-weight: 900;
+            color: rgba(0, 0, 0, 0.03);
+            white-space: nowrap;
+            pointer-events: none;
+            z-index: 0;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            align-items: center;
+            gap: 60px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content h1 {
+            font-size: 5.5rem;
+            line-height: 1.1;
+            margin-bottom: 30px;
+            color: var(--primary);
+        }
+
+        .hero-content h1 em {
+            font-style: italic;
+            color: var(--secondary);
+            font-weight: 400;
+        }
+
+        .hero-desc {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            margin-bottom: 50px;
+            max-width: 500px;
+        }
+
+        .hero-media {
+            position: relative;
+        }
+
+        .hero-circle {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, #f0e6d2 0%, transparent 70%);
+            border-radius: 50%;
+            z-index: -1;
+            animation: pulse 4s infinite ease-in-out;
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: translate(-50%, -50%) scale(1);
+                opacity: 0.5;
+            }
+
+            50% {
+                transform: translate(-50%, -50%) scale(1.1);
+                opacity: 0.8;
+            }
+
+            100% {
+                transform: translate(-50%, -50%) scale(1);
+                opacity: 0.5;
+            }
+        }
+
+        .hero-img {
+            width: 100%;
+            max-width: 650px;
+            filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.3));
+            transform: rotate(-15deg);
+            transition: transform 0.5s ease;
+        }
+
+        .hero-img:hover {
+            transform: rotate(0deg) scale(1.05);
+        }
+
+        /* Marquee */
+        .marquee {
+            background: var(--primary);
+            color: var(--secondary);
+            padding: 20px 0;
+            white-space: nowrap;
+            overflow: hidden;
+            display: flex;
+            position: relative;
+            z-index: 5;
+        }
+
+        .marquee-content {
+            display: flex;
+            animation: scroll 20s linear infinite;
+        }
+
+        .marquee-item {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 400;
+            padding: 0 40px;
+            text-transform: uppercase;
+            font-style: italic;
+        }
+
+        @keyframes scroll {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-100%);
+            }
+        }
+
+        /* Collection */
+        .collection {
+            padding: 120px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .subtitle {
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.8rem;
+            color: var(--secondary);
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .section-title {
+            font-size: 3.5rem;
+            color: var(--primary);
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+        }
+
+        .product-card {
+            background: #fff;
+            border-radius: 8px;
+            /* Sharper corners for modern look */
+            overflow: hidden;
+            transition: all 0.4s ease;
+            position: relative;
+            group: 1;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+        }
+
+        .card-img-container {
+            height: 400px;
+            background: #f4f4f4;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .card-img {
+            width: 80%;
+            height: auto;
+            transition: transform 0.5s ease;
+            filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.1));
+        }
+
+        .product-card:hover .card-img {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .card-details {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .product-name {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+
+        .product-desc {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        .price {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--secondary);
+            font-weight: 600;
+        }
+
+        /* Quality/About */
+        .quality-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background: var(--primary);
+            color: var(--white);
+            overflow: hidden;
+        }
+
+        .quality-content {
+            padding: 100px 80px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .quality-img {
+            background-image: url('https://thebakeryexpress.ae/wp-content/uploads/2020/06/CHOCOLATE-300x300.jpg');
+            /* Fallback/Placeholder if needed */
+            background: url('../assets/images/hero_donut_gold.png') no-repeat center center;
+            background-size: cover;
+            min-height: 500px;
+            position: relative;
+        }
+
+        .quality-img::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.2);
+        }
+
+        .feature-list {
+            margin-top: 40px;
+            display: grid;
+            gap: 30px;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
+        .feature-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: var(--secondary);
+            line-height: 1;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--white);
+            padding: 80px 0 40px;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            display: inline-block;
+            color: var(--secondary);
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary);
+        }
+
+        .copyright {
+            color: rgba(255, 255, 255, 0.3);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 20px;
+            }
+
+            .hero-content h1 {
+                font-size: 3.5rem;
+            }
+
+            .hero-desc {
+                margin: 0 auto 30px;
+            }
+
+            .hero-img {
+                max-width: 450px;
+                margin: 0 auto;
+            }
+
+            .quality-section {
+                grid-template-columns: 1fr;
+            }
+
+            .quality-content {
+                padding: 60px 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<!-- Global Portfolio Navigation -->
+<div id="portfolio-nav" style="background-color: #0a0a0a; color: white; padding: 12px; text-align: center; border-bottom: 1px solid #333; font-family: system-ui, -apple-system, sans-serif; position: sticky; top: 0; z-index: 99999; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+    <a href="../pages/portfolio_email_marketing_landing.html" onclick="if(document.referrer.indexOf('portfolio') !== -1) { history.back(); return false; }" style="color: white; text-decoration: none; font-weight: 500; font-size: 14px; display: inline-flex; align-items: center; gap: 5px; padding: 5px 15px; background: rgba(255, 69, 0, 0.2); border-radius: 20px; border: 1px solid rgba(255, 69, 0, 0.3); transition: all 0.2s;">&larr; Back to Email Portfolio</a>
+    <a href="../index.html" style="color: #888; text-decoration: none; font-size: 14px; margin-left: 15px; padding: 5px 10px;">Home</a>
+</div>
+
+
+    <nav>
+        <div class="container nav-inner">
+            <a href="#" class="logo">Velvet <span>&</span> Glaze</a>
+            <div class="nav-links hide-mobile">
+                <a href="#collection">Collection</a>
+                <a href="#about">Our Craft</a>
+                <a href="#locations">Locations</a>
+            </div>
+            <a href="#order" class="btn btn-primary">Order Online</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-bg-text">INDULGENCE</div>
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1>The Art of <br><em>Modern Indulgence</em></h1>
+                <p class="hero-desc">Experience the world's finest handcrafted donuts, where culinary artistry meets
+                    premium ingredients. Baked fresh. Glazed to perfection.</p>
+                <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                    <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                    <a href="#story" class="btn btn-outline">Our Story</a>
+                </div>
+            </div>
+            <div class="hero-media">
+                <div class="hero-circle"></div>
+                <img src="../assets/images/hero_donut_gold.png" alt="Premium Gold Flake Donut" class="hero-img">
+            </div>
+        </div>
+    </header>
+
+    <div class="marquee">
+        <div class="marquee-content">
+            <div class="marquee-item">Daily Fresh "¢ Handcrafted "¢ Premium "¢ Belgian Chocolate "¢ Madagascar Vanilla "¢
+                Gold Leaf "¢ Daily Fresh "¢ Handcrafted "¢ Premium "¢</div>
+            <div class="marquee-item">Daily Fresh "¢ Handcrafted "¢ Premium "¢ Belgian Chocolate "¢ Madagascar Vanilla "¢
+                Gold Leaf "¢ Daily Fresh "¢ Handcrafted "¢ Premium "¢</div>
+        </div>
+    </div>
+
+    <section class="collection" id="collection">
+        <div class="container">
+            <div class="section-header">
+                <p class="subtitle">Curated Selection</p>
+                <h2 class="section-title">Signature Collections</h2>
+            </div>
+
+            <div class="card-grid">
+                <!-- Card 1 -->
+                <div class="product-card">
+                    <div class="card-img-container">
+                        <!-- Using external URL for realistic placeholder until local asset is ready, or use the generate one recycled -->
+                        <img src="../assets/images/hero_donut_gold.png" alt="The Royal Gold" class="card-img">
+                    </div>
+                    <div class="card-details">
+                        <h3 class="product-name">The Royal Gold</h3>
+                        <p class="product-desc">Dark artisan chocolate glaze with 24k edible gold flakes.</p>
+                        <div class="price">$12.00</div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="product-card">
+                    <div class="card-img-container">
+                        <img src="../assets/images/berry_bliss_donut.png" alt="Berry Bliss" class="card-img"
+                            style="filter: brightness(1.05);">
+                    </div>
+                    <div class="card-details">
+                        <h3 class="product-name">Berry Bliss</h3>
+                        <p class="product-desc">Fresh raspberry reduction with a white chocolate drizzle.</p>
+                        <div class="price">$8.50</div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="product-card">
+                    <div class="card-img-container">
+                        <img src="../assets/images/pistachio_dream_donut.png" alt="Pistachio Dream" class="card-img">
+                    </div>
+                    <div class="card-details">
+                        <h3 class="product-name">Pistachio Dream</h3>
+                        <p class="product-desc">Roasted Sicilian pistachios over a matcha infused glaze.</p>
+                        <div class="price">$9.00</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="quality-section" id="about">
+        <!-- Using the same generated image but zoomed in via CSS cover for texture -->
+        <div class="quality-img"></div>
+        <div class="quality-content">
+            <p class="subtitle" style="color: var(--secondary);">Why We Are The Best</p>
+            <h2 class="section-title" style="color: var(--white); margin-bottom: 30px;">Uncompromising Quality</h2>
+            <p style="color: rgba(255,255,255,0.8); font-size: 1.1rem; margin-bottom: 30px;">
+                We don't just bake donuts; we curate experiences. Every ingredient is sourced from the world's finest
+                producers, ensuring that each bite is a moment of pure bliss.
+            </p>
+
+            <div class="feature-list">
+                <div class="feature-item">
+                    <div class="feature-number">01</div>
+                    <div>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 5px;">Sourced Globally</h4>
+                        <p style="color: rgba(255,255,255,0.6);">Chocolate from Belgium, Vanilla from Madagascar, and
+                            flour from France.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">02</div>
+                    <div>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 5px;">Baked Fresh Hourly</h4>
+                        <p style="color: rgba(255,255,255,0.6);">We never sell yesterday's batch. Freshness is our
+                            obsession.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">03</div>
+                    <div>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 5px;">Master Chefs</h4>
+                        <p style="color: rgba(255,255,255,0.6);">Crafted by award-winning pastry chefs with decades of
+                            experience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-logo">Velvet <span>&</span> Glaze</div>
+            <div class="footer-links">
+                <a href="#">Menu</a>
+                <a href="#">Locations</a>
+                <a href="#">Catering</a>
+                <a href="#">Careers</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="copyright">
+                &copy; 2025 Velvet & Glaze. The World's Finest Donuts.
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
+
+
+

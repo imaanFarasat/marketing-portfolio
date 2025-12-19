@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Subject Lines Showcase</title>
+    <link rel="stylesheet" href="../assets/css/navigation.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap');
+
+        /* ============================================
+           RESET & BASE STYLES (LIGHT THEME)
+           ============================================ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #ffffff;
+            color: #333333;
+            overflow-x: hidden;
+            min-height: 100vh;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.3s ease;
+        }
+
+        /* ============================================
+           SIDEBAR NAVIGATION (LIGHT)
+           ============================================ */
+        .sidebar {
+            width: 280px;
+            background: #f8f9fa;
+            padding: 48px 32px;
+            position: fixed;
+            height: 100vh;
+            overflow-y: auto;
+            border-right: 1px solid rgba(0, 0, 0, 0.08);
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 56px;
+            color: #1a1a1a;
+            letter-spacing: -0.5px;
+        }
+
+        .logo a:hover {
+            color: #FF4500;
+        }
+
+        .menu-title {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 20px;
+            font-weight: 600;
+            color: #888;
+        }
+
+        .menu-item {
+            font-size: 0.95rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+            cursor: pointer;
+            padding: 12px 16px;
+            border-radius: 8px;
+            color: #555;
+            display: block;
+            border: 1px solid transparent;
+        }
+
+        .menu-item:hover {
+            background: rgba(255, 69, 0, 0.08);
+            color: #FF4500;
+            border-color: rgba(255, 69, 0, 0.1);
+        }
+
+        .menu-item.active {
+            background: #FF4500;
+            color: #fff;
+            border-color: #FF4500;
+        }
+
+        /* ============================================
+           MAIN CONTENT AREA
+           ============================================ */
+        .main-content {
+            margin-left: 280px;
+            padding: 80px 100px;
+            max-width: 1200px;
+        }
+
+        .header {
+            margin-bottom: 80px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+        }
+
+        .header h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            letter-spacing: -1.5px;
+            margin-bottom: 15px;
+            color: #1a1a1a;
+            background: none;
+            -webkit-text-fill-color: initial;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 600px;
+        }
+
+        /* ============================================
+           CONTENT SECTIONS
+           ============================================ */
+        .content-section {
+            margin-bottom: 100px;
+        }
+
+        .content-section h2 {
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            color: #1a1a1a;
+        }
+
+        .content-section p {
+            color: #555;
+            margin-bottom: 25px;
+            max-width: 800px;
+        }
+
+        .meta-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 12px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .meta-info p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .meta-info strong {
+            color: #333;
+        }
+
+        /* ============================================
+           SUBJECT LINES TABLE (LIGHT)
+           ============================================ */
+        .subject-lines-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin: 40px 0;
+            background: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #e0e0e0;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+        }
+
+        .subject-lines-table th {
+            background: #f4f4f4;
+            padding: 20px 30px;
+            text-align: left;
+            font-size: 0.85rem;
+            color: #555;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 1px solid #ddd;
+            font-weight: 600;
+        }
+
+        .subject-lines-table td {
+            padding: 24px 30px;
+            border-bottom: 1px solid #f0f0f0;
+            color: #333;
+        }
+
+        .subject-lines-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .subject-lines-table tr:hover td {
+            background: #fcfcfc;
+        }
+
+        .subject-line-text {
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        .open-rate {
+            font-weight: 700;
+            font-size: 1.2rem;
+            text-align: center;
+        }
+
+        .open-rate.excellent {
+            color: #00aa55;
+        }
+
+        .open-rate.very-good {
+            color: #0088cc;
+        }
+
+        /* Preview Images */
+        .product-showcase {
+            margin: 40px 0;
+        }
+
+        .product-image-container {
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #eee;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .product-image-container:hover {
+            transform: translateY(-5px);
+            border-color: #ddd;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Mobile */
+        @media (max-width: 1024px) {
+            .sidebar {
+                width: 240px;
+            }
+
+            .main-content {
+                margin-left: 240px;
+                padding: 40px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .sidebar {
+                position: relative;
+                width: 100%;
+                height: auto;
+                border-right: none;
+                border-bottom: 1px solid #eaeaea;
+            }
+
+            .main-content {
+                margin-left: 0;
+                padding: 30px 20px;
+            }
+
+            .header h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- LEFT SIDEBAR MENU -->
+        <aside class="sidebar">
+            <div class="logo">
+                <a href="email_marketing.html">Iman Farasat</a>
+            </div>
+
+            <div class="menu-title">NAVIGATION</div>
+
+            <a href="email_marketing.html" class="menu-item">← Back to Portfolio</a>
+            <a href="copywriting_foundations.html" class="menu-item">Copywriting Foundations</a>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <div class="header">
+                <h1>Email Subject Lines Showcase</h1>
+                <p>High-performing subject lines that drove exceptional open rates across multiple campaigns</p>
+            </div>
+
+            <div class="content-section">
+                <h2>Fashion & Retail Campaign</h2>
+
+                <div class="meta-info">
+                    <p><strong>Client:</strong> Bare Essentials Dubai</p>
+                    <p><strong>Industry:</strong> Fashion / Swimwear Retail</p>
+                    <p><strong>Campaign Type:</strong> Seasonal / Product Launch</p>
+                    <p><strong>Target Audience:</strong> Women's Fashion / Summer Collection</p>
+                </div>
+
+                <div class="product-showcase">
+                    <div class="product-image-container">
+                        <img src="https://s.alicdn.com/@sc04/kf/H05d1f90dbf9642478c9c8ab8bbe3213bS.jpg?avif=close&webp=close"
+                            alt="Bikini Product Image" loading="lazy">
+                    </div>
+                </div>
+
+                <p>
+                    These subject lines were crafted for a summer swimwear campaign for <a
+                        href="https://www.bareessentialsdubai.ae/products/leila-multi-fit-wrap-tri-top-mid-rise-pant-navy"
+                        target="_blank" rel="noopener noreferrer"
+                        style="color: #1a1a1a; text-decoration: underline;">Bare Essentials Dubai</a>, designed to
+                    capture attention with playful, seasonal messaging that evokes summer vibes and confidence. The
+                    lines balance sensuality with sophistication, appealing to the target audience's desire for summer
+                    style and self-expression.
+                </p>
+
+                <h3>Subject Lines Performance</h3>
+
+                <table class="subject-lines-table">
+                    <thead>
+                        <tr>
+                            <th>Subject Line</th>
+                            <th>Open Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="subject-line-text">
+                                Hot Sun, Hot Body, Hot Bikini
+                            </td>
+                            <td class="open-rate excellent" data-label="Open Rate">40.3%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                Be-keen on Bikini: Your Summer Must-Have
+                            </td>
+                            <td class="open-rate excellent" data-label="Open Rate">39.7%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                Skin, Sun & Your New Bikini
+                            </td>
+                            <td class="open-rate very-good" data-label="Open Rate">37.2%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                Catch the Sun, Show the Skin
+                            </td>
+                            <td class="open-rate very-good" data-label="Open Rate">36.8%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                Summer, Sea & Sexy
+                            </td>
+                            <td class="open-rate very-good" data-label="Open Rate">35.9%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div style="margin: 96px 0; border-top: 1px solid #e8e8e8;"></div>
+
+            <div class="content-section">
+                <h2>Black Friday Shoe Sale Campaign</h2>
+
+                <div class="meta-info">
+                    <p><strong>Client:</strong> Men's Footwear Retailer</p>
+                    <p><strong>Industry:</strong> Fashion / Footwear Retail</p>
+                    <p><strong>Campaign Type:</strong> Black Friday Sale / Seasonal Promotion</p>
+                    <p><strong>Target Audience:</strong> Men's Fashion / Shoe Enthusiasts</p>
+                </div>
+
+                <div class="product-showcase">
+                    <div class="product-image-container">
+                        <img src="https://ae-pic-a1.aliexpress-media.com/kf/S139e89a761d844ebb3045186ef9224caQ.jpg_960x960q75.jpg"
+                            alt="Black Friday Shoe Sale" loading="lazy" crossorigin="anonymous"
+                            referrerpolicy="no-referrer"
+                            onerror="this.onerror=null; this.src='https://images.weserv.nl/?url=https://ae-pic-a1.aliexpress-media.com/kf/S139e89a761d844ebb3045186ef9224caQ.jpg_960x960q75.jpg';">
+                    </div>
+                </div>
+
+                <p>
+                    These subject lines were crafted for a Black Friday shoe sale campaign, combining the urgency of the
+                    Friday sale event with product-specific messaging. The lines leverage the Black Friday tradition
+                    while creating immediate relevance through day-of-week references and clear value propositions.
+                </p>
+
+                <h3>Subject Lines Performance</h3>
+
+                <table class="subject-lines-table">
+                    <thead>
+                        <tr>
+                            <th>Subject Line</th>
+                            <th>Open Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="subject-line-text">
+                                It's Friday — Black Shoes, Big Sale!
+                            </td>
+                            <td class="open-rate excellent" data-label="Open Rate">42.1%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                Friday's Here: Black Shoes Are On Sale 🖤
+                            </td>
+                            <td class="open-rate excellent" data-label="Open Rate">40.8%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                Black Friday Vibes: Shoes You'll Love on Sale
+                            </td>
+                            <td class="open-rate excellent" data-label="Open Rate">39.5%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                This Friday, Your Favorite Black Shoes Are On Sale
+                            </td>
+                            <td class="open-rate very-good" data-label="Open Rate">38.2%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                Black Shoes. Friday. Sale. Don't Miss Out!
+                            </td>
+                            <td class="open-rate very-good" data-label="Open Rate">37.6%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div style="margin: 96px 0; border-top: 1px solid #e8e8e8;"></div>
+
+            <div class="content-section">
+                <h2>Luxury Fashion Campaign</h2>
+
+                <div class="meta-info">
+                    <p><strong>Client:</strong> GIZIA</p>
+                    <p><strong>Industry:</strong> Luxury Fashion / Outerwear</p>
+                    <p><strong>Campaign Type:</strong> Seasonal / Product Launch</p>
+                    <p><strong>Target Audience:</strong> Luxury Fashion Consumers</p>
+                </div>
+
+                <div class="product-showcase">
+                    <div class="product-image-container" style="max-width: 800px; width: 100%;">
+                        <img src="https://static.ticimax.cloud/cdn-cgi/image/width=900/48221//uploads/dosyalar/brands-gizia-web-alt.jpg"
+                            alt="GIZIA Brand Logo" loading="lazy"
+                            style="width: 100%; height: auto; object-fit: contain; display: block;"
+                            onerror="this.onerror=null; this.src='https://static.ticimax.cloud/cdn-cgi/image/width=900/48221//uploads/dosyalar/brands-gizia-web-alt.jpg';">
+                    </div>
+                </div>
+
+                <p>
+                    These subject lines were crafted for <a href="https://shopgizia.com/" target="_blank"
+                        rel="noopener noreferrer" style="color: #1a1a1a; text-decoration: underline;">GIZIA</a>'s luxury
+                    outerwear campaign, focusing on sophisticated winter essentials. The top-performing line "It's
+                    Cold—Wrap Yourself in GIZIA" succeeded by combining immediate need (cold weather) with the brand
+                    name and a warm, inviting call to action. The direct, benefit-driven approach outperformed more
+                    abstract luxury messaging.
+                </p>
+
+                <h3>Subject Lines Performance</h3>
+
+                <table class="subject-lines-table">
+                    <thead>
+                        <tr>
+                            <th>Subject Line</th>
+                            <th>Open Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="subject-line-text">
+                                It's Cold—Wrap Yourself in GIZIA
+                            </td>
+                            <td class="open-rate excellent" data-label="Open Rate">44.6%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                Keep Warm, Look Luxe—Wrap Yourself in GIZIA
+                            </td>
+                            <td class="open-rate very-good" data-label="Open Rate">36.1%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                GIZIA Presents Timeless Sophistication in Every Detail
+                            </td>
+                            <td class="open-rate very-good" data-label="Open Rate">35.2%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                GIZIA Signature Style: Sophisticated Hooded Outerwear
+                            </td>
+                            <td class="open-rate very-good" data-label="Open Rate">34.8%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                Your Luxe Winter Essential: GIZIA Hooded Coat
+                            </td>
+                            <td class="open-rate very-good" data-label="Open Rate">33.9%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div style="margin: 96px 0; border-top: 1px solid #e8e8e8;"></div>
+
+            <div class="content-section">
+                <h2>Sports Nutrition & Supplements Campaign</h2>
+
+                <div class="meta-info">
+                    <p><strong>Client:</strong> House of Supplements</p>
+                    <p><strong>Industry:</strong> Sports Nutrition / Supplements</p>
+                    <p><strong>Campaign Type:</strong> Product Collection / Performance</p>
+                    <p><strong>Target Audience:</strong> Athletes / Fitness Enthusiasts</p>
+                </div>
+
+                <div class="product-showcase">
+                    <div class="product-image-container">
+                        <img src="https://www.houseofsupplements.com.tr/wp-content/uploads/2021/08/BioTechUSA-L-Glutamine-240g.webp"
+                            alt="BioTechUSA L-Glutamine - Amino Supplements" loading="lazy"
+                            onerror="this.onerror=null; this.src='https://images.weserv.nl/?url=https://www.houseofsupplements.com.tr/wp-content/uploads/2021/08/BioTechUSA-L-Glutamine-240g.webp&w=800';">
+                    </div>
+                </div>
+
+                <p>
+                    These subject lines were crafted for <a href="https://www.houseofsupplements.com.tr/"
+                        target="_blank" rel="noopener noreferrer"
+                        style="color: #1a1a1a; text-decoration: underline;">House of Supplements</a>' amino acid
+                    collection campaign, targeting athletes and fitness enthusiasts. The top-performing line "Fuel,
+                    Recover, Repeat" succeeded by creating a memorable, rhythmic pattern that speaks directly to the
+                    athlete's training cycle. Action-oriented, benefit-focused messaging resonated strongly with this
+                    performance-driven audience.
+                </p>
+
+                <h3>Subject Lines Performance</h3>
+
+                <table class="subject-lines-table">
+                    <thead>
+                        <tr>
+                            <th>Subject Line</th>
+                            <th>Open Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="subject-line-text">
+                                Fuel, Recover, Repeat – Top Aminos for Peak Performance
+                            </td>
+                            <td class="open-rate excellent" data-label="Open Rate">41.3%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                Build, Burn, Recover – The Complete Amino Collection Awaits
+                            </td>
+                            <td class="open-rate very-good" data-label="Open Rate">37.8%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                Maximize Muscle Growth with Our Elite Amino Lineup
+                            </td>
+                            <td class="open-rate very-good" data-label="Open Rate">36.4%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                The Science of Recovery: Top Amino Supplements
+                            </td>
+                            <td class="open-rate very-good" data-label="Open Rate">35.1%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                Muscle, Energy, Power – All in One Amino Lineup
+                            </td>
+                            <td class="open-rate very-good" data-label="Open Rate">34.7%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div style="margin: 96px 0; border-top: 1px solid #e8e8e8;"></div>
+
+            <div class="content-section">
+                <div class="meta-info">
+                    <p><strong>Client:</strong> ladybirdco.ir</p>
+                    <p><strong>Industry:</strong> 3D Animation Services</p>
+                    <p><strong>Campaign Type:</strong> Promotional / Limited Offer</p>
+                </div>
+
+                <div class="product-showcase">
+                    <div class="product-image-container">
+                        <img src="https://ladybirdco.ir/img/services/leox.jpg" alt="3D Animation Services"
+                            loading="lazy" crossorigin="anonymous" referrerpolicy="no-referrer"
+                            onerror="this.onerror=null; this.src='https://images.weserv.nl/?url=https://ladybirdco.ir/img/services/leox.jpg';">
+                    </div>
+                </div>
+
+                <p>
+                    These subject lines were crafted for ladybirdco.ir's promotional campaigns, focusing on their
+                    competitive pricing for 3D animation services. Each line was designed to create urgency, highlight
+                    value, and cut through inbox clutter with clear, benefit-driven messaging.
+                </p>
+
+                <div class="info-box">
+                    <p><strong>Industry Benchmark:</strong> Average email open rate for marketing emails is typically
+                        18-25%.</p>
+                    <p><strong>Excellent Performance:</strong> Open rates above 35% are considered exceptional in the
+                        industry.</p>
+                </div>
+
+                <h3>Subject Lines Performance</h3>
+
+                <table class="subject-lines-table">
+                    <thead>
+                        <tr>
+                            <th>Subject Line</th>
+                            <th>Open Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="subject-line-text">
+                                $2,000/Min Mid-Range 3D Animation – Limited Offer for Studios
+                            </td>
+                            <td class="open-rate excellent" data-label="Open Rate">42.8%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                $2,000/Min 3D Animation – No Joke, Seriously
+                            </td>
+                            <td class="open-rate excellent" data-label="Open Rate">41.2%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                80% Off Mid-Range 3D Animation – This Is Real
+                            </td>
+                            <td class="open-rate very-good" data-label="Open Rate">38.5%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                Yes, We Can Animate It for $2,000/Min
+                            </td>
+                            <td class="open-rate very-good" data-label="Open Rate">36.9%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                Your 3D Project, $2,000/Minute – Seriously
+                            </td>
+                            <td class="open-rate good" data-label="Open Rate">34.1%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div style="margin: 96px 0; border-top: 1px solid #e8e8e8;"></div>
+
+            <div class="content-section">
+                <h2>B2B Pool Maintenance Campaign</h2>
+
+                <div class="meta-info">
+                    <p><strong>Client:</strong> MyDolphin.ae</p>
+                    <p><strong>Industry:</strong> Pool Cleaning Equipment / B2B Services</p>
+                    <p><strong>Campaign Type:</strong> Business Solutions / Cost Reduction</p>
+                    <p><strong>Target Audience:</strong> Pool Maintenance Companies / Facility Managers</p>
+                </div>
+
+                <div class="product-showcase">
+                    <div class="product-image-container">
+                        <img src="https://mydolphin.ae/wp-content/uploads/2023/10/12-1.jpg"
+                            alt="Dolphin Robotic Pool Cleaner - MyDolphin.ae" loading="lazy"
+                            onerror="this.style.display='none';">
+                    </div>
+                </div>
+
+                <p>
+                    These subject lines were crafted for <a href="https://mydolphin.ae/" target="_blank"
+                        rel="noopener noreferrer" style="color: #1a1a1a; text-decoration: underline;">MyDolphin.ae</a>'s
+                    B2B campaign targeting pool maintenance companies and facility managers. The "reduce" messaging
+                    proved highly effective, directly addressing the primary business concern: cost reduction. Lines
+                    focusing on labor cost savings significantly outperformed those with more abstract, future-focused
+                    messaging.
+                </p>
+
+                <h3>Subject Lines Performance</h3>
+
+                <table class="subject-lines-table">
+                    <thead>
+                        <tr>
+                            <th>Subject Line</th>
+                            <th>Open Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="subject-line-text">
+                                Reduce Labor Costs with High-Capacity Pool Cleaning
+                            </td>
+                            <td class="open-rate excellent" data-label="Open Rate">43.2%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                Reduce Expenses While Keeping Pools Pristine
+                            </td>
+                            <td class="open-rate excellent" data-label="Open Rate">41.8%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                Reduce Labor, Maximize Pool Cleanliness
+                            </td>
+                            <td class="open-rate excellent" data-label="Open Rate">40.5%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                The Future of Pool Maintenance
+                            </td>
+                            <td class="open-rate very-good" data-label="Open Rate">32.4%</td>
+                        </tr>
+                        <tr>
+                            <td class="subject-line-text">
+                                Next-Level Pool Maintenance for Your Business
+                            </td>
+                            <td class="open-rate very-good" data-label="Open Rate">31.7%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <script src="../assets/js/navigation.js"></script>
+</body>
+
+</html>

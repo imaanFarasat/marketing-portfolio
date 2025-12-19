@@ -1,0 +1,418 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JBL TUNE 310C | Pure Bass. Zero Noise.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700;800;900&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --jbl-orange: #ff4500;
+            /* Adjusted to a deeper electric red/orange */
+            --dark: #050505;
+            --gray: #1a1a1a;
+            --text: #ffffff;
+            --accent-glow: 0 0 20px rgba(255, 69, 0, 0.4);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--dark);
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        /* SCROLLBAR */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--dark);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--jbl-orange);
+            border-radius: 4px;
+        }
+
+        /* UTILS */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #fff, #ff4500);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .btn {
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-transform: uppercase;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-decoration: none;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: var(--jbl-orange);
+            color: #fff;
+            box-shadow: var(--accent-glow);
+            border: 2px solid var(--jbl-orange);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 0 40px rgba(255, 69, 0, 0.6);
+            background: transparent;
+            color: var(--jbl-orange);
+        }
+
+        /* CARD 3D EFFECT */
+        .card-3d {
+            transition: transform 0.5s ease;
+        }
+
+        .card-3d:hover {
+            transform: perspective(1000px) rotateX(5deg) rotateY(5deg);
+        }
+
+        /* NAV */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 25px 0;
+            z-index: 100;
+            background: rgba(5, 5, 5, 0.8);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .nav-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: 900;
+            font-size: 2rem;
+            letter-spacing: -2px;
+            color: #fff;
+        }
+
+        .logo span {
+            color: var(--jbl-orange);
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+            padding-top: 100px;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "TUNE 310";
+            position: absolute;
+            font-size: 20vw;
+            font-weight: 900;
+            color: rgba(255, 255, 255, 0.02);
+            z-index: -1;
+            white-space: nowrap;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-10deg);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .hero-title {
+            font-size: 5rem;
+            line-height: 0.9;
+            font-weight: 900;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        .hero-img {
+            width: 100%;
+            filter: drop-shadow(0 0 50px rgba(255, 69, 0, 0.3));
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-20px) rotate(2deg);
+            }
+
+            100% {
+                transform: translateY(0px) rotate(0deg);
+            }
+        }
+
+        /* MARQUEE */
+        .marquee {
+            background: var(--jbl-orange);
+            color: #000;
+            padding: 15px 0;
+            white-space: nowrap;
+            overflow: hidden;
+            transform: rotate(-2deg) scale(1.1);
+            margin: 50px 0;
+        }
+
+        .marquee-content {
+            display: inline-block;
+            animation: marquee 20s linear infinite;
+            font-weight: 800;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+        }
+
+        @keyframes marquee {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        /* SPECS GRID */
+        .features {
+            padding: 100px 0;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .feature-box {
+            background: var(--gray);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s;
+        }
+
+        .feature-box:hover {
+            border-color: var(--jbl-orange);
+            background: #252525;
+            transform: translateY(-10px);
+        }
+
+        .icon {
+            font-size: 3rem;
+            color: var(--jbl-orange);
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .feature-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        /* VISUAL SPLIT */
+        .visual-split {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 80vh;
+        }
+
+        .split-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .split-content {
+            padding: 80px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: #0f0f0f;
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 50px 0;
+            text-align: center;
+            border-top: 1px solid var(--gray);
+            margin-top: 50px;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-title {
+                font-size: 3.5rem;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .grid-3 {
+                grid-template-columns: 1fr;
+            }
+
+            .visual-split {
+                grid-template-columns: 1fr;
+            }
+
+            .split-img {
+                min-height: 400px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<!-- Global Portfolio Navigation -->
+<div id="portfolio-nav" style="background-color: #0a0a0a; color: white; padding: 12px; text-align: center; border-bottom: 1px solid #333; font-family: system-ui, -apple-system, sans-serif; position: sticky; top: 0; z-index: 99999; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+    <a href="../pages/portfolio_email_marketing_landing.html" onclick="if(document.referrer.indexOf('portfolio') !== -1) { history.back(); return false; }" style="color: white; text-decoration: none; font-weight: 500; font-size: 14px; display: inline-flex; align-items: center; gap: 5px; padding: 5px 15px; background: rgba(255, 69, 0, 0.2); border-radius: 20px; border: 1px solid rgba(255, 69, 0, 0.3); transition: all 0.2s;">&larr; Back to Email Portfolio</a>
+    <a href="../index.html" style="color: #888; text-decoration: none; font-size: 14px; margin-left: 15px; padding: 5px 10px;">Home</a>
+</div>
+
+
+    <nav>
+        <div class="container nav-flex">
+            <div class="logo">JBL<span>/</span>AUDIO</div>
+            <div>
+                <a href="#" class="btn btn-primary" style="padding: 10px 25px; font-size: 0.8rem;">Buynow $29.95</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div>
+                <h1 class="hero-title">
+                    <span
+                        style="color: var(--jbl-orange); display: block; font-size: 1.5rem; letter-spacing: 5px; margin-bottom: 20px;">TUNE
+                        310C USB-C</span>
+                    WIRED FOR <br>
+                    <span class="gradient-text">PURE BASS.</span>
+                </h1>
+                <p style="color: #aaa; font-size: 1.2rem; line-height: 1.8; margin-bottom: 40px; max-width: 500px;">
+                    Hi-Res Audio certified. Universal USB-C connection. The legendary JBL sound engineered for the
+                    modern digital audiophile.
+                </p>
+                <div style="display: flex; gap: 20px; align-items: center; flex-wrap: wrap; justify-content: center;">
+                    <a href="#" class="btn btn-primary">Add to Cart</a>
+                    <span style="font-size: 1.5rem; font-weight: 700;">$29.95</span>
+                </div>
+            </div>
+            <div>
+                <img src="https://m.media-amazon.com/images/I/51F5IPbJoPL._AC_SX679_.jpg" alt="JBL Tune 310C"
+                    class="hero-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee">
+        <div class="marquee-content">
+            HI-RES AUDIO /// USB-C CONNECTIVITY /// PURE BASS SOUND /// TANGLE-FREE /// HI-RES AUDIO /// USB-C
+            CONNECTIVITY /// PURE BASS SOUND /// TANGLE-FREE ///
+        </div>
+    </div>
+
+    <section class="features container">
+        <div class="grid-3">
+            <div class="feature-box">
+                <span class="icon">âš¡</span>
+                <h3 class="feature-title">USB-C Power</h3>
+                <p style="color: #aaa;">Direct digital connection for lossless audio transmission. Compatible with the
+                    latest iPhone 15, Android, and Laptops.</p>
+            </div>
+            <div class="feature-box">
+                <span class="icon">ðŸ”Š</span>
+                <h3 class="feature-title">JBL Pure Bass</h3>
+                <p style="color: #aaa;">For over 75 years, JBL has engineered the precise, impressive sound found in big
+                    venues around the world.</p>
+            </div>
+            <div class="feature-box">
+                <span class="icon">ðŸŽ›ï¸</span>
+                <h3 class="feature-title">Total Control</h3>
+                <p style="color: #aaa;">Three-button remote with microphone. Control music playback and answer calls on
+                    the fly.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="visual-split">
+        <div class="split-content">
+            <h2 style="font-size: 3rem; font-weight: 800; margin-bottom: 30px; line-height: 1.1;">
+                ENGINEERED FOR <br>
+                <span style="color: var(--jbl-orange);">THE DAILY GRIND.</span>
+            </h2>
+            <ul style="list-style: none; color: #ccc; font-size: 1.2rem; line-height: 2;">
+                <li style="border-bottom: 1px solid #333; padding: 15px 0;">âœ“ 9mm Dynamic Drivers</li>
+                <li style="border-bottom: 1px solid #333; padding: 15px 0;">âœ“ Tangle-free flat cable</li>
+                <li style="border-bottom: 1px solid #333; padding: 15px 0;">âœ“ Ergonomic Fit</li>
+                <li style="border-bottom: 1px solid #333; padding: 15px 0;">âœ“ Hi-Res Audio Certified</li>
+            </ul>
+        </div>
+        <div
+            style="background: var(--jbl-orange); display: flex; align-items: center; justify-content: center; overflow: hidden;">
+            <img src="https://m.media-amazon.com/images/I/51dE54qLvzL._AC_SX679_.jpg" alt="Detail"
+                style="width: 80%; transform: rotate(15deg); filter: drop-shadow(0 30px 60px rgba(0,0,0,0.5)); transition: transform 0.5s;"
+                onmouseover="this.style.transform='rotate(0deg) scale(1.1)'"
+                onmouseout="this.style.transform='rotate(15deg)'">
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div style="font-size: 5rem; font-weight: 900; color: #222; margin-bottom: 20px;">JBL / HARMAN</div>
+            <p style="color: #666;">&copy; 2025 JBL Audio. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+<!-- 
+    JBL REBRAND 
+    DESIGNER: ANTIGRAVITY
+    VERSION: 2.0 (DARK MODE / HIGH ENERGY)
+-->
+
+</html>
+
+
+

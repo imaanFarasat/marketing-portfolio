@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Discover how ABC Logistics reduced warehouse accidents by 87% and increased storage capacity by 40% with strategic racking optimization.">
+    <title>Case Study: How ABC Logistics Reduced Accidents by 87% | Racking.ca</title>
+    <link rel="stylesheet" href="../assets/css/navigation.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #fff;
+            color: #1a1a1a;
+            line-height: 1.7;
+        }
+
+        /* Header */
+        .case-study-header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: #fff;
+            padding: 80px 20px;
+        }
+
+        .header-content {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .case-study-header .label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            opacity: 0.8;
+        }
+
+        .case-study-header h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 25px;
+        }
+
+        .case-study-header .subtitle {
+            font-size: 1.4rem;
+            opacity: 0.9;
+            line-height: 1.5;
+        }
+
+        /* Stats Banner */
+        .stats-banner {
+            background: #f26f21;
+            padding: 50px 20px;
+        }
+
+        .stats-grid {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            text-align: center;
+        }
+
+        .stat-item {
+            color: #fff;
+        }
+
+        .stat-item .number {
+            font-size: 3.5rem;
+            font-weight: 900;
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        .stat-item .label {
+            font-size: 1rem;
+            opacity: 0.95;
+        }
+
+        /* Container */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        /* Section */
+        .section {
+            margin: 60px 0;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+            color: #1a1a1a;
+        }
+
+        .section-subtitle {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin: 35px 0 15px;
+            color: #333;
+        }
+
+        .section p {
+            font-size: 1.1rem;
+            color: #444;
+            margin-bottom: 20px;
+        }
+
+        .section ul {
+            margin: 20px 0 20px 30px;
+        }
+
+        .section li {
+            margin-bottom: 12px;
+            font-size: 1.05rem;
+            color: #444;
+        }
+
+        /* Client Info Box */
+        .client-info {
+            background: #f9f9f9;
+            border-radius: 12px;
+            padding: 40px;
+            margin: 40px 0;
+        }
+
+        .client-info h3 {
+            margin-top: 0;
+            color: #2c3e50;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .info-item strong {
+            display: block;
+            color: #f26f21;
+            margin-bottom: 5px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .info-item span {
+            font-size: 1.1rem;
+            color: #333;
+        }
+
+        /* Challenge Box */
+        .challenge-box {
+            background: #fff5f0;
+            border-left: 5px solid #e74c3c;
+            padding: 35px;
+            margin: 40px 0;
+            border-radius: 8px;
+        }
+
+        .challenge-box h3 {
+            color: #e74c3c;
+            margin-top: 0;
+        }
+
+        /* Solution Box */
+        .solution-box {
+            background: #f0f9ff;
+            border-left: 5px solid #3498db;
+            padding: 35px;
+            margin: 40px 0;
+            border-radius: 8px;
+        }
+
+        .solution-box h3 {
+            color: #3498db;
+            margin-top: 0;
+        }
+
+        /* Results Box */
+        .results-box {
+            background: #f0fff4;
+            border-left: 5px solid #27ae60;
+            padding: 35px;
+            margin: 40px 0;
+            border-radius: 8px;
+        }
+
+        .results-box h3 {
+            color: #27ae60;
+            margin-top: 0;
+        }
+
+        /* Metrics Grid */
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .metric-card {
+            background: #fff;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .metric-card:hover {
+            border-color: #f26f21;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .metric-card .metric-number {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #27ae60;
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        .metric-card .metric-label {
+            font-size: 0.95rem;
+            color: #666;
+        }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            padding-left: 40px;
+            margin: 40px 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: #f26f21;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 35px;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -47px;
+            top: 5px;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background: #f26f21;
+            border: 3px solid #fff;
+            box-shadow: 0 0 0 3px #f26f21;
+        }
+
+        .timeline-item strong {
+            display: block;
+            color: #f26f21;
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+
+        /* Quote */
+        .quote {
+            background: #2c3e50;
+            color: #fff;
+            padding: 50px;
+            border-radius: 12px;
+            margin: 50px 0;
+            position: relative;
+        }
+
+        .quote::before {
+            content: '"';
+            font-size: 8rem;
+            position: absolute;
+            top: -20px;
+            left: 30px;
+            opacity: 0.1;
+            font-family: Georgia, serif;
+        }
+
+        .quote p {
+            font-size: 1.4rem;
+            font-style: italic;
+            color: #fff;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .quote .author {
+            font-size: 1rem;
+            opacity: 0.8;
+            font-style: normal;
+        }
+
+        /* CTA */
+        .cta-box {
+            background: linear-gradient(135deg, #f26f21 0%, #d85a1a 100%);
+            color: #fff;
+            padding: 50px 40px;
+            border-radius: 12px;
+            text-align: center;
+            margin: 60px 0;
+        }
+
+        .cta-box h2 {
+            color: #fff;
+            margin: 0 0 15px;
+            font-size: 2rem;
+        }
+
+        .cta-box p {
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 25px;
+            font-size: 1.1rem;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #fff;
+            color: #f26f21;
+            padding: 16px 40px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Navigation Links */
+        .content-nav {
+            background: #f9f9f9;
+            padding: 30px;
+            border-radius: 12px;
+            margin: 60px 0;
+        }
+
+        .content-nav h3 {
+            margin-top: 0;
+            font-size: 1.3rem;
+        }
+
+        .content-nav ul {
+            list-style: none;
+            margin: 20px 0 0 0;
+            padding: 0;
+        }
+
+        .content-nav li {
+            margin-bottom: 15px;
+        }
+
+        .content-nav a {
+            color: #f26f21;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .content-nav a:hover {
+            color: #d85a1a;
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .case-study-header h1 {
+                font-size: 2.5rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .stat-item .number {
+                font-size: 2.5rem;
+            }
+
+            .quote {
+                padding: 30px;
+            }
+
+            .quote p {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="case-study-header">
+        <div class="header-content">
+            <div class="label">Case Study</div>
+            <h1>How ABC Logistics Reduced Warehouse Accidents by 87%</h1>
+            <p class="subtitle">A strategic racking optimization project that delivered measurable safety improvements
+                and operational efficiency gains in just 6 months.</p>
+        </div>
+    </header>
+
+    <div class="stats-banner">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="number">87%</div>
+                <div class="label">Reduction in Accidents</div>
+            </div>
+            <div class="stat-item">
+                <div class="number">40%</div>
+                <div class="label">Increased Capacity</div>
+            </div>
+            <div class="stat-item">
+                <div class="number">$2.3M</div>
+                <div class="label">Annual Savings</div>
+            </div>
+            <div class="stat-item">
+                <div class="number">6</div>
+                <div class="label">Months to ROI</div>
+            </div>
+        </div>
+    </div>
+
+    <article class="container">
+
+        <div class="client-info">
+            <h3>Client Profile</h3>
+            <div class="info-grid">
+                <div class="info-item">
+                    <strong>Company</strong>
+                    <span>ABC Logistics Inc.</span>
+                </div>
+                <div class="info-item">
+                    <strong>Industry</strong>
+                    <span>3PL Distribution</span>
+                </div>
+                <div class="info-item">
+                    <strong>Facility Size</strong>
+                    <span>450,000 sq ft</span>
+                </div>
+                <div class="info-item">
+                    <strong>Location</strong>
+                    <span>Ontario, Canada</span>
+                </div>
+                <div class="info-item">
+                    <strong>Employees</strong>
+                    <span>280 warehouse staff</span>
+                </div>
+                <div class="info-item">
+                    <strong>Project Duration</strong>
+                    <span>6 months</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">The Challenge</h2>
+
+            <div class="challenge-box">
+                <h3>Critical Safety and Efficiency Issues</h3>
+                <p>
+                    ABC Logistics faced mounting pressure from increasing accident rates, OSHA compliance concerns, and
+                    maxed-out storage capacity that was limiting business growth.
+                </p>
+            </div>
+
+            <p>
+                As a rapidly growing third-party logistics provider, ABC Logistics was experiencing significant growing
+                pains in their primary distribution center. The facility, originally designed for 200,000 sq ft of
+                storage, had been expanded multiple times over 15 years, resulting in a patchwork of incompatible
+                racking systems.
+            </p>
+
+            <h3 class="section-subtitle">Key Problems:</h3>
+            <ul>
+                <li><strong>Rising Accident Rate:</strong> 23 reportable incidents in the previous 12 months, including
+                    3 serious injuries from racking failures</li>
+                <li><strong>OSHA Compliance Gaps:</strong> Failed annual inspection with 14 citations for racking safety
+                    violations</li>
+                <li><strong>Capacity Constraints:</strong> Operating at 98% capacity with no room for seasonal inventory
+                    surges</li>
+                <li><strong>Operational Inefficiency:</strong> Incompatible rack heights forcing inefficient product
+                    placement</li>
+                <li><strong>Insurance Concerns:</strong> Carrier threatening 40% premium increase due to safety record
+                </li>
+                <li><strong>Customer Dissatisfaction:</strong> Delayed shipments due to inefficient warehouse layout
+                </li>
+            </ul>
+
+            <p>
+                The situation reached a critical point when a major client threatened to move their business unless ABC
+                could guarantee improved service levels and demonstrate commitment to safety.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">The Solution</h2>
+
+            <div class="solution-box">
+                <h3>Comprehensive Racking System Overhaul</h3>
+                <p>
+                    Racking.ca implemented a phased approach combining safety compliance, capacity optimization, and
+                    operational efficiency improvements—all while maintaining 24/7 operations.
+                </p>
+            </div>
+
+            <h3 class="section-subtitle">Implementation Timeline:</h3>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <strong>Month 1: Assessment & Planning</strong>
+                    <p>Comprehensive facility audit identifying 47 critical safety issues and mapping optimal racking
+                        configuration for 40% capacity increase.</p>
+                </div>
+                <div class="timeline-item">
+                    <strong>Month 2-3: Phase 1 Installation</strong>
+                    <p>Replaced all damaged racking in high-traffic zones. Installed column protectors and upgraded beam
+                        safety systems. Zero operational downtime.</p>
+                </div>
+                <div class="timeline-item">
+                    <strong>Month 4-5: Phase 2 Optimization</strong>
+                    <p>Reconfigured aisle widths and rack heights for optimal forklift efficiency. Implemented
+                        standardized pallet positions across facility.</p>
+                </div>
+                <div class="timeline-item">
+                    <strong>Month 6: Training & Certification</strong>
+                    <p>Trained all 280 warehouse staff on new safety protocols. Achieved OSHA compliance certification
+                        with zero violations.</p>
+                </div>
+            </div>
+
+            <h3 class="section-subtitle">Key Solutions Implemented:</h3>
+            <ul>
+                <li><strong>Selective Pallet Racking:</strong> 85,000 sq ft of new high-density selective racking with
+                    30-foot clearance</li>
+                <li><strong>Drive-In Racking:</strong> 15,000 sq ft for high-volume SKUs, increasing storage density by
+                    60%</li>
+                <li><strong>Safety Systems:</strong> Column guards, beam safety clips, and load capacity signage
+                    throughout facility</li>
+                <li><strong>Seismic Upgrades:</strong> Full seismic compliance including base plate anchoring and
+                    cross-bracing</li>
+                <li><strong>Inspection Protocol:</strong> Digital inspection system with mobile app for daily checks
+                </li>
+                <li><strong>Staff Training:</strong> Comprehensive safety certification program for all warehouse
+                    personnel</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">The Results</h2>
+
+            <div class="results-box">
+                <h3>Measurable Business Impact</h3>
+                <p>
+                    Within 6 months, ABC Logistics transformed from a safety liability into an industry leader, with
+                    quantifiable improvements across all key metrics.
+                </p>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-number">87%</div>
+                    <div class="metric-label">Reduction in Reportable Accidents</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">40%</div>
+                    <div class="metric-label">Increased Storage Capacity</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">$2.3M</div>
+                    <div class="metric-label">Annual Cost Savings</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">100%</div>
+                    <div class="metric-label">OSHA Compliance Rate</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">28%</div>
+                    <div class="metric-label">Improved Pick Efficiency</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">6</div>
+                    <div class="metric-label">Months to Full ROI</div>
+                </div>
+            </div>
+
+            <h3 class="section-subtitle">Financial Impact Breakdown:</h3>
+            <ul>
+                <li><strong>Insurance Savings:</strong> $450,000/year from improved safety record</li>
+                <li><strong>Workers' Comp Reduction:</strong> $280,000/year from fewer claims</li>
+                <li><strong>Increased Revenue:</strong> $1.2M/year from additional storage capacity</li>
+                <li><strong>Operational Efficiency:</strong> $370,000/year from improved pick rates</li>
+                <li><strong>Avoided Downtime:</strong> $150,000/year from preventing major incidents</li>
+            </ul>
+
+            <h3 class="section-subtitle">Operational Improvements:</h3>
+            <ul>
+                <li>Pick accuracy improved from 94.2% to 99.1%</li>
+                <li>Average pick time reduced by 28%</li>
+                <li>Forklift damage incidents down 76%</li>
+                <li>Employee satisfaction scores up 34%</li>
+                <li>Customer retention improved to 98%</li>
+            </ul>
+        </div>
+
+        <div class="quote">
+            <p>
+                "The transformation has been remarkable. Not only have we virtually eliminated safety incidents, but our
+                operational efficiency has improved dramatically. The investment paid for itself in 6 months, and we're
+                now able to take on new clients we previously had to turn away."
+            </p>
+            <div class="author">— Michael Chen, VP of Operations, ABC Logistics</div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Key Takeaways</h2>
+
+            <p>
+                ABC Logistics' success demonstrates that warehouse racking optimization is not just a safety issue—it's
+                a strategic business investment with measurable ROI.
+            </p>
+
+            <h3 class="section-subtitle">Lessons Learned:</h3>
+            <ul>
+                <li><strong>Phased Implementation Works:</strong> By maintaining operations during installation, ABC
+                    avoided costly downtime</li>
+                <li><strong>Safety = Profitability:</strong> Improved safety directly impacted insurance costs and
+                    operational efficiency</li>
+                <li><strong>Training is Critical:</strong> Even the best equipment fails without proper staff training
+                </li>
+                <li><strong>Data-Driven Decisions:</strong> Comprehensive audits identified issues invisible to daily
+                    operations</li>
+                <li><strong>Fast ROI is Possible:</strong> Strategic racking investments can pay for themselves in
+                    months, not years</li>
+            </ul>
+        </div>
+
+        <div class="cta-box">
+            <h2>Ready to Transform Your Warehouse?</h2>
+            <p>Schedule a free facility assessment and discover your optimization potential.</p>
+            <a href="#" class="cta-button">Get Your Free Assessment</a>
+        </div>
+
+        <div class="content-nav">
+            <h3>Related Content</h3>
+            <ul>
+                <li><a href="racking_blog.html">→ Blog: 5 Warehouse Racking Safety Standards You Can't Ignore</a></li>
+                <li><a href="racking_whitepaper.html">→ Whitepaper: The Complete Guide to Warehouse Optimization</a>
+                </li>
+                <li><a href="racking_website_analysis.html">→ Technical Analysis: Racking.ca Website Performance</a>
+                </li>
+            </ul>
+        </div>
+
+    </article>
+
+    <script src="../assets/js/navigation.js"></script>
+
+</body>
+
+</html>
+

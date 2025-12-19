@@ -1,0 +1,27 @@
+# System Files
+.DS_Store
+Thumbs.db
+*.log
+
+# Dependencies
+node_modules/
+
+# Helper Scripts & Tools (Local only)
+*.ps1
+*.py
+fetch images/
+emails/*.ps1
+emails/*.py
+
+# Temporary Files
+check.html
+temp/
+tmp/
+.vscode/
+.idea/
+.gemini/
+
+# Agent Artifacts (internal)
+task.md
+implementation_plan.md
+walkthrough.md

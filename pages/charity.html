@@ -1,0 +1,836 @@
+{% comment %}
+Charity Showcase Section
+based on charity_showcase.html
+{% endcomment %}
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap');
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+        {
+        font-family: 'Inter', sans-serif;
+        background: #f8f9fa;
+        color: #231F20;
+        line-height: 1.6;
+    }
+
+    /* Hero Section */
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .hero {
+        background: linear-gradient(135deg, #00A693 0%, #008575 100%);
+        color: #fff;
+        padding: 120px 20px 80px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .hero::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="40" fill="rgba(255,255,255,0.05)"/></svg>');
+        opacity: 0.3;
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 1;
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .hero h1 {
+        font-size: clamp(2.5rem, 5vw, 4.5rem);
+        font-weight: 900;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        color: #fff;
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .hero p {
+        font-size: clamp(1.1rem, 2vw, 1.5rem);
+        margin-bottom: 15px;
+        opacity: 0.95;
+        color: #fff;
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .hero .instagram {
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin-top: 10px;
+    }
+
+    /* Stats Banner */
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .stats-banner {
+        background: #fff;
+        padding: 40px 20px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .stats-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 30px;
+        text-align: center;
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .stat-box {
+        padding: 20px;
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .stat-box .number {
+        font-size: 3rem;
+        font-weight: 900;
+        color: #00A693;
+        background: none;
+        -webkit-text-fill-color: initial;
+        margin-bottom: 10px;
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .stat-box .label {
+        font-size: 1rem;
+        color: #666;
+        font-weight: 600;
+    }
+
+    /* Container */
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 80px 20px;
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .section-title {
+        text-align: center;
+        font-size: 2.5rem;
+        font-weight: 900;
+        margin-bottom: 60px;
+        color: #231F20;
+    }
+
+    /* Donation Grid */
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .donations-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+        gap: 40px;
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .donation-card {
+        background: #fff;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border: 1px solid rgba(0, 0, 0, 0.05);
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .donation-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .card-image {
+        width: 100%;
+        height: 250px;
+        object-fit: contain;
+        background: #fff;
+        padding: 20px;
+        border-bottom: 1px solid #f0f0f0;
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .card-content {
+        padding: 30px;
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .organization-name {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: #231F20;
+        margin-bottom: 15px;
+        line-height: 1.3;
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .donation-amount {
+        font-size: 2.5rem;
+        font-weight: 900;
+        color: #00A693;
+        background: none;
+        -webkit-text-fill-color: initial;
+        margin-bottom: 10px;
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .donation-amount::before {
+        content: 'Donated ';
+        font-size: 1rem;
+        font-weight: 600;
+        color: #888;
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .donation-date {
+        font-size: 0.95rem;
+        color: #888;
+        margin-bottom: 20px;
+        font-weight: 500;
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .read-more-btn {
+        display: inline-block;
+        padding: 12px 30px;
+        background: #00A693;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(0, 166, 147, 0.3);
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .read-more-btn:hover {
+        transform: translateY(-2px);
+        background: #008575;
+        box-shadow: 0 6px 20px rgba(0, 166, 147, 0.4);
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .read-more-btn.disabled {
+        background: #e0e0e0;
+        color: #999;
+        cursor: not-allowed;
+        box-shadow: none;
+    }
+
+    #shopify-section- {
+            {
+            section.id
+        }
+    }
+
+    .read-more-btn.disabled:hover {
+        transform: none;
+        background: #e0e0e0;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        #shopify-section- {
+                {
+                section.id
+            }
+        }
+
+        .donations-grid {
+            grid-template-columns: 1fr;
+        }
+
+        #shopify-section- {
+                {
+                section.id
+            }
+        }
+
+        .hero {
+            padding: 80px 20px 60px;
+        }
+
+        #shopify-section- {
+                {
+                section.id
+            }
+        }
+
+        .container {
+            padding: 60px 20px;
+        }
+    }
+</style>
+
+<div class="charity-showcase-wrapper">
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Changing Lives, One Charity Fundraiser at a Time!</h1>
+            <p>With help from my most loyal and generous Instagram followers, clients, family & friends, we raise and
+                donate money to some of those most in need throughout the year.</p>
+            <p class="instagram">— Reza Piroznia</p>
+        </div>
+    </header>
+
+    <!-- Stats Banner -->
+    <section class="stats-banner">
+        <div class="stats-container">
+            <div class="stat-box">
+                <div class="number">$80K+</div>
+                <div class="label">Total Donated</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donations Grid -->
+    <div class="container">
+        <h2 class="section-title">Some of Our More Recent Charitable Impacts</h2>
+
+        <div class="donations-grid">
+
+            <!-- Youth Without Shelter - Jan 2023 -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-51-12_1661107880.jpg"
+                    alt="Youth Without Shelter" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Youth Without Shelter</h3>
+                    <div class="donation-amount">$1,000</div>
+                    <div class="donation-date">January 2023</div>
+                    <a href="https://yws.on.ca/" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Anishnawbe Health Foundation - Jan 2023 -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-52-03_1661107929.png"
+                    alt="Anishnawbe Health Foundation" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Anishnawbe Health Foundation</h3>
+                    <div class="donation-amount">$1,000</div>
+                    <div class="donation-date">January 2023</div>
+                    <a href="https://supportanishnawbe.ca/donate/make-a-donation/" target="_blank"
+                        class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Sick Children's Hospital - Sept 2022 -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-55-48_1661108176.jpg"
+                    alt="Sick Children's Hospital" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Sick Children's Hospital</h3>
+                    <div class="donation-amount">$2,222</div>
+                    <div class="donation-date">September 24, 2022</div>
+                    <a href="https://www.sickkids.ca/" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Daily Bread Food Bank - Dec 2021 -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-50-17_1661107827.jpg"
+                    alt="Daily Bread Food Bank" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Daily Bread Food Bank</h3>
+                    <div class="donation-amount">$3,030</div>
+                    <div class="donation-date">December 18, 2021</div>
+                    <a href="https://www.dailybread.ca/" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Youth Without Shelter - Dec 2021 -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-51-12_1661107880.jpg"
+                    alt="Youth Without Shelter" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Youth Without Shelter</h3>
+                    <div class="donation-amount">$2,020</div>
+                    <div class="donation-date">December 11, 2021</div>
+                    <a href="https://yws.on.ca/" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Baycrest Foundation -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-51-29_1661107899.jpg"
+                    alt="Baycrest Foundation" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Baycrest Foundation #FearNoAge</h3>
+                    <div class="donation-amount">$1,818</div>
+                    <div class="donation-date">December 4, 2021</div>
+                    <a href="http://www.baycrest.org" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Heart & Stroke Foundation - Nov 2021 -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-51-49_1661107916.jpg"
+                    alt="Heart & Stroke Foundation" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Heart & Stroke Foundation of Canada</h3>
+                    <div class="donation-amount">$2,020</div>
+                    <div class="donation-date">November 27, 2021</div>
+                    <a href="http://www.heartandstroke.ca" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Anishnawbe Health Foundation - Oct 2021 -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-52-30_1661107956.png"
+                    alt="Anishnawbe Health Foundation" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Anishnawbe Health Foundation</h3>
+                    <div class="donation-amount">$300</div>
+                    <div class="donation-date">October 20, 2021</div>
+                    <a href="http://www.aht.ca" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Wanda Huyah Memorial -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-52-16_1661107944.jpg"
+                    alt="Memorial Fundraiser" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Fundraiser In Memory of Wanda Huyah</h3>
+                    <div class="donation-amount">$2,350</div>
+                    <div class="donation-date">September 7, 2021</div>
+                    <span class="read-more-btn disabled">Memorial Fund</span>
+                </div>
+            </div>
+
+            <!-- Anishnawbe Health Foundation - June 2021 -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-52-30_1661107956.png"
+                    alt="Anishnawbe Health Foundation" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Anishnawbe Health Foundation</h3>
+                    <div class="donation-amount">$12,021</div>
+                    <div class="donation-date">June 29, 2021</div>
+                    <a href="http://www.aht.ca" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Help4Change -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-52-47_1661107972.jpg"
+                    alt="Help4Change" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Help4Change</h3>
+                    <div class="donation-amount">$10,400</div>
+                    <div class="donation-date">May 26, 2021</div>
+                    <a href="http://www.bit.ly/help4change" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Make-A-Wish Canada - May 2020 -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-53-00_1661107985.png"
+                    alt="Make-A-Wish Canada" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Make-A-Wish Canada</h3>
+                    <div class="donation-amount">$5,000</div>
+                    <div class="donation-date">May 5, 2020</div>
+                    <a href="https://makeawish.ca/donate/" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Daily Bread Food Bank - Feb 2021 -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-53-12_1661108003.jpg"
+                    alt="Daily Bread Food Bank" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Daily Bread Food Bank</h3>
+                    <div class="donation-amount">$2,500</div>
+                    <div class="donation-date">February 2, 2021</div>
+                    <a href="http://www.dailybread.ca" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Youth Without Shelter - Jan 2021 -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-53-31_1661108021.jpg"
+                    alt="Youth Without Shelter" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Youth Without Shelter</h3>
+                    <div class="donation-amount">$1,111</div>
+                    <div class="donation-date">January 25, 2021</div>
+                    <a href="https://yws.on.ca/" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Freedom School of Toronto -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-53-49_1661108042.jpg"
+                    alt="Freedom School of Toronto" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Freedom School of Toronto</h3>
+                    <div class="donation-amount">$2,222</div>
+                    <div class="donation-date">December 23, 2020</div>
+                    <a href="https://freedomschooltoronto.ca/" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Make-A-Wish Canada - Dec 2020 -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-54-12_1661108062.png"
+                    alt="Make-A-Wish Canada" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Make-A-Wish Canada</h3>
+                    <div class="donation-amount">$10,000</div>
+                    <div class="donation-date">December 15, 2020</div>
+                    <a href="http://Www.makeawish.ca" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Boys & Girls Club -->
+            <!-- Boys & Girls Club -->
+            <div class="donation-card">
+                <img src="https://esbgc.ca/wp-content/uploads/2025/11/BGC_EastScarborough_Web_Colour_28Blue_29_Horizontal.png"
+                    alt="Boys & Girls Club" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Boys & Girls Club of East Scarborough</h3>
+                    <div class="donation-amount">$180</div>
+                    <div class="donation-date">October 7, 2020</div>
+                    <a href="https://esbgc.ca/" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Youth Without Shelter - Nov 2020 -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-54-49_1661108097.jpg"
+                    alt="Youth Without Shelter" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Youth Without Shelter</h3>
+                    <div class="donation-amount">$4,040</div>
+                    <div class="donation-date">November 17, 2020</div>
+                    <a href="https://yws.on.ca/" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Heart & Stroke Foundation - Oct 2020 -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-55-11_1661108121.jpg"
+                    alt="Heart & Stroke Foundation" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Heart & Stroke Foundation of Canada</h3>
+                    <div class="donation-amount">$3,728</div>
+                    <div class="donation-date">October 1, 2020</div>
+                    <a href="https://www.heartandstroke.ca/" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Women & Children's Shelter of Iran -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-55-31_1661108137.jpg"
+                    alt="Women & Children's Shelter" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Women & Children's Shelter of Iran</h3>
+                    <div class="donation-amount">$2,000</div>
+                    <div class="donation-date">September 2020</div>
+                    <span class="read-more-btn disabled">Private Donation</span>
+                </div>
+            </div>
+
+            <!-- Sick Children's Hospital - Aug 2020 -->
+            <div class="donation-card">
+                <img src="https://www.rezagemcollection.com/uploads/b/c30cad88c9fadb01d2a1d2dc9e772128321cf33a01f0af1e3ed079d67f593d78/2022-08-21_14-55-48_1661108176.jpg"
+                    alt="Sick Children's Hospital" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Sick Children's Hospital</h3>
+                    <div class="donation-amount">$1,000</div>
+                    <div class="donation-date">August 7, 2020</div>
+                    <a href="https://www.sickkidsfoundation.com/" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+
+
+            <!-- Walk to Conquer Cancer - Dec 2018 -->
+            <div class="donation-card">
+                <img src="https://www.thecollective.ca/wp2/wp-content/uploads/2016/01/OneWalk.jpg"
+                    alt="Walk to Conquer Cancer" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Walk to Conquer Cancer</h3>
+                    <div class="donation-amount">$105.00</div>
+                    <div class="donation-date">December 28, 2018</div>
+                    <a href="https://pmcfwalk.ca/" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Melanoma Network of Canada - Sept 2018 -->
+            <div class="donation-card">
+                <img src="https://survivornet.ca/wp-content/uploads/2024/02/Melanoma-Canada-logo.png"
+                    alt="Melanoma Network" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Melanoma Network of Canada</h3>
+                    <div class="donation-amount">$500.00</div>
+                    <div class="donation-date">September 14, 2018</div>
+                    <a href="https://melanomacanada.ca/" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Melanoma Network of Canada - Sept 2017 -->
+            <div class="donation-card">
+                <img src="https://survivornet.ca/wp-content/uploads/2024/02/Melanoma-Canada-logo.png"
+                    alt="Melanoma Network" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Melanoma Network of Canada</h3>
+                    <div class="donation-amount">$750.00</div>
+                    <div class="donation-date">September 20, 2017</div>
+                    <a href="https://melanomacanada.ca/" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Melanoma Network of Canada - Sept 2016 -->
+            <div class="donation-card">
+                <img src="https://survivornet.ca/wp-content/uploads/2024/02/Melanoma-Canada-logo.png"
+                    alt="Melanoma Network" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Melanoma Network of Canada</h3>
+                    <div class="donation-amount">$1,000.00</div>
+                    <div class="donation-date">September 20, 2016</div>
+                    <a href="https://melanomacanada.ca/" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Canadian Red Cross - May 2015 -->
+            <div class="donation-card">
+                <img src="https://www.vmcdn.ca/f/files/sootoday/images/corporate-logos/nfp-logos/canadianredcross_1500x600_colour.jpg"
+                    alt="Canadian Red Cross" class="card-image">
+                <div class="card-content">
+                    <h3 class="organization-name">Canadian Red Cross (Nepal Earthquake Fund)</h3>
+                    <div class="donation-amount">$300.00</div>
+                    <div class="donation-date">May 22, 2015</div>
+                    <a href="https://www.redcross.ca/" target="_blank" class="read-more-btn">Read More →</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- And More Indicator -->
+        <div class="more-indicator">
+            <div class="dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="text">AND MORE!</div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .more-indicator {
+        text-align: center;
+        padding: 60px 0 40px;
+        color: #00A693;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        opacity: 0.9;
+    }
+
+    .more-indicator .dots {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+
+    .more-indicator .dots span {
+        width: 10px;
+        height: 10px;
+        background-color: #00A693;
+        border-radius: 50%;
+        display: block;
+        animation: pulseDots 2s infinite ease-in-out;
+        box-shadow: 0 0 10px rgba(0, 166, 147, 0.3);
+    }
+
+    .more-indicator .dots span:nth-child(2) {
+        animation-delay: 0.2s;
+    }
+
+    .more-indicator .dots span:nth-child(3) {
+        animation-delay: 0.4s;
+    }
+
+    .more-indicator .text {
+        font-size: 2.5rem;
+        font-weight: 900;
+        text-transform: uppercase;
+        letter-spacing: 4px;
+        color: #231F20;
+    }
+
+    @keyframes pulseDots {
+
+        0%,
+        100% {
+            transform: scale(1);
+            opacity: 0.4;
+        }
+
+        50% {
+            transform: scale(1.6);
+            opacity: 1;
+        }
+    }
+</style>
+
+{% schema %}
+{
+"name": "Charity Showcase",
+"settings": [],
+"presets": [
+{
+"name": "Charity Showcase"
+}
+]
+}
+{% endschema %}

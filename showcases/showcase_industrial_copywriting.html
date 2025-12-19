@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industrial Copywriting Showcase — Iman Farasat</title>
+    <link rel="stylesheet" href="../assets/css/navigation.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+        /* ============================================
+           RESET & BASE STYLES
+           ============================================ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #050505;
+            color: #e0e0e0;
+            overflow-x: hidden;
+            min-height: 100vh;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.3s ease;
+        }
+
+        /* ============================================
+           SIDEBAR NAVIGATION
+           ============================================ */
+        .sidebar {
+            width: 280px;
+            background: #0a0a0a;
+            padding: 48px 32px;
+            position: fixed;
+            height: 100vh;
+            overflow-y: auto;
+            border-right: 1px solid #222;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 56px;
+            color: #fff;
+            letter-spacing: -0.5px;
+        }
+
+        .logo a:hover {
+            color: #00ff88;
+        }
+
+        .menu-title {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 20px;
+            font-weight: 600;
+            color: #666;
+        }
+
+        .menu-item {
+            font-size: 0.95rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+            cursor: pointer;
+            padding: 12px 16px;
+            border-radius: 8px;
+            color: #888;
+            display: block;
+            border: 1px solid transparent;
+        }
+
+        .menu-item:hover {
+            background: rgba(255, 255, 255, 0.03);
+            color: #fff;
+            border-color: #333;
+        }
+
+        .menu-item.active {
+            background: #111;
+            color: #fff;
+            border-color: #333;
+        }
+
+        /* ============================================
+           MAIN CONTENT AREA
+           ============================================ */
+        .main-content {
+            margin-left: 280px;
+            padding: 80px 100px;
+            max-width: 1400px;
+        }
+
+        .header {
+            margin-bottom: 100px;
+            max-width: 800px;
+        }
+
+        .header h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            letter-spacing: -1.5px;
+            margin-bottom: 20px;
+            color: #fff;
+            line-height: 1.1;
+        }
+
+        .header h1 span {
+            display: block;
+            background: linear-gradient(135deg, #00ff88 0%, #00ccff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            color: #888;
+            line-height: 1.7;
+        }
+
+        /* ============================================
+           SHOWCASE GRID
+           ============================================ */
+        .showcase-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 150px;
+            gap: 80px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeIn 1s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .showcase-item:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .visual-container {
+            width: 50%;
+            position: relative;
+        }
+
+        .visual-container img {
+            width: 100%;
+            border-radius: 4px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+            border: 1px solid #222;
+            transition: transform 0.5s ease;
+            filter: grayscale(20%) contrast(110%);
+        }
+
+        .visual-container:hover img {
+            transform: scale(1.02);
+            filter: grayscale(0%) contrast(120%);
+            border-color: #444;
+        }
+
+        .copy-container {
+            width: 45%;
+        }
+
+        .machine-type {
+            font-family: 'Space Mono', monospace;
+            color: #00ff88;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .headline {
+            font-size: 2.5rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 25px;
+            color: #fff;
+        }
+
+        .body-copy {
+            font-size: 1.15rem;
+            color: #ccc;
+            white-space: pre-line;
+            /* Preserves rhythmic line breaks */
+            line-height: 1.8;
+            font-weight: 300;
+            border-left: 2px solid #333;
+            padding-left: 30px;
+        }
+
+        /* ============================================
+           RESPONSIVE STYLES
+           ============================================ */
+        @media (max-width: 1024px) {
+            .sidebar {
+                width: 240px;
+            }
+
+            .main-content {
+                margin-left: 240px;
+                padding: 40px;
+            }
+
+            .headline {
+                font-size: 2rem;
+            }
+
+            .showcase-item {
+                gap: 40px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .sidebar {
+                position: relative;
+                width: 100%;
+                height: auto;
+                border-right: none;
+                border-bottom: 1px solid #222;
+            }
+
+            .main-content {
+                margin-left: 0;
+                padding: 30px 20px;
+            }
+
+            .showcase-item {
+                flex-direction: column !important;
+                margin-bottom: 80px;
+                gap: 30px;
+            }
+
+            .visual-container,
+            .copy-container {
+                width: 100%;
+            }
+
+            .header h1 {
+                font-size: 2.5rem;
+            }
+
+            .body-copy {
+                padding-left: 20px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <div class="logo">
+            <a href="email_marketing.html">Iman Farasat</a>
+        </div>
+
+        <div class="menu-title">NAVIGATION</div>
+
+        <a href="email_marketing.html" class="menu-item">← Back to Portfolio</a>
+        <a href="subject_lines_showcase.html" class="menu-item">Subject Lines Strategy</a>
+        <a href="#" class="menu-item active">Industrial Copywriting</a>
+    </aside>
+
+    <main class="main-content">
+        <div class="header">
+            <h1>Industrial Power, <span>Captured in Rhythm.</span></h1>
+            <p>Copywriting that mirrors the mechanical heartbeat. Precision, force, and flow—translated into words that
+                strike as hard as the machines themselves.</p>
+        </div>
+
+        <!-- 1. Charcoal Machine -->
+        <div class="showcase-item" style="animation-delay: 0.1s;">
+            <div class="visual-container">
+                <img src="C:/Users/imanf/.gemini/antigravity/brain/491f9f01-1bd5-4686-a8a8-bb205a9e8133/charcoal_machine_1765790681044.png"
+                    alt="Charcoal Briquette Machine">
+            </div>
+            <div class="copy-container">
+                <span class="machine-type">Energy / Bio-Fuel</span>
+                <div class="headline">Pressure to Power</div>
+                <div class="body-copy">
+                    Dust to diamonds, a transformation stark,
+                    Forging fuel from the deepest dark.
+                    Massive rollers, a crushing weight,
+                    Defining energy's burning fate.
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. Metal Shredder -->
+        <div class="showcase-item" style="animation-delay: 0.2s;">
+            <div class="visual-container">
+                <img src="C:/Users/imanf/.gemini/antigravity/brain/491f9f01-1bd5-4686-a8a8-bb205a9e8133/metal_shredder_1765790700258.png"
+                    alt="Industrial Metal Shredder">
+            </div>
+            <div class="copy-container">
+                <span class="machine-type">Recycling / Heavy Industry</span>
+                <div class="headline">The Iron Eater</div>
+                <div class="body-copy">
+                    Steel teeth grinding, no mercy finding,
+                    Metal screaming, sparks blinding.
+                    A chaotic dance of destruction and dust,
+                    Returning giants to piles of rust.
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. CNC Laser -->
+        <div class="showcase-item" style="animation-delay: 0.3s;">
+            <div class="visual-container">
+                <img src="C:/Users/imanf/.gemini/antigravity/brain/491f9f01-1bd5-4686-a8a8-bb205a9e8133/cnc_laser_1765790717303.png"
+                    alt="CNC Fiber Laser Cutter">
+            </div>
+            <div class="copy-container">
+                <span class="machine-type">Precision Manufacturing</span>
+                <div class="headline">Precision of Light</div>
+                <div class="body-copy">
+                    A beam so bright, cutting through night,
+                    Steel separating with surgical might.
+                    No friction, no force, just pure energy source,
+                    Charting the future's industrial course.
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. Hydraulic Press -->
+        <div class="showcase-item" style="animation-delay: 0.4s;">
+            <div class="visual-container">
+                <img src="C:/Users/imanf/.gemini/antigravity/brain/491f9f01-1bd5-4686-a8a8-bb205a9e8133/hydraulic_press_1765790744749.png"
+                    alt="Heavy Duty Hydraulic Press">
+            </div>
+            <div class="copy-container">
+                <span class="machine-type">Forging / Metalworking</span>
+                <div class="headline">The Silent Force</div>
+                <div class="body-copy">
+                    Tons of pressure, staying the course,
+                    A slow descent, an unstoppable force.
+                    Bending the will of the hardest steel,
+                    Making the impossible, suddenly real.
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. Injection Molding -->
+        <div class="showcase-item" style="animation-delay: 0.5s;">
+            <div class="visual-container">
+                <img src="C:/Users/imanf/.gemini/antigravity/brain/491f9f01-1bd5-4686-a8a8-bb205a9e8133/injection_molding_1765790763977.png"
+                    alt="Injection Molding Machine">
+            </div>
+            <div class="copy-container">
+                <span class="machine-type">Plastic Production</span>
+                <div class="headline">Molten Creation</div>
+                <div class="body-copy">
+                    Flowing like lava, rapid and hot,
+                    Filling the void of the intricate slot.
+                    Cooling to form, precise and exact,
+                    Manufacturing mastery, an undeniable fact.
+                </div>
+            </div>
+        </div>
+
+        <!-- 6. Robotic Arm -->
+        <div class="showcase-item" style="animation-delay: 0.6s;">
+            <div class="visual-container">
+                <img src="C:/Users/imanf/.gemini/antigravity/brain/491f9f01-1bd5-4686-a8a8-bb205a9e8133/robotic_arm_1765790784291.png"
+                    alt="Robotic Welding Arm">
+            </div>
+            <div class="copy-container">
+                <span class="machine-type">Automation / Robotics</span>
+                <div class="headline">Automated Grace</div>
+                <div class="body-copy">
+                    Winning the race, with automated grace,
+                    Welding the future in this industrial space.
+                    Unsleeping, unweeping, a mechanical art,
+                    The beating pulse of the factory heart.
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="../assets/js/navigation.js"></script>
+</body>
+
+</html>
+

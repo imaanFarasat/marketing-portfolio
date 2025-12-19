@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Racking.ca Website Analysis — Technical Audit</title>
+    <link rel="stylesheet" href="../assets/css/navigation.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&family=JetBrains+Mono:wght@400;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0a0a0a;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 80px 20px 60px;
+            background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);
+            border-bottom: 1px solid #333;
+        }
+
+        .header h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 900;
+            margin-bottom: 15px;
+            background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .header .subtitle {
+            font-size: 1.3rem;
+            color: #888;
+            margin-bottom: 30px;
+        }
+
+        .header .meta {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+            font-size: 0.95rem;
+            color: #666;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .meta-item strong {
+            color: #fff;
+        }
+
+        /* Executive Summary */
+        .executive-summary {
+            background: linear-gradient(135deg, rgba(255, 107, 107, 0.1) 0%, rgba(238, 90, 111, 0.05) 100%);
+            border: 1px solid rgba(255, 107, 107, 0.3);
+            border-radius: 12px;
+            padding: 40px;
+            margin: 40px 0;
+        }
+
+        .executive-summary h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #ff6b6b;
+        }
+
+        .executive-summary p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #ccc;
+        }
+
+        .highlight-stat {
+            display: inline-block;
+            background: rgba(255, 107, 107, 0.2);
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-weight: 700;
+            color: #ff6b6b;
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        /* Stats Grid */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .stat-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .stat-card:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(255, 107, 107, 0.5);
+            transform: translateY(-5px);
+        }
+
+        .stat-card .number {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #ff6b6b;
+            font-family: 'JetBrains Mono', monospace;
+            margin-bottom: 10px;
+        }
+
+        .stat-card .label {
+            font-size: 0.95rem;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Issue Sections */
+        .issue-section {
+            margin: 60px 0;
+        }
+
+        .issue-section h2 {
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .severity-badge {
+            font-size: 0.7rem;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .severity-critical {
+            background: #ff4444;
+            color: #fff;
+        }
+
+        .severity-warning {
+            background: #ffaa00;
+            color: #000;
+        }
+
+        .severity-info {
+            background: #4a9eff;
+            color: #fff;
+        }
+
+        /* Issue Cards */
+        .issue-card {
+            background: rgba(255, 255, 255, 0.03);
+            border-left: 4px solid #ff6b6b;
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .issue-card:hover {
+            background: rgba(255, 255, 255, 0.05);
+            transform: translateX(5px);
+        }
+
+        .issue-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .issue-card p {
+            color: #aaa;
+            margin-bottom: 15px;
+            line-height: 1.7;
+        }
+
+        .issue-card .impact {
+            background: rgba(255, 107, 107, 0.1);
+            border-left: 3px solid #ff6b6b;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+
+        .issue-card .impact strong {
+            color: #ff6b6b;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .code-block {
+            background: #0d0d0d;
+            border: 1px solid #333;
+            border-radius: 6px;
+            padding: 20px;
+            margin: 15px 0;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.9rem;
+            color: #00ff88;
+            overflow-x: auto;
+        }
+
+        /* Recommendations */
+        .recommendations {
+            background: linear-gradient(135deg, rgba(0, 255, 136, 0.1) 0%, rgba(0, 204, 255, 0.05) 100%);
+            border: 1px solid rgba(0, 255, 136, 0.3);
+            border-radius: 12px;
+            padding: 40px;
+            margin: 60px 0;
+        }
+
+        .recommendations h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #00ff88;
+        }
+
+        .recommendation-list {
+            list-style: none;
+        }
+
+        .recommendation-list li {
+            padding: 15px 0;
+            padding-left: 35px;
+            position: relative;
+            color: #ccc;
+            line-height: 1.7;
+        }
+
+        .recommendation-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #00ff88;
+            font-weight: 900;
+            font-size: 1.3rem;
+        }
+
+        .recommendation-list strong {
+            color: #fff;
+        }
+
+        /* Footer CTA */
+        .footer-cta {
+            text-align: center;
+            padding: 60px 20px;
+            background: rgba(255, 255, 255, 0.02);
+            border-top: 1px solid #333;
+            margin-top: 80px;
+        }
+
+        .footer-cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+
+        .footer-cta p {
+            font-size: 1.2rem;
+            color: #888;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+            color: #fff;
+            padding: 18px 48px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(255, 107, 107, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(255, 107, 107, 0.5);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2.5rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .issue-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>Racking.ca Website Analysis</h1>
+        <p class="subtitle">Technical Performance & Code Quality Audit</p>
+        <div class="meta">
+            <div class="meta-item">
+                <span>📊</span>
+                <span><strong>Platform:</strong> WordPress + Avada Theme</span>
+            </div>
+            <div class="meta-item">
+                <span>📄</span>
+                <span><strong>Page Size:</strong> 161 KB</span>
+            </div>
+            <div class="meta-item">
+                <span>📝</span>
+                <span><strong>Lines of Code:</strong> 2,373</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <!-- Executive Summary -->
+        <div class="executive-summary">
+            <h2>Executive Summary</h2>
+            <p>
+                The current Racking.ca website is built on <strong>WordPress with the Avada theme</strong>, a popular
+                but resource-intensive platform. While functional, the site suffers from significant <strong>performance
+                    bottlenecks</strong> due to code bloat, excessive inline styles, and heavy framework overhead.
+            </p>
+            <p style="margin-top: 20px;">
+                The homepage HTML file weighs <span class="highlight-stat">161 KB</span> with <span
+                    class="highlight-stat">2,373 lines</span> of code—approximately <strong>10-20x larger</strong> than
+                a well-optimized page. This directly impacts load times, SEO rankings, and user experience.
+            </p>
+        </div>
+
+        <!-- Key Stats -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="number">161KB</div>
+                <div class="label">HTML File Size</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">2,373</div>
+                <div class="label">Lines of Code</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">800+</div>
+                <div class="label">Inline CSS Lines</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">15+</div>
+                <div class="label">External Scripts</div>
+            </div>
+        </div>
+
+        <!-- Critical Issues -->
+        <div class="issue-section">
+            <h2>
+                <span class="severity-badge severity-critical">Critical</span>
+                Performance Issues
+            </h2>
+
+            <div class="issue-card">
+                <h3>1. Massive Code Bloat</h3>
+                <p>The HTML file contains 2,373 lines of code with extensive inline CSS and JavaScript, making it
+                    extremely heavy and slow to load.</p>
+                <div class="impact">
+                    <strong>Impact:</strong>
+                    Slow page load times (3-5+ seconds), poor mobile performance, higher bounce rates, and negative SEO
+                    impact.
+                </div>
+                <div class="code-block">
+                    Current: 161 KB HTML<br>
+                    Industry Standard: 8-15 KB HTML<br>
+                    <span style="color: #ff6b6b;">⚠ 10-20x larger than optimal</span>
+                </div>
+            </div>
+
+            <div class="issue-card">
+                <h3>2. Inline CSS Overload</h3>
+                <p>Over 800 lines of CSS are embedded directly in the HTML, including WordPress block library styles,
+                    global styles, and Avada theme styles.</p>
+                <div class="impact">
+                    <strong>Impact:</strong>
+                    Prevents browser caching, forces re-download on every page load, increases bandwidth costs, and
+                    slows rendering.
+                </div>
+            </div>
+
+            <div class="issue-card">
+                <h3>3. Render-Blocking Resources</h3>
+                <p>Multiple CSS files and JavaScript libraries (jQuery, WordPress core) are loaded synchronously in the
+                    document head, blocking page rendering.</p>
+                <div class="impact">
+                    <strong>Impact:</strong>
+                    Delayed First Contentful Paint (FCP), poor Core Web Vitals scores, and frustrated users waiting for
+                    content.
+                </div>
+            </div>
+
+            <div class="issue-card">
+                <h3>4. Heavy Framework Overhead</h3>
+                <p>Avada theme and Fusion Builder add significant overhead with features and styles that may not be
+                    actively used on every page.</p>
+                <div class="impact">
+                    <strong>Impact:</strong>
+                    Unnecessary code execution, slower server response times, and wasted resources loading unused
+                    features.
+                </div>
+            </div>
+        </div>
+
+        <!-- Warning Issues -->
+        <div class="issue-section">
+            <h2>
+                <span class="severity-badge severity-warning">Warning</span>
+                Code Quality & Optimization
+            </h2>
+
+            <div class="issue-card">
+                <h3>5. No Asset Minification</h3>
+                <p>CSS and HTML are served unminified with preserved whitespace and comments, adding unnecessary bytes
+                    to every request.</p>
+                <div class="impact">
+                    <strong>Impact:</strong>
+                    15-30% larger file sizes, slower downloads, and increased bandwidth usage.
+                </div>
+            </div>
+
+            <div class="issue-card">
+                <h3>6. Multiple External Dependencies</h3>
+                <p>The site loads resources from multiple external domains (Google Fonts, CallRail, Google Tag Manager,
+                    live chat widgets).</p>
+                <div class="impact">
+                    <strong>Impact:</strong>
+                    Increased DNS lookups, dependency on third-party uptime, privacy concerns, and potential GDPR
+                    compliance issues.
+                </div>
+            </div>
+
+            <div class="issue-card">
+                <h3>7. Complex Responsive System</h3>
+                <p>Over-engineered responsive utilities with multiple breakpoints and extensive media query classes that
+                    may be redundant.</p>
+                <div class="impact">
+                    <strong>Impact:</strong>
+                    Bloated CSS, harder maintenance, and potential conflicts between responsive systems.
+                </div>
+            </div>
+        </div>
+
+        <!-- Recommendations -->
+        <div class="recommendations">
+            <h2>Recommended Solutions</h2>
+            <ul class="recommendation-list">
+                <li><strong>Immediate Quick Wins:</strong> Enable WordPress caching (WP Rocket, W3 Total Cache), minify
+                    CSS/JS, optimize images with compression and lazy loading.</li>
+                <li><strong>Medium-Term Improvements:</strong> Remove unused CSS with PurgeCSS, defer non-critical
+                    JavaScript, implement a CDN for static assets.</li>
+                <li><strong>Long-Term Strategy:</strong> Consider migrating to a lightweight theme (GeneratePress,
+                    Astra, Kadence) or a custom-coded solution for maximum performance.</li>
+                <li><strong>Performance Monitoring:</strong> Set up Google PageSpeed Insights and Core Web Vitals
+                    tracking to measure improvements.</li>
+                <li><strong>Database Optimization:</strong> Clean up WordPress database, remove post revisions, and
+                    optimize tables regularly.</li>
+                <li><strong>Custom Development:</strong> For critical landing pages, consider custom HTML/CSS (like
+                    modern portfolio sites) for 10-20x faster load times.</li>
+            </ul>
+        </div>
+
+        <!-- Comparison -->
+        <div class="issue-section">
+            <h2>
+                <span class="severity-badge severity-info">Comparison</span>
+                Current vs. Optimized Solution
+            </h2>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="number" style="color: #ff6b6b;">161KB</div>
+                    <div class="label">Current Page Size</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number" style="color: #00ff88;">8-15KB</div>
+                    <div class="label">Optimized Target</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number" style="color: #ff6b6b;">3-5s</div>
+                    <div class="label">Current Load Time</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number" style="color: #00ff88;">&lt;1s</div>
+                    <div class="label">Optimized Target</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="../assets/js/navigation.js"></script>
+
+</body>
+
+</html>
+

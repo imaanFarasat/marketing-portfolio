@@ -1,0 +1,443 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anatolico | The Art of Turkish Woven Luxury</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@200;300;400;500&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --bg-body: #0f0f0f;
+            --bg-panel: #161616;
+            --text-main: #e0e0e0;
+            --text-gold: #d4af37;
+            --font-serif: 'Cormorant Garamond', serif;
+            --font-sans: 'Montserrat', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            font-family: var(--font-sans);
+            font-weight: 300;
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.4s ease;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        /* HEADER */
+        header {
+            padding: 40px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: absolute;
+            width: 100%;
+            z-index: 10;
+        }
+
+        .logo {
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            color: #fff;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .menu {
+            display: flex;
+            gap: 40px;
+        }
+
+        .menu a {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #aaa;
+        }
+
+        .menu a:hover {
+            color: var(--text-gold);
+        }
+
+        /* HERO */
+        .hero {
+            height: 100vh;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            align-items: center;
+            padding: 0;
+            position: relative;
+        }
+
+        .hero-img {
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.8;
+            mask-image: linear-gradient(to right, black 80%, transparent 100%);
+        }
+
+        .hero-content {
+            padding: 0 80px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-label {
+            color: var(--text-gold);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        h1 {
+            font-family: var(--font-serif);
+            font-size: 5rem;
+            line-height: 1;
+            margin-bottom: 30px;
+            color: #fff;
+        }
+
+        h1 span {
+            display: block;
+            font-style: italic;
+            color: #555;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: #888;
+            margin-bottom: 50px;
+            max-width: 400px;
+        }
+
+        .btn-gold {
+            display: inline-block;
+            border: 1px solid var(--text-gold);
+            color: var(--text-gold);
+            padding: 15px 40px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+        }
+
+        .btn-gold:hover {
+            background-color: var(--text-gold);
+            color: #000;
+        }
+
+        /* MOSAIC */
+        .mosaic-section {
+            padding: 100px 60px;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 20px;
+            align-items: center;
+        }
+
+        .mosaic-text {
+            grid-column: 1 / 5;
+            padding-right: 40px;
+        }
+
+        .mosaic-text h2 {
+            font-family: var(--font-serif);
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+
+        .mosaic-text p {
+            font-size: 0.95rem;
+            color: #888;
+            margin-bottom: 30px;
+        }
+
+        .mosaic-img-1 {
+            grid-column: 5 / 9;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .mosaic-img-2 {
+            grid-column: 9 / 13;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 4px;
+            transform: translateY(50px);
+        }
+
+        /* FEATURES */
+        .features {
+            background-color: var(--bg-panel);
+            padding: 100px 60px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 60px;
+        }
+
+        .feature-item {
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            color: var(--text-gold);
+            margin-bottom: 20px;
+            font-family: var(--font-serif);
+            font-style: italic;
+        }
+
+        .feature-item h3 {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            color: #fff;
+            margin-bottom: 15px;
+        }
+
+        .feature-item p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        /* SHOWCASE */
+        .showcase {
+            padding: 120px 60px;
+            text-align: center;
+        }
+
+        .showcase h2 {
+            font-family: var(--font-serif);
+            font-size: 3.5rem;
+            color: #fff;
+            margin-bottom: 60px;
+        }
+
+        .gallery-scroller {
+            display: flex;
+            gap: 30px;
+            overflow-x: auto;
+            padding-bottom: 20px;
+            scrollbar-width: none;
+        }
+
+        .gallery-card {
+            min-width: 350px;
+            position: relative;
+        }
+
+        .gallery-card img {
+            height: 450px;
+            object-fit: cover;
+            filter: grayscale(40%);
+            transition: all 0.5s;
+        }
+
+        .gallery-card:hover img {
+            filter: grayscale(0%);
+        }
+
+        .caption {
+            margin-top: 15px;
+            font-family: var(--font-serif);
+            font-size: 1.2rem;
+            color: #aaa;
+            font-style: italic;
+        }
+
+        /* TEXTURE OVERLAY */
+        .texture {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyBAMAAADsEZWCAAAAGFBMVEUAAAA5OTkAAABMTExERERmZmZGRkZISEhIDE8FAAAAACHRSTlMAMwAqzMzM7O0s1QAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAA6SURBVDjLY2AYBaNgFIyCUTAKRsEwCCAwdXQwMvACQmaoYKjIyPAAiwYGBiYGRiY0JWaGCoaKjAwPALewA/1q+6t6AAAAAElFTkSuQmCC');
+            opacity: 0.03;
+            pointer-events: none;
+            z-index: 999;
+        }
+
+        /* FOOTER */
+        footer {
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #444;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        @media (max-width: 1024px) {
+            h1 {
+                font-size: 3.5rem;
+            }
+
+            .mosaic-section {
+                grid-template-columns: 1fr;
+            }
+
+            .mosaic-text,
+            .mosaic-img-1,
+            .mosaic-img-2 {
+                grid-column: 1 / -1;
+            }
+
+            .mosaic-img-2 {
+                transform: none;
+                margin-top: 20px;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                height: auto;
+                padding-top: 100px;
+            }
+
+            .hero-img {
+                height: 400px;
+                margin-top: 40px;
+                mask-image: none;
+                order: 2;
+            }
+
+            .hero-content {
+                order: 1;
+                padding: 0 30px;
+            }
+
+            header {
+                padding: 20px 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<!-- Global Portfolio Navigation -->
+<div id="portfolio-nav" style="background-color: #0a0a0a; color: white; padding: 12px; text-align: center; border-bottom: 1px solid #333; font-family: system-ui, -apple-system, sans-serif; position: sticky; top: 0; z-index: 99999; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+    <a href="../pages/portfolio_email_marketing_landing.html" onclick="if(document.referrer.indexOf('portfolio') !== -1) { history.back(); return false; }" style="color: white; text-decoration: none; font-weight: 500; font-size: 14px; display: inline-flex; align-items: center; gap: 5px; padding: 5px 15px; background: rgba(255, 69, 0, 0.2); border-radius: 20px; border: 1px solid rgba(255, 69, 0, 0.3); transition: all 0.2s;">&larr; Back to Email Portfolio</a>
+    <a href="../index.html" style="color: #888; text-decoration: none; font-size: 14px; margin-left: 15px; padding: 5px 10px;">Home</a>
+</div>
+
+
+    <div class="texture"></div>
+
+    <header>
+        <div class="logo">Anatolico</div>
+        <nav class="menu">
+            <a href="#collection">Collection</a>
+            <a href="#about">Our Story</a>
+            <a href="#shop">Shop</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-label">Handcrafted in Turkey</span>
+            <h1>Woven <br><span>Heritage.</span></h1>
+            <p>Experience the timeless art of the Pestemal. 100% premium cotton, hand-loomed by artisans for a touch of
+                Mediterranean luxury.</p>
+            <a href="#shop" class="btn-gold">Explore Collection</a>
+        </div>
+        <img src="https://www.anatolico.co/cdn/shop/files/IMG_1253.jpg?v=1680502255&width=740"
+            alt="Turkish Towel Draped" class="hero-img">
+    </section>
+
+    <section class="mosaic-section" id="about">
+        <div class="mosaic-text">
+            <h2>Luxury Redefined.</h2>
+            <p>Forget heavy, slow-drying terry cloth. Our Turkish towels are feather-light, incredibly absorbent, and
+                dry in moments. Perfect for the beach, the spa, or your sanctuary at home.</p>
+            <p>Each piece is a testament to centuries of weaving tradition, designed for the modern lifestyle.</p>
+            <a href="#learn" class="btn-gold"
+                style="border: none; padding-left: 0; border-bottom: 1px solid var(--text-gold);">Discover the
+                Process</a>
+        </div>
+        <img src="https://www.anatolico.co/cdn/shop/files/TM4A0638.jpg?v=1680502263&width=740" class="mosaic-img-1"
+            alt="Texture Close up">
+        <img src="https://www.anatolico.co/cdn/shop/files/IMG_7678.jpg" class="mosaic-img-2" alt="Lifestyle shot">
+    </section>
+
+    <section class="features">
+        <div class="feature-item">
+            <div class="feature-icon">01</div>
+            <h3>Organic Cotton</h3>
+            <p>Sourced from the Aegean region, known for the world's finest long-staple fibers.</p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">02</div>
+            <h3>Artisan Made</h3>
+            <p>Woven on traditional looms by master craftsmen in Denizli, Turkey.</p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">03</div>
+            <h3>Quick Dry</h3>
+            <p>The unique flat weave allows for rapid drying, preventing musty odors.</p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">04</div>
+            <h3>Versatile</h3>
+            <p>Use it as a towel, throw, scarf, or sarong. Essential for travel.</p>
+        </div>
+    </section>
+
+    <section class="showcase" id="shop">
+        <h2>The Collection</h2>
+        <div class="gallery-scroller">
+            <div class="gallery-card">
+                <img src="https://www.anatolico.co/cdn/shop/files/IMG_1253.jpg?v=1680502255&width=740" alt="Stone Grey">
+                <div class="caption">Stone Grey "¢ $45</div>
+            </div>
+            <div class="gallery-card">
+                <img src="https://www.anatolico.co/cdn/shop/files/TM4A0638.jpg?v=1680502263&width=740"
+                    alt="Aegean Blue">
+                <div class="caption">Aegean Blue "¢ $45</div>
+            </div>
+            <div class="gallery-card">
+                <img src="https://www.anatolico.co/cdn/shop/files/IMG_7678.jpg" alt="Natural Sand">
+                <div class="caption">Natural Sand "¢ $45</div>
+            </div>
+            <div class="gallery-card">
+                <img src="https://www.anatolico.co/cdn/shop/files/IMG_1253.jpg?v=1680502255&width=740" alt="Charcoal">
+                <div class="caption">Charcoal "¢ $45</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Anatolico. Designed for Serenity.</p>
+    </footer>
+
+</body>
+
+</html>
+
+
+

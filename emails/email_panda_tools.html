@@ -1,0 +1,319 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panda Tools - Industrial Precision</title>
+    <style>
+        /* Reset */
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #111111;
+            color: #eeeeee;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Container */
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+        }
+
+        /* Branding */
+        .header {
+            background-color: #000000;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid #e74c3c;
+        }
+
+        .logo {
+            color: #ffffff;
+            font-size: 24px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: #e74c3c;
+        }
+
+        /* Hero */
+        .hero {
+            background-color: #222;
+            padding: 0;
+            position: relative;
+        }
+
+        .hero-img {
+            width: 100%;
+            height: auto;
+            border-bottom: 2px solid #e74c3c;
+        }
+
+        .hero-content {
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .hero-title {
+            font-size: 26px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #ffffff;
+            text-transform: uppercase;
+        }
+
+        .hero-desc {
+            font-size: 16px;
+            color: #bbbbbb;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background-color: #e74c3c;
+            color: #ffffff;
+            padding: 12px 25px;
+            border-radius: 4px;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 14px;
+        }
+
+        /* Specs Badge */
+        .spec-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-size: 12px;
+            margin: 5px;
+            border: 1px solid #444;
+        }
+
+        /* Product Grid */
+        .product-section {
+            padding: 30px 20px;
+            background-color: #1a1a1a;
+        }
+
+        .section-header {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 25px;
+            border-left: 5px solid #e74c3c;
+            padding-left: 15px;
+            color: #ffffff;
+        }
+
+        .product-card {
+            background-color: #252525;
+            margin-bottom: 20px;
+            border: 1px solid #333;
+            border-radius: 6px;
+            overflow: hidden;
+            display: flex;
+            /* Horizontal Layout for Specs */
+        }
+
+        .card-img-col {
+            width: 40%;
+            background-color: #ffffff;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card-info-col {
+            width: 60%;
+            padding: 20px;
+        }
+
+        .prod-title {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: #fff;
+            line-height: 1.3;
+        }
+
+        .prod-specs {
+            font-size: 13px;
+            color: #aaa;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+
+        .price-tag {
+            color: #e74c3c;
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #000000;
+            padding: 30px;
+            text-align: center;
+            font-size: 12px;
+            color: #666;
+            border-top: 1px solid #333;
+        }
+
+        .footer a {
+            color: #888;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 480px) {
+            .product-card {
+                flex-direction: column;
+            }
+
+            .card-img-col {
+                width: 100%;
+                padding: 20px;
+                box-sizing: border-box;
+            }
+
+            .card-info-col {
+                width: 100%;
+                box-sizing: border-box;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<!-- Global Portfolio Navigation -->
+<div id="portfolio-nav" style="background-color: #0a0a0a; color: white; padding: 12px; text-align: center; border-bottom: 1px solid #333; font-family: system-ui, -apple-system, sans-serif; position: sticky; top: 0; z-index: 99999; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+    <a href="../pages/portfolio_email_marketing_landing.html" onclick="if(document.referrer.indexOf('portfolio') !== -1) { history.back(); return false; }" style="color: white; text-decoration: none; font-weight: 500; font-size: 14px; display: inline-flex; align-items: center; gap: 5px; padding: 5px 15px; background: rgba(255, 69, 0, 0.2); border-radius: 20px; border: 1px solid rgba(255, 69, 0, 0.3); transition: all 0.2s;">&larr; Back to Email Portfolio</a>
+    <a href="../index.html" style="color: #888; text-decoration: none; font-size: 14px; margin-left: 15px; padding: 5px 10px;">Home</a>
+</div>
+
+<div class="email-container">
+        <!-- Header -->
+        <div class="header">
+            <div class="logo">PANDA<span>TOOLS</span></div>
+        </div>
+
+        <!-- Featured Product (Hero) -->
+        <div class="hero">
+            <a href="https://www.pandatools.tr/" target="_blank" style="display: block;">
+                <img src="https://www.pandatools.tr/cdn/shop/files/retouch_2025091114455030.jpg?v=1757579919&width=493"
+                    alt="PT-1305A Impact Wrench" class="hero-img">
+            </a>
+            <div class="hero-content">
+                <div class="hero-title">PT-1305A Portable High-Torque</div>
+                <div class="hero-desc">
+                    1/2-inch Square Drive Pneumatic Impact Wrench.<br>
+                    Engineered for professional industrial performance.
+                </div>
+                <div>
+                    <span class="spec-badge">1/2" Drive</span>
+                    <span class="spec-badge">High Torque</span>
+                    <span class="spec-badge">Pneumatic</span>
+                </div>
+                <br>
+                <a href="https://www.pandatools.tr/" class="cta-btn">View Specification</a>
+            </div>
+        </div>
+
+        <!-- Latest Arrivals -->
+        <div class="product-section">
+            <div class="section-header">New Industrial Arrivals</div>
+
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="card-img-col">
+                    <a href="https://www.pandatools.tr/" target="_blank" style="display: block; width: 100%;">
+                        <img src="https://www.pandatools.tr/cdn/shop/files/retouch_2025091116593399.jpg?v=1757582351&width=493"
+                            alt="21V Brushless Wrench">
+                    </a>
+                </div>
+                <div class="card-info-col">
+                    <div class="prod-title">21V Brushless 800NÂ·m Impact Wrench</div>
+                    <div class="prod-specs">Industrial-Grade High-Torque Electric Wrench. Brushless motor efficiency.
+                    </div>
+                    <div class="price-tag">Heavy Duty</div>
+                    <br>
+                    <a href="https://www.pandatools.tr/"
+                        style="font-size: 12px; color: #fff; text-decoration: underline;">See Details &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="card-img-col">
+                    <a href="https://www.pandatools.tr/" target="_blank" style="display: block; width: 100%;">
+                        <img src="https://www.pandatools.tr/cdn/shop/files/retouch_2025091615504444_a2dff53e-88b6-4f7f-9245-9ed936dc80ba.jpg?v=1758621575&width=493"
+                            alt="21V Cordless Wrench">
+                    </a>
+                </div>
+                <div class="card-info-col">
+                    <div class="prod-title">21V Cordless 600NÂ·m Heavy-Duty</div>
+                    <div class="prod-specs">High-Torque Cordless Electric Wrench. Mobile power for tough jobs.</div>
+                    <div class="price-tag">Cordless</div>
+                    <br>
+                    <a href="https://www.pandatools.tr/"
+                        style="font-size: 12px; color: #fff; text-decoration: underline;">See Details &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="card-img-col">
+                    <a href="https://www.pandatools.tr/" target="_blank" style="display: block; width: 100%;">
+                        <img src="https://www.pandatools.tr/cdn/shop/files/retouch_2025090115532024.jpg?v=1756713248&width=493"
+                            alt="PT-1305 Twin Hammer">
+                    </a>
+                </div>
+                <div class="card-info-col">
+                    <div class="prod-title">PT-1305 1/2" Industrial Air Wrench</div>
+                    <div class="prod-specs">High Torque Twin Hammer Tool. The classic reliable choice.</div>
+                    <div class="price-tag">Twin Hammer</div>
+                    <br>
+                    <a href="https://www.pandatools.tr/"
+                        style="font-size: 12px; color: #fff; text-decoration: underline;">See Details &rarr;</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            Panda Tools Professional Series<br>
+            <a href="#">Unsubscribe</a> | <a href="#">Manage Preferences</a>
+        </div>
+    </div>
+
+</body>
+
+</html>
+
+
